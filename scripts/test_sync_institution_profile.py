@@ -2,10 +2,32 @@
 
 import unittest
 
-from sync_institution_profile import merge_records_by_assignment, normalize_contact
+from sync_institution_profile import (build_records_for_owner, is_block_header,
+                                      merge_records_by_assignment, normalize_contact)
 
 
 class InstitutionProfileSyncTest(unittest.TestCase):
+    def test_block_header_detected_for_section_rows(self):
+        self.assertTrue(is_block_header(['序号', '专项', '', '', '']))
+        self.assertTrue(is_block_header(['', '序号', '机构名称', '部门-职位-联系人']))
+        self.assertFalse(is_block_header(['', '非标', '专项：非标资方额度盘点']))
+
+    def test_section_block_after_main_table_is_not_parsed_as_institution(self):
+        # 主表之后跟“专项”分节：分节里的“非标”不是机构，不能被写进画像。
+        cells = [
+            {'rowFrom': 1, 'colFrom': 0, 'cellText': '序号'},
+            {'rowFrom': 1, 'colFrom': 1, 'cellText': '机构名称'},
+            {'rowFrom': 1, 'colFrom': 2, 'cellText': '部门-职位-联系人'},
+            {'rowFrom': 2, 'colFrom': 1, 'cellText': '中信证券'},
+            {'rowFrom': 2, 'colFrom': 2, 'cellText': '张佳乐'},
+            {'rowFrom': 4, 'colFrom': 0, 'cellText': '序号'},
+            {'rowFrom': 4, 'colFrom': 1, 'cellText': '专项'},
+            {'rowFrom': 5, 'colFrom': 1, 'cellText': '非标'},
+            {'rowFrom': 5, 'colFrom': 2, 'cellText': '专项：非标资方额度盘点'},
+        ]
+        records = build_records_for_owner('吴沛智', cells)
+        self.assertEqual([r['name'] for r in records], ['中信证券'])
+
     def test_exact_assignment_precedes_department_combo_variant(self):
         assignments = {
             '中信证券': {'person': '吴沛智', 'category': 'ABS管理人(15家)'},

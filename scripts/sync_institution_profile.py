@@ -121,6 +121,16 @@ def find_col(row: list[str], name: str) -> int | None:
     return None
 
 
+def is_block_header(row: list[str]) -> bool:
+    """一行里前几格出现“序号”，说明这是新表格块的表头。
+
+    进展表里同一页签会有多块内容：机构主表之后可能跟“专项”分节（序号｜专项｜…）。
+    分节没有“机构名称”列，不会被识别成表头，如果不在这里截断，分节内容会被当成
+    机构名写进画像（2026-11-28 就出现过“非标”“次级换券”被当成机构）。
+    """
+    return any(clean_text(value) == "序号" for value in row[:3])
+
+
 def clean_text(v: str) -> str:
     v = (v or "").strip()
     return "" if v in {"nan", "None"} else v
@@ -201,6 +211,8 @@ def build_records_for_owner(owner: str, range_data: list[dict]) -> list[dict]:
 
         for r in range(header_row + 1, next_header):
             row = grid[r]
+            if is_block_header(row):
+                break
             name = clean_text(row[name_col] if name_col < len(row) else "")
             if name in SKIP_NAMES:
                 continue
