@@ -67,9 +67,10 @@ class SecondaryAllocationIntegrationTest(unittest.TestCase):
         rows = allocation.load_snapshot()['records']
         original_names = {r['investor'] for r in rows}
         grouped_names = {aliases.get(r['investor'], r['investor']) for r in rows}
-        # 以下数字锁定当前快照（2026-11-28 导入 11 月更新与 12 月数据后），每次刷新月份需同步更新。
-        self.assertEqual((len(rows), len(original_names), len(grouped_names)), (1264, 74, 54))
-        self.assertEqual(sum(r['amount_wan'] for r in rows), 1905895)
+        # 以下数字锁定当前快照（2026-12-12 刷新 12 月数据后），每次刷新月份需同步更新。
+        # 75/55：12 月新增投资人「南航资本」（尚赢3-4 夹层），是独立机构，不做归并。
+        self.assertEqual((len(rows), len(original_names), len(grouped_names)), (1320, 75, 55))
+        self.assertEqual(sum(r['amount_wan'] for r in rows), 1979145)
         previous = [r for r in rows if r['month'] not in ('10月', '11月', '12月')]
         october = [r for r in rows if r['month'] == '10月']
         november = [r for r in rows if r['month'] == '11月']
@@ -80,8 +81,8 @@ class SecondaryAllocationIntegrationTest(unittest.TestCase):
         self.assertEqual(len({r['project'] for r in november}), 23)
         self.assertEqual(sum(r['level'] == '次级' for r in november), 59)
         self.assertEqual(sum(r['level'] == '夹层' for r in november), 50)
-        self.assertEqual((len(december), sum(r['amount_wan'] for r in december)), (50, 87250))
-        self.assertEqual(len({r['project'] for r in december}), 11)
+        self.assertEqual((len(december), sum(r['amount_wan'] for r in december)), (106, 160500))
+        self.assertEqual(len({r['project'] for r in december}), 24)
         self.assertEqual(len({r['project'] for r in october}), 21)
         self.assertEqual(sum(r['level'] == '次级' for r in october), 59)
         self.assertEqual(sum(r['level'] == '夹层' for r in october), 57)

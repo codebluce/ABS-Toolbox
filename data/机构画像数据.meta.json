@@ -1,13 +1,13 @@
 {
   "source": "JoySpace 5QmWOOFQl19SdQUM1l3y",
-  "synced_at": "2026-11-28T06:51:12",
+  "synced_at": "2026-12-12T10:05:55",
   "record_count": 242,
   "source_files": [
-    "data/joyspace_profile_sync/20261128/吴沛智.json",
-    "data/joyspace_profile_sync/20261128/李亦非.json",
-    "data/joyspace_profile_sync/20261128/姜守园.json",
-    "data/joyspace_profile_sync/20261128/邓殷洁.json",
-    "data/joyspace_profile_sync/20261128/高雅.json"
+    "data/joyspace_profile_sync/20261212/吴沛智.json",
+    "data/joyspace_profile_sync/20261212/李亦非.json",
+    "data/joyspace_profile_sync/20261212/姜守园.json",
+    "data/joyspace_profile_sync/20261212/邓殷洁.json",
+    "data/joyspace_profile_sync/20261212/高雅.json"
   ],
   "builder": "scripts/sync_institution_profile.py"
 }
