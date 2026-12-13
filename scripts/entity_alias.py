@@ -57,6 +57,8 @@ BANK_NORM_MAP = {
     '华夏北分': '华夏银行',
     # v2.4.0 补充(0703 定稿新增托管行)
     '上银浦东分行': '上海银行',
+    # v2.5.0 补充(1211 定稿东樾4号8期)：宁波银行北京分行
+    '宁波北分': '宁波银行',
 }
 
 # ═══════════════════════════════════════════════════════════════
@@ -146,6 +148,7 @@ if __name__ == "__main__":
     assert normalize_bank("南京南分") == "南京银行"
     assert normalize_bank("工银天分") == "工商银行"
     assert normalize_bank("浙商上分") == "浙商银行"
+    assert normalize_bank("宁波北分") == "宁波银行"
     assert normalize_bank("招商银行") == "招商银行"
     print("✅ normalize_bank 测试通过")
 
