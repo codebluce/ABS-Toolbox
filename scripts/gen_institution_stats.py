@@ -46,6 +46,22 @@ def role_ib_scale(ib_scale, role):
     result.index = [normalize_stats_role(name, role) for name in result.index]
     return result.groupby(level=0).sum()
 
+# ── 机构统计专属口径（2026-12-14 用户确认）────────────────────
+# 9.3/9.45 亿这类“按存续余额续发”的项目，机构排名需要与首发 10 亿可比，
+# 因此本面板的管理规模/参与项目规模/托管规模统一按 10 亿计。
+# 仅限机构统计面板；台账原值、发行定价、资产分布等其他面板不变。
+CONTINUATION_FULL_SCALE = 10.0
+
+
+def apply_continuation_scale(frame, name_col='项目名称', size_col='规模'):
+    """把续发型项目的统计规模上调至 10 亿（已满 10 亿或非续发项目不变）。"""
+    out = frame.copy()
+    sizes = pd.to_numeric(out[size_col], errors='coerce')
+    mask = (out[name_col].astype(str).str.contains('续发', na=False)
+            & (sizes < CONTINUATION_FULL_SCALE - 1e-9))
+    out.loc[mask, size_col] = CONTINUATION_FULL_SCALE
+    return out
+
 # ═══════════════════════════════════════════════════════════════
 # §1  视觉设计范式 (Visual Design Paradigm)
 # ═══════════════════════════════════════════════════════════════
@@ -611,6 +627,8 @@ def load_data(xlsx_path, detail_paths=None, preprocessed_path=None):
     ].copy()
     projects['计划管理人'] = projects['计划管理人'].apply(normalize_entity)
     projects['托管行'] = projects['托管行'].apply(normalize_bank)
+    # 机构统计口径：续发型项目按 10 亿计（仅本面板）
+    projects = apply_continuation_scale(projects)
 
     return df, projects
 
@@ -1016,6 +1034,7 @@ def render_body(data, section_key=None):
   <span>联席承销商即销售机构；多联席承销项目按参与机构重复归属</span>
   <span>托管行分行名归并为总行名（XX银行），同名合并</span>
   <span>管理/参与/托管规模=项目去重后J列发行规模；投行认购规模=U列投行记录的V列中标份额</span>
+  <span>续发型项目（如9.3/9.45亿）按10亿统计，仅本面板口径，台账原值不变</span>
   <span>投行认购认定：认购机构含「自营」或「客需」的整条不计入；其余标注「投行」的不论角色均计入；未标注「投行」的，只有该机构是该项目计划管理人或联席承销商才计入</span>
   <span>管理人表按角色拆分：管理人角色=该机构作为计划管理人的项目中标份额；销售机构角色=该机构作为联席承销商（含交易所、银行间）的项目中标份额；合计=两列之和。标注「投行」但无上述角色的认购暂不计入</span>
   <span>销售机构表的投行认购只统计销售机构角色，与管理人表「销售机构」列同口径；对同时出现在管理人表的机构，两张销售表之和等于该列（销售表另含只在销售角色出现的机构，含银行）</span>
@@ -1094,7 +1113,7 @@ def _render_embedded_body(mgr, sales, custody, meta, xlsx_basename, sales_market
     <div class="inst-stats-grid">
 {blocks}
     </div>
-    <div class="inst-stats-market-note">销售机构规模占比按各自市场总项目规模计算；联席项目分别计入各机构。交易所仅含上交所、深交所；银行间包含银行及券商，中保登、非标不列入两张销售表。投行认购规模的认定：认购机构含「自营」或「客需」的整条不计入；其余标注「投行」的不论角色均计入；未标注「投行」的，只有该机构是该项目计划管理人（计入管理人列）或联席承销商（计入销售机构列）才计入。管理人表按角色拆分：管理人角色=该机构作为计划管理人的项目中标份额，销售机构角色=该机构作为联席承销商（含交易所、银行间）的项目中标份额，标注「投行」但既非该项目管理人也非联席承销商的认购暂不计入，合计=管理人 + 销售机构两列之和。销售机构表的投行认购只统计销售机构角色，与管理人表「销售机构」列同口径：对同时出现在管理人表的机构，交易所表 + 银行间表 = 该列；销售表另含只在销售角色出现、不在管理人表的机构（含银行），故两表合计大于该列合计。</div>
+    <div class="inst-stats-market-note">机构统计口径：名称含「续发」且不足10亿的项目按10亿计（管理规模、参与项目规模、托管规模及占比分母同口径），台账原值不变。销售机构规模占比按各自市场总项目规模计算；联席项目分别计入各机构。交易所仅含上交所、深交所；银行间包含银行及券商，中保登、非标不列入两张销售表。投行认购规模的认定：认购机构含「自营」或「客需」的整条不计入；其余标注「投行」的不论角色均计入；未标注「投行」的，只有该机构是该项目计划管理人（计入管理人列）或联席承销商（计入销售机构列）才计入。管理人表按角色拆分：管理人角色=该机构作为计划管理人的项目中标份额，销售机构角色=该机构作为联席承销商（含交易所、银行间）的项目中标份额，标注「投行」但既非该项目管理人也非联席承销商的认购暂不计入，合计=管理人 + 销售机构两列之和。销售机构表的投行认购只统计销售机构角色，与管理人表「销售机构」列同口径：对同时出现在管理人表的机构，交易所表 + 银行间表 = 该列；销售表另含只在销售角色出现、不在管理人表的机构（含银行），故两表合计大于该列合计。</div>
   </div>
 </div>'''
 
@@ -1229,11 +1248,14 @@ def run_qc(df, projects, mgr, sales, custody, total_scale,
         fail(f'项目数不一致：台账={raw_project_count}，报告={report_project_count}')
 
     # 1-2 总规模一致
-    raw_total = df.drop_duplicates(subset='项目名称')['规模'].sum()
+    ledger = df.drop_duplicates(subset='项目名称')[['项目名称', '规模']].copy()
+    ledger['规模'] = pd.to_numeric(ledger['规模'], errors='coerce')
+    ledger_total = float(ledger['规模'].sum())
+    raw_total = float(apply_continuation_scale(ledger)['规模'].sum())
     if abs(raw_total - total_scale) < 0.01:
-        ok(f'总规模一致：{total_scale:.2f}亿')
+        ok(f'总规模一致（续发按10亿口径）：{total_scale:.2f}亿；台账原值 {ledger_total:.2f}亿')
     else:
-        fail(f'总规模不一致：台账={raw_total:.2f}，报告={total_scale:.2f}')
+        fail(f'总规模不一致：按口径={raw_total:.2f}，报告={total_scale:.2f}')
 
     # 1-3 管理人表规模之和 ≤ 总规模（因为剔除非券商）
     mgr_total = mgr['管理规模'].sum()
