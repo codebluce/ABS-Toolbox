@@ -1,0 +1,59 @@
+{
+  "processed": "2026年ABS发行台账-1211-定稿.xlsx",
+  "new_raw": "2026年ABS发行台账-1218-公式修正.xlsx",
+  "change_count": 5,
+  "project_count": 5,
+  "changes": [
+    {
+      "project": "耘睿24-8",
+      "field": "计划管理人",
+      "col": 7,
+      "old": "国投证券",
+      "new": "国证资管",
+      "rows": "760-783"
+    },
+    {
+      "project": "尚赢2-6",
+      "field": "计划管理人",
+      "col": 7,
+      "old": "国投证券",
+      "new": "国证资管",
+      "rows": "905-944"
+    },
+    {
+      "project": "京诚14-10",
+      "field": "计划管理人",
+      "col": 7,
+      "old": "国投证券",
+      "new": "国证资管",
+      "rows": "945-963"
+    },
+    {
+      "project": "东樾4号7期",
+      "field": "ALL-IN成本",
+      "col": 14,
+      "old": 0.03053,
+      "new": 0.03029,
+      "rows": "4155-4183"
+    },
+    {
+      "project": "东樾4号8期",
+      "field": "ALL-IN成本",
+      "col": 14,
+      "old": 0.03053,
+      "new": 0.03029,
+      "rows": "4184-4212"
+    }
+  ],
+  "protected_count": 1,
+  "protected": [
+    {
+      "project": "金采7-12",
+      "field": "簿记时间",
+      "col": 12,
+      "kept": "2026-05-12",
+      "raw": "2025-05-12",
+      "reason": "已知年份笔误(2026误录为2025)，保留台账纠错值"
+    }
+  ]
+}

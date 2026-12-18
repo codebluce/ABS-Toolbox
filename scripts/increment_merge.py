@@ -89,6 +89,13 @@ MATCH_HARD_MAP = {
     "利曦私募基金": "利曦基金",
     # 金采9-2 明细写“首创自营”，台账 U 列为“首创证券自营”。
     "首创自营": "首创证券自营",
+    # 2026-12-18 东樾5号1/2期：明细带部门括号，台账 U 列用无括号简称。
+    "国泰海通（客需）": "国泰海通客需",
+    "国泰海通（投行）": "国泰海通投行",
+    "中金公司（自营）": "中金自营",
+    "中金公司（固收）": "中金自营",
+    "中信建投（机构业务部）": "建投机构部",
+    "银河证券（创新部）": "银河证券固收",
 }
 
 def unmerge_and_fill_raw(ws):
@@ -1288,18 +1295,9 @@ def run_increment_merge(processed_path, new_raw_path, detail_paths, output_path,
                     if not urows[ur_idx][3]:
                         matched_ur_idx = ur_idx
                         break
-                # Fuzzy match fallback (handles name variants)
-                if matched_ur_idx is None:
-                    for ur_idx, ur in enumerate(urows):
-                        if ur[3]:
-                            continue
-                        un = normalize(ur[1])
-                        if (len(inst_key) >= 4 and len(un) >= 4 and
-                            (inst_key in un or un in inst_key)):
-                            matched_ur_idx = ur_idx
-                            break
 
-                # v2.5.0 Pass 3: hard_map 显式映射(优先级最高,解决已知难匹配机构)
+                # 显式 hard_map 优先于模糊包含匹配：避免“国泰海通（投行）”
+                # 因去掉括号后只剩“国泰海通”，被模糊匹配到“国泰海通客需”。
                 if matched_ur_idx is None:
                     inst_raw = items[0]['name']
                     inst_norm = normalize(inst_raw)
@@ -1314,6 +1312,17 @@ def run_increment_merge(processed_path, new_raw_path, detail_paths, output_path,
                                     break
                             if matched_ur_idx is not None:
                                 break
+
+                # Fuzzy match fallback (handles name variants)
+                if matched_ur_idx is None:
+                    for ur_idx, ur in enumerate(urows):
+                        if ur[3]:
+                            continue
+                        un = normalize(ur[1])
+                        if (len(inst_key) >= 4 and len(un) >= 4 and
+                            (inst_key in un or un in inst_key)):
+                            matched_ur_idx = ur_idx
+                            break
 
                 # v2.5.0 Pass 4: 核心名匹配(去后缀私募基金/基金/资管等),len >= 3 防止误匹配
                 if matched_ur_idx is None:
