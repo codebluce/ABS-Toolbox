@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
-"""2026 实际 vs 2027 预计：发行规模与银行系/非银系结构的单图对比（堆叠柱状图）。"""
+"""2026 实际 vs 2027 预计：发行规模与银行系/非银系结构的单图对比（堆叠柱状图）。
+
+展示要求（2026-12-21 用户）：所有数字保留整数；柱内只保留规模，占比写在柱状图右侧。
+"""
 import csv
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
@@ -27,42 +30,54 @@ BLUE = "#3B67A8"
 RED = "#C94545"
 
 
-def f2(v):
-    d = Decimal(str(v)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
-    return f"{d:,.2f}"
+def i0(v):
+    d = Decimal(str(v)).quantize(Decimal("1"), rounding=ROUND_HALF_UP)
+    return f"{d:,}"
 
 
-fig, ax = plt.subplots(figsize=(9.2, 5.4), facecolor="white")
-fig.subplots_adjust(left=0.085, right=0.975, top=0.77, bottom=0.22)
+def i0_num(v):
+    return int(Decimal(str(v)).quantize(Decimal("1"), rounding=ROUND_HALF_UP))
+
+
+fig, ax = plt.subplots(figsize=(9.8, 5.4), facecolor="white")
+fig.subplots_adjust(left=0.075, right=0.975, top=0.77, bottom=0.22)
 
 labels = ["2026年", "2027年E"]
 x = [0, 1]
 bank_amt = [float(r26["银行系金额(亿元)"]), float(r27["银行系金额(亿元)"])]
 nonbank_amt = [float(r26["非银系金额(亿元)"]), float(r27["非银系金额(亿元)"])]
-bank_pct = [float(r26["银行系占比(%)"]), float(r27["银行系占比(%)"])]
-nonbank_pct = [float(r26["非银系占比(%)"]), float(r27["非银系占比(%)"])]
+bank_pct = [i0_num(r26["银行系占比(%)"]), i0_num(r27["银行系占比(%)"])]
+nonbank_pct = [i0_num(r26["非银系占比(%)"]), i0_num(r27["非银系占比(%)"])]
 issue_scale = [float(r26["发行规模(亿元)"]), float(r27["发行规模(亿元)"])]
 
-ax.bar(x, bank_amt, width=0.5, color=BLUE, label="银行系（含理财子）", zorder=2)
-ax.bar(x, nonbank_amt, bottom=bank_amt, width=0.5, color=RED, label="非银系", zorder=2)
+ax.bar(x, bank_amt, width=0.46, color=BLUE, label="银行系（含理财子）", zorder=2)
+ax.bar(x, nonbank_amt, bottom=bank_amt, width=0.46, color=RED, label="非银系", zorder=2)
 
 for i in range(2):
     b, n = bank_amt[i], nonbank_amt[i]
-    ax.text(x[i], b / 2 + 20, f"{f2(b)} 亿元", ha="center", va="center",
-            color="white", fontsize=12, weight="bold", zorder=3)
-    ax.text(x[i], b / 2 - 85, f"{bank_pct[i]:.2f}%", ha="center", va="center",
-            color="white", fontsize=10.5, zorder=3)
-    ax.text(x[i], b + n / 2 + 20, f"{f2(n)} 亿元", ha="center", va="center",
-            color="white", fontsize=12, weight="bold", zorder=3)
-    ax.text(x[i], b + n / 2 - 85, f"{nonbank_pct[i]:.2f}%", ha="center", va="center",
-            color="white", fontsize=10.5, zorder=3)
-    ax.text(x[i], b + n + 45, f"{issue_scale[i]:,.2f}", ha="center", va="bottom",
-            fontsize=13, weight="bold", color="#263448", zorder=3)
+    ax.text(x[i], b / 2, f"{i0(b)} 亿元", ha="center", va="center",
+            color="white", fontsize=13, weight="bold", zorder=3)
+    ax.text(x[i], b + n / 2, f"{i0(n)} 亿元", ha="center", va="center",
+            color="white", fontsize=13, weight="bold", zorder=3)
+    ax.text(x[i], b + n + 45, i0(issue_scale[i]), ha="center", va="bottom",
+            fontsize=13.5, weight="bold", color="#263448", zorder=3)
+
+    # 柱右侧标占比（银行系 / 非银系）
+    lx = x[i] + 0.31
+    cy = (b + n) / 2
+    ax.text(lx, cy + 200, "银行系", ha="left", va="center",
+            fontsize=10.5, color=BLUE)
+    ax.text(lx, cy + 80, f"{bank_pct[i]}%", ha="left", va="center",
+            fontsize=15, weight="bold", color=BLUE)
+    ax.text(lx, cy - 110, "非银系", ha="left", va="center",
+            fontsize=10.5, color=RED)
+    ax.text(lx, cy - 230, f"{nonbank_pct[i]}%", ha="left", va="center",
+            fontsize=15, weight="bold", color=RED)
 
 ax.set_xticks(x)
 ax.set_xticklabels(labels, fontsize=12.5, color="#263448")
 ax.set_ylim(0, 1900)
-ax.set_xlim(-0.55, 1.55)
+ax.set_xlim(-0.55, 1.78)
 ax.set_yticks([0, 300, 600, 900, 1200, 1500, 1800])
 ax.set_ylabel("规模（亿元）", fontsize=10.5, color="#5A6B7C")
 ax.spines[["top", "right"]].set_visible(False)
@@ -76,16 +91,16 @@ ax.legend(handles=[Patch(facecolor=BLUE, label="银行系（含理财子）"), P
           loc="upper left", bbox_to_anchor=(0.0, 1.045), ncol=2, frameon=False,
           handlelength=1.1, handleheight=0.85, columnspacing=1.6, fontsize=10)
 
-fig.text(0.085, 0.935, "2026 年 vs 2027年E：发行规模与资方结构",
+fig.text(0.075, 0.935, "2026 年 vs 2027年E：发行规模与资方结构",
          fontsize=16, weight="bold", color="#172D43")
-fig.text(0.085, 0.865,
+fig.text(0.075, 0.865,
          "交易所及银行间 · 全资产类型 · 2026 年截至 12 月 17 日 · 2027 年为预计值",
          fontsize=9.8, color="#607081")
-fig.text(0.085, 0.060,
+fig.text(0.075, 0.060,
          "口径：交易所=上交所+深交所，排除中保登及非标；银行系=银行+理财子（含理财公司），其余归非银系。",
          fontsize=7.6, color="#8A97A6")
-fig.text(0.085, 0.028,
-         "柱高=获配金额（2026 年 1,602.86 亿元，剔除京东自持 0.25 亿元），柱顶数字为发行规模。来源：2026年ABS发行台账-1218-定稿。",
+fig.text(0.075, 0.028,
+         "柱内为获配金额（亿元，四舍五入取整），柱顶数字为发行规模（亿元）；柱右侧为资方占比。来源：2026年ABS发行台账-1218-定稿。",
          fontsize=7.6, color="#8A97A6")
 
 for ext in ("png", "svg"):
