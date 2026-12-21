@@ -62,22 +62,22 @@ for i in range(2):
     ax.text(x[i], b + n + 45, f"{i0(issue_scale[i])} 亿元", ha="center", va="bottom",
             fontsize=13.5, weight="bold", color="#263448", zorder=3)
 
-    # 柱右侧标占比（银行系 / 非银系）
-    lx = x[i] + 0.31
-    cy = (b + n) / 2
-    ax.text(lx, cy + 200, "银行系", ha="left", va="center",
-            fontsize=10.5, color=BLUE)
-    ax.text(lx, cy + 80, f"{bank_pct[i]}%", ha="left", va="center",
-            fontsize=15, weight="bold", color=BLUE)
-    ax.text(lx, cy - 110, "非银系", ha="left", va="center",
-            fontsize=10.5, color=RED)
-    ax.text(lx, cy - 230, f"{nonbank_pct[i]}%", ha="left", va="center",
-            fontsize=15, weight="bold", color=RED)
+    # 柱右侧占比注释：与对应颜色柱段垂直居中对齐，并用短引线连接柱边
+    edge = x[i] + 0.23
+    text_x = x[i] + 0.30
+    bank_y = b / 2
+    nonbank_y = b + n / 2
+    ax.plot([edge, edge + 0.055], [bank_y, bank_y], color=BLUE, lw=1.1, alpha=0.75, zorder=3)
+    ax.plot([edge, edge + 0.055], [nonbank_y, nonbank_y], color=RED, lw=1.1, alpha=0.75, zorder=3)
+    ax.text(text_x, bank_y, f"银行系 {bank_pct[i]}%", ha="left", va="center",
+            fontsize=11, weight="bold", color=BLUE, zorder=3)
+    ax.text(text_x, nonbank_y, f"非银系 {nonbank_pct[i]}%", ha="left", va="center",
+            fontsize=11, weight="bold", color=RED, zorder=3)
 
 ax.set_xticks(x)
 ax.set_xticklabels(labels, fontsize=12.5, color="#263448")
 ax.set_ylim(0, 1900)
-ax.set_xlim(-0.55, 1.78)
+ax.set_xlim(-0.55, 1.86)
 ax.set_yticks([0, 300, 600, 900, 1200, 1500, 1800])
 ax.set_ylabel("规模（亿元）", fontsize=10.5, color="#5A6B7C")
 ax.spines[["top", "right"]].set_visible(False)
@@ -100,7 +100,7 @@ fig.text(0.075, 0.060,
          "口径：交易所=上交所+深交所，排除中保登及非标；银行系=银行+理财子（含理财公司），其余归非银系。",
          fontsize=7.6, color="#8A97A6")
 fig.text(0.075, 0.028,
-         "柱内为获配金额（亿元，四舍五入取整），柱顶数字为发行规模；柱右侧为资方占比。来源：2026年ABS发行台账-1218-定稿。",
+         "柱内为获配金额（亿元，四舍五入取整），柱顶数字为发行规模；柱右侧注释与对应颜色柱段居中对齐。来源：2026年ABS发行台账-1218-定稿。",
          fontsize=7.6, color="#8A97A6")
 
 for ext in ("png", "svg"):
