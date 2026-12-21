@@ -39,8 +39,8 @@ def i0_num(v):
     return int(Decimal(str(v)).quantize(Decimal("1"), rounding=ROUND_HALF_UP))
 
 
-fig, ax = plt.subplots(figsize=(9.8, 5.4), facecolor="white")
-fig.subplots_adjust(left=0.075, right=0.975, top=0.77, bottom=0.22)
+fig, ax = plt.subplots(figsize=(9.8, 4.9), facecolor="white")
+fig.subplots_adjust(left=0.075, right=0.975, top=0.865, bottom=0.185)
 
 labels = ["2026年", "2027年E"]
 x = [0, 1]
@@ -60,7 +60,7 @@ for i in range(2):
     ax.text(x[i], b + n / 2, f"{i0(n)} 亿元", ha="center", va="center",
             color="white", fontsize=13, weight="bold", zorder=3)
     ax.text(x[i], b + n + 45, f"{i0(issue_scale[i])} 亿元", ha="center", va="bottom",
-            fontsize=13.5, weight="bold", color="#263448", zorder=3)
+            fontsize=14, weight="bold", color="#263448", zorder=3)
 
     # 柱右侧占比注释：与对应颜色柱段垂直居中对齐，并用短引线连接柱边
     edge = x[i] + 0.23
@@ -76,9 +76,9 @@ for i in range(2):
 
 ax.set_xticks(x)
 ax.set_xticklabels(labels, fontsize=12.5, color="#263448")
-ax.set_ylim(0, 1900)
+ax.set_ylim(0, 1830)
 ax.set_xlim(-0.55, 1.86)
-ax.set_yticks([0, 300, 600, 900, 1200, 1500, 1800])
+ax.set_yticks([0, 300, 600, 900, 1200, 1500])
 ax.set_ylabel("规模（亿元）", fontsize=10.5, color="#5A6B7C")
 ax.spines[["top", "right"]].set_visible(False)
 ax.spines[["left", "bottom"]].set_color("#C9D2DB")
@@ -91,11 +91,8 @@ ax.legend(handles=[Patch(facecolor=BLUE, label="银行系（含理财子）"), P
           loc="upper left", bbox_to_anchor=(0.0, 1.045), ncol=2, frameon=False,
           handlelength=1.1, handleheight=0.85, columnspacing=1.6, fontsize=10)
 
-fig.text(0.075, 0.935, "2026 年 vs 2027年E：发行规模与资方结构",
-         fontsize=16, weight="bold", color="#172D43")
-fig.text(0.075, 0.865,
-         "交易所及银行间 · 全资产类型 · 2026 年截至 12 月 17 日 · 2027 年为预计值",
-         fontsize=9.8, color="#607081")
+fig.text(0.075, 0.925, "2026 年 vs 2027年E：发行规模与资方结构",
+         fontsize=16.5, weight="bold", color="#172D43")
 fig.text(0.075, 0.060,
          "口径：交易所=上交所+深交所，排除中保登及非标；银行系=银行+理财子（含理财公司），其余归非银系。",
          fontsize=7.6, color="#8A97A6")
