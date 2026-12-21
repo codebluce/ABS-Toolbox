@@ -59,7 +59,7 @@ for i in range(2):
             color="white", fontsize=13, weight="bold", zorder=3)
     ax.text(x[i], b + n / 2, f"{i0(n)} 亿元", ha="center", va="center",
             color="white", fontsize=13, weight="bold", zorder=3)
-    ax.text(x[i], b + n + 45, i0(issue_scale[i]), ha="center", va="bottom",
+    ax.text(x[i], b + n + 45, f"{i0(issue_scale[i])} 亿元", ha="center", va="bottom",
             fontsize=13.5, weight="bold", color="#263448", zorder=3)
 
     # 柱右侧标占比（银行系 / 非银系）
@@ -100,7 +100,7 @@ fig.text(0.075, 0.060,
          "口径：交易所=上交所+深交所，排除中保登及非标；银行系=银行+理财子（含理财公司），其余归非银系。",
          fontsize=7.6, color="#8A97A6")
 fig.text(0.075, 0.028,
-         "柱内为获配金额（亿元，四舍五入取整），柱顶数字为发行规模（亿元）；柱右侧为资方占比。来源：2026年ABS发行台账-1218-定稿。",
+         "柱内为获配金额（亿元，四舍五入取整），柱顶数字为发行规模；柱右侧为资方占比。来源：2026年ABS发行台账-1218-定稿。",
          fontsize=7.6, color="#8A97A6")
 
 for ext in ("png", "svg"):
