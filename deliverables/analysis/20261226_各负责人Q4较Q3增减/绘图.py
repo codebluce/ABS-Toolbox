@@ -60,10 +60,10 @@ ax2.grid(axis='x', color='#E6EBF0', linewidth=0.8); ax2.set_axisbelow(True)
 ax2.tick_params(axis='x', labelsize=8.5, colors='#7A8796')
 ax2.tick_params(axis='y', length=0)
 
-fig.text(0.06, 0.92, '各负责人 2026Q4 较 Q3：吴沛智增量 +88.84 亿元、增幅 +66.8% 居首',
+fig.text(0.06, 0.92, '各负责人 2026Q4 较 Q3：吴沛智增量 +91.59 亿元、增幅 +68.9% 居首',
          fontsize=13.5, weight='bold', color='#172D43')
 fig.text(0.06, 0.025,
-         '口径：全资产、全场所、全分层，按最终获配（认购份额）汇总；Q3 与 Q4 均按最新机构名单口径重算；Q4 截至 2026-12-17。来源：2026年ABS发行台账-1218-定稿。',
+         '口径：全资产、全场所、全分层，按最终获配（认购份额）汇总；Q3 与 Q4 均按最新机构名单口径重算；Q4 截至 2026-12-25。来源：2026年ABS发行台账-1225-定稿。',
          fontsize=7.2, color='#8A97A6')
 for ext in ('png', 'svg'):
     fig.savefig(BASE / f'各负责人Q4较Q3增减.{ext}', dpi=200)
