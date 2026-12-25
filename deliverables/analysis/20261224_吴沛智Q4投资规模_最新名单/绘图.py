@@ -10,7 +10,7 @@ from matplotlib import font_manager
 
 BASE = Path(__file__).resolve().parent
 d = json.loads((BASE / '结果.json').read_text(encoding='utf-8'))
-rows = [r for r in d['汇总'] if r['机构负责人'] not in ('合计', '韩易阳')]
+rows = [r for r in d['汇总'] if r['机构负责人'] != '合计']
 
 font_path = Path('/System/Library/Fonts/STHeiti Medium.ttc')
 if not font_path.exists():

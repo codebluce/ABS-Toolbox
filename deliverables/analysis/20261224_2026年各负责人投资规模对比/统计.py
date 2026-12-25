@@ -29,7 +29,7 @@ _ms = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_ms)
 owner_of = _ms.owner_of
 
-OWNERS = ['吴沛智', '高雅', '姜守园', '李亦非', '韩易阳', '未映射']
+OWNERS = ['吴沛智', '高雅', '姜守园', '李亦非', '未映射']
 
 
 def pct(a, b):
