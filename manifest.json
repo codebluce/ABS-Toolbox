@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:22:43",
+  "generatedAt": "2026-12-26T18:07:25",
   "latest": "ABS综合看板_20261226.html",
   "latestDate": "20261226",
   "dashboardCount": 1,
@@ -13,10 +13,10 @@
   "encryption": {
     "algorithm": "PBKDF2-SHA256 + AES-256-GCM + gzip",
     "iterations": 10000,
-    "plainBytes": 11642811,
-    "gzipBytes": 772840,
-    "cipherBytes": 772856,
-    "mobileCipherBytes": 173934,
+    "plainBytes": 11643533,
+    "gzipBytes": 773178,
+    "cipherBytes": 773194,
+    "mobileCipherBytes": 173959,
     "layout": "external-bin",
     "shellBytes": 12159
   }
