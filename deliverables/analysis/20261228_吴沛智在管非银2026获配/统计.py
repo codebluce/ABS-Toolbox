@@ -102,6 +102,9 @@ def main():
     wu_nonbank_inst = defaultdict(Decimal)
     wu_nonbank_q = defaultdict(Decimal)
     wu_nonbank_all_venue = Decimal(0)
+    all_nonbank_venue = defaultdict(Decimal)
+    all_nonbank_ex_selfheld = defaultdict(Decimal)
+    selfheld_rows = []
 
     for v in it:
         r = dict(zip(h, v))
@@ -124,10 +127,22 @@ def main():
         if venue in VENUES:
             alloc_venue[venue] += amt
         name = normalize_investor_name(str(r['认购机构'] or '').strip())
+        big, sub = classify(name)
+        cost = str(r.get('成本') or '')
+        is_selfheld = any(t in name or t in cost for t in ('自持', '不出表'))
+        if venue in VENUES and big == '非银系':
+            all_nonbank_venue[venue] += amt
+            if not is_selfheld:
+                all_nonbank_ex_selfheld[venue] += amt
+            else:
+                selfheld_rows.append({
+                    '项目名称': str(r.get('项目名称') or '').strip(),
+                    '簿记日期': d.strftime('%Y-%m-%d'),
+                    '场所': venue, '认购机构': name, '金额(亿元)': num(amt),
+                })
         owner, _ = owner_of(name)
         if owner != '吴沛智':
             continue
-        big, sub = classify(name)
         if big == '非银系':
             wu_nonbank_all_venue += amt
         if venue not in VENUES:
@@ -154,10 +169,12 @@ def main():
         ('合计（银行间+交易所）', VENUES),
     ]
     summary = []
+    nonbank_share = []
     for label, vs in scopes:
         issue = sum(issue_venue[v] for v in vs)
         alloc = sum(alloc_venue[v] for v in vs)
         nb = sum(wu_nonbank_venue[v] for v in vs)
+        all_nb = sum(all_nonbank_ex_selfheld[v] for v in vs)
         summary.append({
             '场所': label,
             '在管非银获配(亿元)': num(nb),
@@ -166,6 +183,12 @@ def main():
             '全部获配规模(亿元)': num(alloc),
             '占全部获配(%)': pct(nb, alloc),
             '项目期数': sum(1 for (venue, _, _) in issue_projects if venue in vs),
+        })
+        nonbank_share.append({
+            '场所': label,
+            '在管非银获配(亿元)': num(nb),
+            '全部非银获配(亿元)': num(all_nb),
+            '占全部非银(%)': pct(nb, all_nb),
         })
 
     venue_detail = []
@@ -181,6 +204,8 @@ def main():
         })
 
     nb_total = sum(wu_nonbank_venue.values(), Decimal(0))
+    all_nb_total = sum(all_nonbank_ex_selfheld.values(), Decimal(0))
+    all_nb_total_raw = sum(all_nonbank_venue.values(), Decimal(0))
     sub_rows = []
     for label in ('公募基金', '券商系', '保险资管', '信托', '其他非银'):
         amt = wu_nonbank_sub[label]
@@ -205,11 +230,17 @@ def main():
         'wu_total_three_venues(亿元)': num(sum(wu_total_venue.values(), Decimal(0))),
         'wu_bank_three_venues(亿元)': num(sum(wu_bank_venue.values(), Decimal(0))),
         'wu_wm_three_venues(亿元)': num(sum(wu_wm_venue.values(), Decimal(0))),
+        'all_nonbank_three_venues_ex_selfheld(亿元)': num(all_nb_total),
+        'all_nonbank_three_venues_including_selfheld(亿元)': num(all_nb_total_raw),
+        'wu_nonbank_share_of_all_nonbank(%)': pct(nb_total, all_nb_total),
+        'wu_nonbank_share_of_all_nonbank_including_selfheld(%)': pct(nb_total, all_nb_total_raw),
         'summary': summary,
+        'nonbank_share': nonbank_share,
         'venue_detail': venue_detail,
         'nonbank_sub': sub_rows,
         'top_institutions': inst_rows[:10],
         'quarterly': q_rows,
+        'selfheld_excluded': selfheld_rows,
         'notes': [
             '仅统计上交所、深交所、银行间，剔除中保登及各类非标；资产类型不限。',
             '负责人口径沿用最新机构管理名单（含已确认人工归属）；非银=剔除银行和理财子。',
@@ -224,12 +255,19 @@ def main():
     with open(OUT / '非银细分.csv', 'w', encoding='utf-8-sig', newline='') as f:
         w = csv.DictWriter(f, fieldnames=list(sub_rows[0].keys()))
         w.writeheader(); w.writerows(sub_rows)
+    with open(OUT / '非银占比.csv', 'w', encoding='utf-8-sig', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=list(nonbank_share[0].keys()))
+        w.writeheader(); w.writerows(nonbank_share)
     (OUT / '结果.json').write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
 
     print(f"吴沛智在管非银（三场所）2026获配 {nb_total:.4f} 亿元")
     for r in summary:
         print(f"{r['场所']:<20} 非银={r['在管非银获配(亿元)']:>9.3f}  发行={r['发行规模(亿元)']:>9.2f}  "
               f"占发行={r['占发行规模(%)']:>6.2f}%  占获配={r['占全部获配(%)']:>6.2f}%")
+    print('\n占全部非银机构：')
+    for r in nonbank_share:
+        print(f"{r['场所']:<20} 吴沛智在管非银={r['在管非银获配(亿元)']:>9.3f}  全部非银={r['全部非银获配(亿元)']:>9.3f}  "
+              f"占比={r['占全部非银(%)']:>6.2f}%")
     print('\n非银细分：')
     for r in sub_rows:
         print(f"  {r['非银细分']:<6} {r['2026获配(亿元)']:>8.3f}  {r['占在管非银(%)']:>5.2f}%")
