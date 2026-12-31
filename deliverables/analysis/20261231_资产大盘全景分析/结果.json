@@ -1,0 +1,6672 @@
+{
+  "meta": {
+    "as_of": {
+      "issuance": "2026-12-25",
+      "underlying_balance": "2026-06-30",
+      "abs_balance": "2026-06-30",
+      "daily_balance": "2026-08-28/2026-08-26",
+      "risk_dynamic": "2026-06-01",
+      "risk_static": "2025-12-31",
+      "client_excel": "2026-06-30"
+    },
+    "sources": {
+      "ledger_2026": "deliverables/ledger/03_final/2026年ABS发行台账-1225-定稿.xlsx",
+      "ledger_2025": "deliverables/ledger/01_source/2025年ABS发行台账.xlsx",
+      "ledger_2024": "deliverables/ledger/01_source/2024年ABS发行台账.xlsx",
+      "asset_distribution": "data/asset_distribution_snapshot.json (JoySpace 资产余额，读取2026-11-14)",
+      "abs_balance": "data/abs_balance_snapshot.json (JoySpace ABS发行-消金，读取2026-11-06)",
+      "risk": "data/risk_performance_snapshot.json (JoySpace 动态池/静态池，读取2026-11-05)",
+      "consumer_daily": "deliverables/dashboards/03_source/consumer_assets/白条大盘余额_20260829092239490.xlsx; deliverables/dashboards/03_source/consumer_assets/金条大盘余额_20260827134213874.xlsx",
+      "client_excel": "京东各类资产基本情况-20260630-交银理财.xlsx"
+    }
+  },
+  "issuance": {
+    "meta": {
+      "2026_cutoff": "2026-12-25",
+      "2025_full_year_end": "2025-12-30",
+      "2025_full_year_scale": 2740.692000000001,
+      "2025_same_period_scale": 2731.3920000000007,
+      "project_dedupe": "序号 + 项目名称"
+    },
+    "2024": {
+      "count": 262,
+      "scale": 2283.9100000000003,
+      "by_group": {
+        "金条": {
+          "count": 103,
+          "scale": 931.8599999999999,
+          "share": 40.8
+        },
+        "白条": {
+          "count": 58,
+          "scale": 527.2,
+          "share": 23.08
+        },
+        "白条取现": {
+          "count": 27,
+          "scale": 229.5,
+          "share": 10.05
+        },
+        "企业主贷": {
+          "count": 22,
+          "scale": 190.0,
+          "share": 8.32
+        },
+        "京保贝保理": {
+          "count": 19,
+          "scale": 180.0,
+          "share": 7.88
+        },
+        "金采": {
+          "count": 14,
+          "scale": 127.0,
+          "share": 5.56
+        },
+        "京企贷": {
+          "count": 10,
+          "scale": 60.0,
+          "share": 2.63
+        },
+        "动产质押": {
+          "count": 4,
+          "scale": 16.0,
+          "share": 0.7
+        },
+        "融资租赁": {
+          "count": 1,
+          "scale": 10.0,
+          "share": 0.44
+        },
+        "外部保理": {
+          "count": 2,
+          "scale": 6.85,
+          "share": 0.3
+        },
+        "其他": {
+          "count": 2,
+          "scale": 5.5,
+          "share": 0.24
+        }
+      },
+      "by_venue": {
+        "未标明": {
+          "count": 262,
+          "scale": 2283.9100000000003,
+          "share": 100.0
+        }
+      },
+      "by_quarter": {
+        "Q1": {
+          "count": 23,
+          "scale": 245.0
+        },
+        "Q2": {
+          "count": 74,
+          "scale": 608.86
+        },
+        "Q3": {
+          "count": 93,
+          "scale": 859.0
+        },
+        "Q4": {
+          "count": 72,
+          "scale": 571.05
+        }
+      }
+    },
+    "2025_full": {
+      "count": 308,
+      "scale": 2740.692000000001,
+      "by_group": {
+        "金条": {
+          "count": 132,
+          "scale": 1258.9999999999993,
+          "share": 45.94
+        },
+        "白条": {
+          "count": 70,
+          "scale": 621.95,
+          "share": 22.69
+        },
+        "白条取现": {
+          "count": 29,
+          "scale": 260.6000000000001,
+          "share": 9.51
+        },
+        "企业主贷": {
+          "count": 21,
+          "scale": 185.0,
+          "share": 6.75
+        },
+        "京保贝保理": {
+          "count": 21,
+          "scale": 175.0,
+          "share": 6.39
+        },
+        "金采": {
+          "count": 18,
+          "scale": 150.0,
+          "share": 5.47
+        },
+        "动产质押": {
+          "count": 7,
+          "scale": 32.0,
+          "share": 1.17
+        },
+        "京企贷": {
+          "count": 4,
+          "scale": 30.0,
+          "share": 1.09
+        },
+        "外部保理": {
+          "count": 5,
+          "scale": 20.042,
+          "share": 0.73
+        },
+        "融资租赁": {
+          "count": 1,
+          "scale": 7.1,
+          "share": 0.26
+        }
+      },
+      "by_venue": {
+        "上交所": {
+          "count": 101,
+          "scale": 903.65,
+          "share": 32.97
+        },
+        "深交所": {
+          "count": 63,
+          "scale": 630.7999999999997,
+          "share": 23.02
+        },
+        "银行间": {
+          "count": 65,
+          "scale": 606.5499999999997,
+          "share": 22.13
+        },
+        "平层非标": {
+          "count": 57,
+          "scale": 383.692,
+          "share": 14.0
+        },
+        "中保登": {
+          "count": 22,
+          "scale": 216.0,
+          "share": 7.88
+        }
+      },
+      "by_quarter": {
+        "Q1": {
+          "count": 95,
+          "scale": 859.6500000000002
+        },
+        "Q2": {
+          "count": 101,
+          "scale": 892.0419999999999
+        },
+        "Q3": {
+          "count": 75,
+          "scale": 673.8000000000001
+        },
+        "Q4": {
+          "count": 37,
+          "scale": 315.20000000000005
+        }
+      }
+    },
+    "2025_same": {
+      "count": 307,
+      "scale": 2731.3920000000007,
+      "by_group": {
+        "金条": {
+          "count": 131,
+          "scale": 1249.6999999999994,
+          "share": 45.75
+        },
+        "白条": {
+          "count": 70,
+          "scale": 621.95,
+          "share": 22.77
+        },
+        "白条取现": {
+          "count": 29,
+          "scale": 260.6000000000001,
+          "share": 9.54
+        },
+        "企业主贷": {
+          "count": 21,
+          "scale": 185.0,
+          "share": 6.77
+        },
+        "京保贝保理": {
+          "count": 21,
+          "scale": 175.0,
+          "share": 6.41
+        },
+        "金采": {
+          "count": 18,
+          "scale": 150.0,
+          "share": 5.49
+        },
+        "动产质押": {
+          "count": 7,
+          "scale": 32.0,
+          "share": 1.17
+        },
+        "京企贷": {
+          "count": 4,
+          "scale": 30.0,
+          "share": 1.1
+        },
+        "外部保理": {
+          "count": 5,
+          "scale": 20.042,
+          "share": 0.73
+        },
+        "融资租赁": {
+          "count": 1,
+          "scale": 7.1,
+          "share": 0.26
+        }
+      },
+      "by_venue": {
+        "上交所": {
+          "count": 101,
+          "scale": 903.65,
+          "share": 33.08
+        },
+        "深交所": {
+          "count": 62,
+          "scale": 621.4999999999998,
+          "share": 22.75
+        },
+        "银行间": {
+          "count": 65,
+          "scale": 606.5499999999997,
+          "share": 22.21
+        },
+        "平层非标": {
+          "count": 57,
+          "scale": 383.692,
+          "share": 14.05
+        },
+        "中保登": {
+          "count": 22,
+          "scale": 216.0,
+          "share": 7.91
+        }
+      },
+      "by_quarter": {
+        "Q1": {
+          "count": 95,
+          "scale": 859.6500000000002
+        },
+        "Q2": {
+          "count": 101,
+          "scale": 892.0419999999999
+        },
+        "Q3": {
+          "count": 75,
+          "scale": 673.8000000000001
+        },
+        "Q4": {
+          "count": 36,
+          "scale": 305.90000000000003
+        }
+      }
+    },
+    "2026": {
+      "count": 201,
+      "scale": 1958.113,
+      "by_group": {
+        "白条": {
+          "count": 52,
+          "scale": 498.7,
+          "share": 25.47
+        },
+        "混发": {
+          "count": 39,
+          "scale": 425.0,
+          "share": 21.7
+        },
+        "企业主贷": {
+          "count": 30,
+          "scale": 299.003,
+          "share": 15.27
+        },
+        "金条": {
+          "count": 28,
+          "scale": 268.80000000000007,
+          "share": 13.73
+        },
+        "京保贝保理": {
+          "count": 21,
+          "scale": 195.0,
+          "share": 9.96
+        },
+        "金采": {
+          "count": 16,
+          "scale": 153.0,
+          "share": 7.81
+        },
+        "白条取现": {
+          "count": 5,
+          "scale": 50.0,
+          "share": 2.55
+        },
+        "融资租赁": {
+          "count": 4,
+          "scale": 30.61,
+          "share": 1.56
+        },
+        "动产质押": {
+          "count": 4,
+          "scale": 20.0,
+          "share": 1.02
+        },
+        "京企贷": {
+          "count": 2,
+          "scale": 18.0,
+          "share": 0.92
+        }
+      },
+      "by_venue": {
+        "上交所": {
+          "count": 100,
+          "scale": 949.1100000000001,
+          "share": 48.47
+        },
+        "银行间": {
+          "count": 53,
+          "scale": 526.0,
+          "share": 26.86
+        },
+        "平层非标": {
+          "count": 18,
+          "scale": 177.0,
+          "share": 9.04
+        },
+        "深交所": {
+          "count": 12,
+          "scale": 138.0,
+          "share": 7.05
+        },
+        "结构化非标": {
+          "count": 5,
+          "scale": 67.0,
+          "share": 3.42
+        },
+        "中保登": {
+          "count": 5,
+          "scale": 55.0,
+          "share": 2.81
+        },
+        "非标": {
+          "count": 8,
+          "scale": 46.003,
+          "share": 2.35
+        }
+      },
+      "by_quarter": {
+        "Q1": {
+          "count": 37,
+          "scale": 361.2
+        },
+        "Q2": {
+          "count": 75,
+          "scale": 748.11
+        },
+        "Q3": {
+          "count": 41,
+          "scale": 379.90299999999996
+        },
+        "Q4": {
+          "count": 48,
+          "scale": 468.9
+        }
+      }
+    },
+    "yoy_same_period": {
+      "total_scale": -773.2790000000007,
+      "total_pct": -28.310802696939895,
+      "by_group": {
+        "京企贷": {
+          "scale_2025": 30.0,
+          "scale_2026": 18.0,
+          "count_2025": 4,
+          "count_2026": 2,
+          "delta": -12.0,
+          "pct": -40.0,
+          "share_2025": 1.1,
+          "share_2026": 0.92,
+          "share_pp": -0.18000000000000005
+        },
+        "京保贝保理": {
+          "scale_2025": 175.0,
+          "scale_2026": 195.0,
+          "count_2025": 21,
+          "count_2026": 21,
+          "delta": 20.0,
+          "pct": 11.428571428571432,
+          "share_2025": 6.41,
+          "share_2026": 9.96,
+          "share_pp": 3.5500000000000007
+        },
+        "企业主贷": {
+          "scale_2025": 185.0,
+          "scale_2026": 299.003,
+          "count_2025": 21,
+          "count_2026": 30,
+          "delta": 114.00299999999999,
+          "pct": 61.623243243243245,
+          "share_2025": 6.77,
+          "share_2026": 15.27,
+          "share_pp": 8.5
+        },
+        "动产质押": {
+          "scale_2025": 32.0,
+          "scale_2026": 20.0,
+          "count_2025": 7,
+          "count_2026": 4,
+          "delta": -12.0,
+          "pct": -37.5,
+          "share_2025": 1.17,
+          "share_2026": 1.02,
+          "share_pp": -0.1499999999999999
+        },
+        "外部保理": {
+          "scale_2025": 20.042,
+          "scale_2026": 0.0,
+          "count_2025": 5,
+          "count_2026": 0,
+          "delta": -20.042,
+          "pct": -100.0,
+          "share_2025": 0.73,
+          "share_2026": 0.0,
+          "share_pp": -0.73
+        },
+        "混发": {
+          "scale_2025": 0.0,
+          "scale_2026": 425.0,
+          "count_2025": 0,
+          "count_2026": 39,
+          "delta": 425.0,
+          "pct": null,
+          "share_2025": 0.0,
+          "share_2026": 21.7,
+          "share_pp": 21.7
+        },
+        "白条": {
+          "scale_2025": 621.95,
+          "scale_2026": 498.7,
+          "count_2025": 70,
+          "count_2026": 52,
+          "delta": -123.25000000000006,
+          "pct": -19.816705522952017,
+          "share_2025": 22.77,
+          "share_2026": 25.47,
+          "share_pp": 2.6999999999999993
+        },
+        "白条取现": {
+          "scale_2025": 260.6000000000001,
+          "scale_2026": 50.0,
+          "count_2025": 29,
+          "count_2026": 5,
+          "delta": -210.60000000000008,
+          "pct": -80.81350729086724,
+          "share_2025": 9.54,
+          "share_2026": 2.55,
+          "share_pp": -6.989999999999999
+        },
+        "融资租赁": {
+          "scale_2025": 7.1,
+          "scale_2026": 30.61,
+          "count_2025": 1,
+          "count_2026": 4,
+          "delta": 23.509999999999998,
+          "pct": 331.1267605633803,
+          "share_2025": 0.26,
+          "share_2026": 1.56,
+          "share_pp": 1.3
+        },
+        "金条": {
+          "scale_2025": 1249.6999999999994,
+          "scale_2026": 268.80000000000007,
+          "count_2025": 131,
+          "count_2026": 28,
+          "delta": -980.8999999999993,
+          "pct": -78.49083780107225,
+          "share_2025": 45.75,
+          "share_2026": 13.73,
+          "share_pp": -32.019999999999996
+        },
+        "金采": {
+          "scale_2025": 150.0,
+          "scale_2026": 153.0,
+          "count_2025": 18,
+          "count_2026": 16,
+          "delta": 3.0,
+          "pct": 2.0000000000000018,
+          "share_2025": 5.49,
+          "share_2026": 7.81,
+          "share_pp": 2.3199999999999994
+        }
+      }
+    },
+    "scope_2025_same": {
+      "standard": {
+        "count": 228,
+        "scale": 2131.7000000000003,
+        "share": 78.04
+      },
+      "nonstandard": {
+        "count": 79,
+        "scale": 599.692,
+        "share": 21.96
+      },
+      "by_group_standard": {
+        "金条": {
+          "count": 91,
+          "scale": 921.6999999999994
+        },
+        "白条": {
+          "count": 47,
+          "scale": 457.9499999999999
+        },
+        "企业主贷": {
+          "count": 21,
+          "scale": 185.0
+        },
+        "京保贝保理": {
+          "count": 21,
+          "scale": 175.0
+        },
+        "白条取现": {
+          "count": 18,
+          "scale": 172.10000000000002
+        },
+        "金采": {
+          "count": 18,
+          "scale": 150.0
+        },
+        "动产质押": {
+          "count": 7,
+          "scale": 32.0
+        },
+        "京企贷": {
+          "count": 3,
+          "scale": 27.0
+        },
+        "融资租赁": {
+          "count": 1,
+          "scale": 7.1
+        },
+        "外部保理": {
+          "count": 1,
+          "scale": 3.85
+        }
+      },
+      "by_group_nonstandard": {
+        "金条": {
+          "count": 40,
+          "scale": 328.0
+        },
+        "白条": {
+          "count": 23,
+          "scale": 164.0
+        },
+        "白条取现": {
+          "count": 11,
+          "scale": 88.5
+        },
+        "外部保理": {
+          "count": 4,
+          "scale": 16.192
+        },
+        "京企贷": {
+          "count": 1,
+          "scale": 3.0
+        }
+      },
+      "by_asset_venue": {
+        "金条": {
+          "上交所": {
+            "count": 39,
+            "scale": 387.20000000000005
+          },
+          "深交所": {
+            "count": 37,
+            "scale": 385.9000000000001
+          },
+          "平层非标": {
+            "count": 24,
+            "scale": 168.0
+          },
+          "中保登": {
+            "count": 16,
+            "scale": 160.0
+          },
+          "银行间": {
+            "count": 15,
+            "scale": 148.60000000000002
+          }
+        },
+        "京企贷": {
+          "深交所": {
+            "count": 2,
+            "scale": 15.0
+          },
+          "上交所": {
+            "count": 1,
+            "scale": 12.0
+          },
+          "平层非标": {
+            "count": 1,
+            "scale": 3.0
+          }
+        },
+        "白条": {
+          "银行间": {
+            "count": 35,
+            "scale": 337.9499999999999
+          },
+          "平层非标": {
+            "count": 19,
+            "scale": 128.0
+          },
+          "深交所": {
+            "count": 7,
+            "scale": 70.0
+          },
+          "上交所": {
+            "count": 5,
+            "scale": 50.0
+          },
+          "中保登": {
+            "count": 4,
+            "scale": 36.0
+          }
+        },
+        "京保贝保理": {
+          "上交所": {
+            "count": 20,
+            "scale": 170.0
+          },
+          "银行间": {
+            "count": 1,
+            "scale": 5.0
+          }
+        },
+        "白条取现": {
+          "深交所": {
+            "count": 15,
+            "scale": 143.5
+          },
+          "平层非标": {
+            "count": 9,
+            "scale": 68.5
+          },
+          "上交所": {
+            "count": 3,
+            "scale": 28.6
+          },
+          "中保登": {
+            "count": 2,
+            "scale": 20.0
+          }
+        },
+        "金采": {
+          "上交所": {
+            "count": 18,
+            "scale": 150.0
+          }
+        },
+        "动产质押": {
+          "上交所": {
+            "count": 7,
+            "scale": 32.0
+          }
+        },
+        "企业主贷": {
+          "银行间": {
+            "count": 14,
+            "scale": 115.0
+          },
+          "上交所": {
+            "count": 7,
+            "scale": 70.0
+          }
+        },
+        "外部保理": {
+          "平层非标": {
+            "count": 4,
+            "scale": 16.192
+          },
+          "上交所": {
+            "count": 1,
+            "scale": 3.85
+          }
+        },
+        "融资租赁": {
+          "深交所": {
+            "count": 1,
+            "scale": 7.1
+          }
+        }
+      }
+    },
+    "scope_2026": {
+      "standard": {
+        "count": 165,
+        "scale": 1613.1100000000001,
+        "share": 82.38
+      },
+      "nonstandard": {
+        "count": 36,
+        "scale": 345.003,
+        "share": 17.62
+      },
+      "by_group_standard": {
+        "白条": {
+          "count": 42,
+          "scale": 426.69999999999993
+        },
+        "混发": {
+          "count": 31,
+          "scale": 313.0
+        },
+        "企业主贷": {
+          "count": 26,
+          "scale": 273.0
+        },
+        "京保贝保理": {
+          "count": 21,
+          "scale": 195.0
+        },
+        "金条": {
+          "count": 16,
+          "scale": 153.79999999999998
+        },
+        "金采": {
+          "count": 16,
+          "scale": 153.0
+        },
+        "融资租赁": {
+          "count": 4,
+          "scale": 30.61
+        },
+        "白条取现": {
+          "count": 3,
+          "scale": 30.0
+        },
+        "动产质押": {
+          "count": 4,
+          "scale": 20.0
+        },
+        "京企贷": {
+          "count": 2,
+          "scale": 18.0
+        }
+      },
+      "by_group_nonstandard": {
+        "金条": {
+          "count": 12,
+          "scale": 115.0
+        },
+        "混发": {
+          "count": 8,
+          "scale": 112.0
+        },
+        "白条": {
+          "count": 10,
+          "scale": 72.0
+        },
+        "企业主贷": {
+          "count": 4,
+          "scale": 26.003
+        },
+        "白条取现": {
+          "count": 2,
+          "scale": 20.0
+        }
+      },
+      "by_asset_venue": {
+        "白条": {
+          "银行间": {
+            "count": 35,
+            "scale": 356.7
+          },
+          "深交所": {
+            "count": 5,
+            "scale": 50.0
+          },
+          "平层非标": {
+            "count": 6,
+            "scale": 45.0
+          },
+          "非标": {
+            "count": 4,
+            "scale": 27.0
+          },
+          "上交所": {
+            "count": 2,
+            "scale": 20.0
+          }
+        },
+        "金条": {
+          "上交所": {
+            "count": 14,
+            "scale": 134.5
+          },
+          "平层非标": {
+            "count": 7,
+            "scale": 65.0
+          },
+          "中保登": {
+            "count": 4,
+            "scale": 45.0
+          },
+          "银行间": {
+            "count": 2,
+            "scale": 19.3
+          },
+          "非标": {
+            "count": 1,
+            "scale": 5.0
+          }
+        },
+        "企业主贷": {
+          "上交所": {
+            "count": 16,
+            "scale": 158.0
+          },
+          "深交所": {
+            "count": 5,
+            "scale": 70.0
+          },
+          "银行间": {
+            "count": 5,
+            "scale": 45.0
+          },
+          "平层非标": {
+            "count": 2,
+            "scale": 17.0
+          },
+          "非标": {
+            "count": 2,
+            "scale": 9.003
+          }
+        },
+        "京企贷": {
+          "深交所": {
+            "count": 2,
+            "scale": 18.0
+          }
+        },
+        "白条取现": {
+          "上交所": {
+            "count": 3,
+            "scale": 30.0
+          },
+          "中保登": {
+            "count": 1,
+            "scale": 10.0
+          },
+          "平层非标": {
+            "count": 1,
+            "scale": 10.0
+          }
+        },
+        "京保贝保理": {
+          "上交所": {
+            "count": 20,
+            "scale": 185.0
+          },
+          "银行间": {
+            "count": 1,
+            "scale": 10.0
+          }
+        },
+        "动产质押": {
+          "上交所": {
+            "count": 4,
+            "scale": 20.0
+          }
+        },
+        "混发": {
+          "上交所": {
+            "count": 21,
+            "scale": 218.0
+          },
+          "银行间": {
+            "count": 10,
+            "scale": 95.0
+          },
+          "结构化非标": {
+            "count": 5,
+            "scale": 67.0
+          },
+          "平层非标": {
+            "count": 2,
+            "scale": 40.0
+          },
+          "非标": {
+            "count": 1,
+            "scale": 5.0
+          }
+        },
+        "金采": {
+          "上交所": {
+            "count": 16,
+            "scale": 153.0
+          }
+        },
+        "融资租赁": {
+          "上交所": {
+            "count": 4,
+            "scale": 30.61
+          }
+        }
+      }
+    },
+    "pricing": {
+      "2025_same": {
+        "standard": {
+          "project_count": 228,
+          "cost_project_count": 228,
+          "total_scale": 2131.7000000000003,
+          "cost_scale": 2131.7000000000003,
+          "coverage": 100.0,
+          "weighted_avg": 2.29
+        },
+        "nonstandard": {
+          "project_count": 79,
+          "cost_project_count": 79,
+          "total_scale": 599.692,
+          "cost_scale": 599.692,
+          "coverage": 100.0,
+          "weighted_avg": 2.751
+        },
+        "all": {
+          "project_count": 307,
+          "cost_project_count": 307,
+          "total_scale": 2731.3920000000007,
+          "cost_scale": 2731.3920000000007,
+          "coverage": 100.0,
+          "weighted_avg": 2.391
+        },
+        "standard_sub": {
+          "project_count": 225,
+          "scale": 2106.7,
+          "weighted_avg": 2.46
+        },
+        "by_group_standard": {
+          "金条": {
+            "project_count": 91,
+            "cost_project_count": 91,
+            "total_scale": 921.6999999999994,
+            "cost_scale": 921.6999999999994,
+            "coverage": 100.0,
+            "weighted_avg": 2.36
+          },
+          "白条": {
+            "project_count": 47,
+            "cost_project_count": 47,
+            "total_scale": 457.9499999999999,
+            "cost_scale": 457.9499999999999,
+            "coverage": 100.0,
+            "weighted_avg": 2.227
+          },
+          "企业主贷": {
+            "project_count": 21,
+            "cost_project_count": 21,
+            "total_scale": 185.0,
+            "cost_scale": 185.0,
+            "coverage": 100.0,
+            "weighted_avg": 2.298
+          },
+          "京保贝保理": {
+            "project_count": 21,
+            "cost_project_count": 21,
+            "total_scale": 175.0,
+            "cost_scale": 175.0,
+            "coverage": 100.0,
+            "weighted_avg": 1.943
+          },
+          "白条取现": {
+            "project_count": 18,
+            "cost_project_count": 18,
+            "total_scale": 172.10000000000002,
+            "cost_scale": 172.10000000000002,
+            "coverage": 100.0,
+            "weighted_avg": 2.413
+          },
+          "金采": {
+            "project_count": 18,
+            "cost_project_count": 18,
+            "total_scale": 150.0,
+            "cost_scale": 150.0,
+            "coverage": 100.0,
+            "weighted_avg": 2.207
+          },
+          "动产质押": {
+            "project_count": 7,
+            "cost_project_count": 7,
+            "total_scale": 32.0,
+            "cost_scale": 32.0,
+            "coverage": 100.0,
+            "weighted_avg": 2.407
+          },
+          "京企贷": {
+            "project_count": 3,
+            "cost_project_count": 3,
+            "total_scale": 27.0,
+            "cost_scale": 27.0,
+            "coverage": 100.0,
+            "weighted_avg": 2.41
+          },
+          "融资租赁": {
+            "project_count": 1,
+            "cost_project_count": 1,
+            "total_scale": 7.1,
+            "cost_scale": 7.1,
+            "coverage": 100.0,
+            "weighted_avg": 2.87
+          },
+          "外部保理": {
+            "project_count": 1,
+            "cost_project_count": 1,
+            "total_scale": 3.85,
+            "cost_scale": 3.85,
+            "coverage": 100.0,
+            "weighted_avg": 3.35
+          }
+        },
+        "by_group_standard_sub": {
+          "京企贷": {
+            "project_count": 3,
+            "scale": 27.0,
+            "weighted_avg": 2.38
+          },
+          "京保贝保理": {
+            "project_count": 20,
+            "scale": 170.0,
+            "weighted_avg": 2.75
+          },
+          "企业主贷": {
+            "project_count": 21,
+            "scale": 185.0,
+            "weighted_avg": 1.98
+          },
+          "动产质押": {
+            "project_count": 7,
+            "scale": 32.0,
+            "weighted_avg": 2.43
+          },
+          "外部保理": {
+            "project_count": 1,
+            "scale": 3.85,
+            "weighted_avg": 3.77
+          },
+          "白条": {
+            "project_count": 46,
+            "scale": 447.9499999999999,
+            "weighted_avg": 2.86
+          },
+          "白条取现": {
+            "project_count": 17,
+            "scale": 162.10000000000002,
+            "weighted_avg": 2.4
+          },
+          "融资租赁": {
+            "project_count": 1,
+            "scale": 7.1,
+            "weighted_avg": 1.56
+          },
+          "金条": {
+            "project_count": 91,
+            "scale": 921.6999999999994,
+            "weighted_avg": 2.39
+          },
+          "金采": {
+            "project_count": 18,
+            "scale": 150.0,
+            "weighted_avg": 2.14
+          }
+        }
+      },
+      "2026": {
+        "standard": {
+          "project_count": 165,
+          "cost_project_count": 160,
+          "total_scale": 1613.1100000000001,
+          "cost_scale": 1568.1100000000001,
+          "coverage": 97.21,
+          "weighted_avg": 2.094
+        },
+        "nonstandard": {
+          "project_count": 36,
+          "cost_project_count": 36,
+          "total_scale": 345.003,
+          "cost_scale": 345.003,
+          "coverage": 100.0,
+          "weighted_avg": 2.672
+        },
+        "all": {
+          "project_count": 201,
+          "cost_project_count": 196,
+          "total_scale": 1958.113,
+          "cost_scale": 1913.113,
+          "coverage": 97.7,
+          "weighted_avg": 2.198
+        },
+        "standard_sub": {
+          "project_count": 164,
+          "scale": 1603.1100000000001,
+          "weighted_avg": 2.14
+        },
+        "by_group_standard": {
+          "白条": {
+            "project_count": 42,
+            "cost_project_count": 42,
+            "total_scale": 426.69999999999993,
+            "cost_scale": 426.69999999999993,
+            "coverage": 100.0,
+            "weighted_avg": 1.945
+          },
+          "混发": {
+            "project_count": 31,
+            "cost_project_count": 31,
+            "total_scale": 313.0,
+            "cost_scale": 313.0,
+            "coverage": 100.0,
+            "weighted_avg": 2.672
+          },
+          "企业主贷": {
+            "project_count": 26,
+            "cost_project_count": 21,
+            "total_scale": 273.0,
+            "cost_scale": 228.0,
+            "coverage": 83.52,
+            "weighted_avg": 2.06
+          },
+          "京保贝保理": {
+            "project_count": 21,
+            "cost_project_count": 21,
+            "total_scale": 195.0,
+            "cost_scale": 195.0,
+            "coverage": 100.0,
+            "weighted_avg": 1.641
+          },
+          "金条": {
+            "project_count": 16,
+            "cost_project_count": 16,
+            "total_scale": 153.79999999999998,
+            "cost_scale": 153.79999999999998,
+            "coverage": 100.0,
+            "weighted_avg": 1.996
+          },
+          "金采": {
+            "project_count": 16,
+            "cost_project_count": 16,
+            "total_scale": 153.0,
+            "cost_scale": 153.0,
+            "coverage": 100.0,
+            "weighted_avg": 1.938
+          },
+          "融资租赁": {
+            "project_count": 4,
+            "cost_project_count": 4,
+            "total_scale": 30.61,
+            "cost_scale": 30.61,
+            "coverage": 100.0,
+            "weighted_avg": 2.837
+          },
+          "白条取现": {
+            "project_count": 3,
+            "cost_project_count": 3,
+            "total_scale": 30.0,
+            "cost_scale": 30.0,
+            "coverage": 100.0,
+            "weighted_avg": 1.953
+          },
+          "动产质押": {
+            "project_count": 4,
+            "cost_project_count": 4,
+            "total_scale": 20.0,
+            "cost_scale": 20.0,
+            "coverage": 100.0,
+            "weighted_avg": 1.961
+          },
+          "京企贷": {
+            "project_count": 2,
+            "cost_project_count": 2,
+            "total_scale": 18.0,
+            "cost_scale": 18.0,
+            "coverage": 100.0,
+            "weighted_avg": 2.172
+          }
+        },
+        "by_group_standard_sub": {
+          "京企贷": {
+            "project_count": 2,
+            "scale": 18.0,
+            "weighted_avg": 2.22
+          },
+          "京保贝保理": {
+            "project_count": 21,
+            "scale": 195.0,
+            "weighted_avg": 2.84
+          },
+          "企业主贷": {
+            "project_count": 26,
+            "scale": 273.0,
+            "weighted_avg": 2.2
+          },
+          "动产质押": {
+            "project_count": 4,
+            "scale": 20.0,
+            "weighted_avg": 2.66
+          },
+          "混发": {
+            "project_count": 31,
+            "scale": 313.0,
+            "weighted_avg": 1.66
+          },
+          "白条": {
+            "project_count": 42,
+            "scale": 426.69999999999993,
+            "weighted_avg": 2.14
+          },
+          "白条取现": {
+            "project_count": 2,
+            "scale": 20.0,
+            "weighted_avg": 2.21
+          },
+          "融资租赁": {
+            "project_count": 4,
+            "scale": 30.61,
+            "weighted_avg": 3.67
+          },
+          "金条": {
+            "project_count": 16,
+            "scale": 153.79999999999998,
+            "weighted_avg": 2.23
+          },
+          "金采": {
+            "project_count": 16,
+            "scale": 153.0,
+            "weighted_avg": 1.61
+          }
+        }
+      }
+    },
+    "validation_2026_1_9_allin": 2.15
+  },
+  "underlying": {
+    "source": "https://joyspace.jd.com/sheets/6DsPlXNgFeEBf7G2ghLx",
+    "sheet": "资产余额",
+    "retrievedAt": "2026-11-14",
+    "unit": "亿元（与原动态池余额一致）",
+    "periods": [
+      "2023-06-01",
+      "2023-09-01",
+      "2023-12-01",
+      "2024-03-01",
+      "2024-05-01",
+      "2024-06-01",
+      "2024-08-01",
+      "2024-09-01",
+      "2024-12-01",
+      "2025-06-01",
+      "2025-12-01",
+      "2026-06-01"
+    ],
+    "latest": {
+      "date": "2026-06-01",
+      "assets": {
+        "白条": {
+          "total": 1470.0,
+          "parts": {
+            "赊销": 746.0,
+            "信托": 268.0,
+            "京东消金": 64.0,
+            "小贷": 52.0,
+            "助贷/联合贷": 340.0
+          },
+          "shares": {
+            "赊销": 50.75,
+            "信托": 18.23,
+            "京东消金": 4.35,
+            "小贷": 3.54,
+            "助贷/联合贷": 23.13
+          }
+        },
+        "金条": {
+          "total": 3700.0,
+          "parts": {
+            "助贷/联合贷": 1910.0,
+            "京东消金": 100.0,
+            "信托": 1540.0,
+            "小贷": 150.0
+          },
+          "shares": {
+            "助贷/联合贷": 51.62,
+            "京东消金": 2.7,
+            "信托": 41.62,
+            "小贷": 4.05
+          }
+        },
+        "白条取现": {
+          "total": 515.0,
+          "parts": {
+            "助贷/联合贷": 121.0,
+            "京东消金": 47.0,
+            "信托": 307.0,
+            "小贷": 40.0
+          },
+          "shares": {
+            "助贷/联合贷": 23.5,
+            "京东消金": 9.13,
+            "信托": 59.61,
+            "小贷": 7.77
+          }
+        }
+      },
+      "channels": {
+        "赊销": 746.0,
+        "信托": 2115.0,
+        "助贷/联合贷": 2371.0,
+        "小贷": 242.0,
+        "京东消金": 211.0
+      },
+      "total": 5685.0,
+      "channel_shares": {
+        "赊销": 13.12,
+        "信托": 37.2,
+        "助贷/联合贷": 41.71,
+        "小贷": 4.26,
+        "京东消金": 3.71
+      }
+    },
+    "selected": {
+      "2023-12": {
+        "date": "2023-12-01",
+        "assets": {
+          "白条": {
+            "total": 1070.0,
+            "parts": {
+              "赊销": 700.0,
+              "信托": 160.0,
+              "京东消金": 0.0,
+              "小贷": 70.0,
+              "助贷/联合贷": 140.0
+            },
+            "shares": {
+              "赊销": 65.42,
+              "信托": 14.95,
+              "京东消金": 0.0,
+              "小贷": 6.54,
+              "助贷/联合贷": 13.08
+            }
+          },
+          "金条": {
+            "total": 2050.0,
+            "parts": {
+              "助贷/联合贷": 1200.0,
+              "京东消金": 0.0,
+              "信托": 720.0,
+              "小贷": 130.0
+            },
+            "shares": {
+              "助贷/联合贷": 58.54,
+              "京东消金": 0.0,
+              "信托": 35.12,
+              "小贷": 6.34
+            }
+          },
+          "白条取现": {
+            "total": 230.0,
+            "parts": {
+              "助贷/联合贷": 40.0,
+              "京东消金": 0.0,
+              "信托": 170.0,
+              "小贷": 20.0
+            },
+            "shares": {
+              "助贷/联合贷": 17.39,
+              "京东消金": 0.0,
+              "信托": 73.91,
+              "小贷": 8.7
+            }
+          }
+        },
+        "channels": {
+          "赊销": 700.0,
+          "信托": 1050.0,
+          "助贷/联合贷": 1380.0,
+          "小贷": 220.0,
+          "京东消金": 0.0
+        },
+        "total": 3350.0,
+        "channel_shares": {
+          "赊销": 20.9,
+          "信托": 31.34,
+          "助贷/联合贷": 41.19,
+          "小贷": 6.57,
+          "京东消金": 0.0
+        }
+      },
+      "2024-12": {
+        "date": "2024-12-01",
+        "assets": {
+          "白条": {
+            "total": 1270.0,
+            "parts": {
+              "赊销": 784.0,
+              "信托": 243.0,
+              "京东消金": 0.0,
+              "小贷": 83.6,
+              "助贷/联合贷": 158.7
+            },
+            "shares": {
+              "赊销": 61.73,
+              "信托": 19.13,
+              "京东消金": 0.0,
+              "小贷": 6.58,
+              "助贷/联合贷": 12.5
+            }
+          },
+          "金条": {
+            "total": 2761.0,
+            "parts": {
+              "助贷/联合贷": 1478.0,
+              "京东消金": 0.0,
+              "信托": 1107.0,
+              "小贷": 175.6
+            },
+            "shares": {
+              "助贷/联合贷": 53.53,
+              "京东消金": 0.0,
+              "信托": 40.09,
+              "小贷": 6.36
+            }
+          },
+          "白条取现": {
+            "total": 396.6,
+            "parts": {
+              "助贷/联合贷": 78.0,
+              "京东消金": 0.0,
+              "信托": 274.0,
+              "小贷": 44.0
+            },
+            "shares": {
+              "助贷/联合贷": 19.67,
+              "京东消金": 0.0,
+              "信托": 69.09,
+              "小贷": 11.09
+            }
+          }
+        },
+        "channels": {
+          "赊销": 784.0,
+          "信托": 1624.0,
+          "助贷/联合贷": 1714.7,
+          "小贷": 303.2,
+          "京东消金": 0.0
+        },
+        "total": 4427.6,
+        "channel_shares": {
+          "赊销": 17.71,
+          "信托": 36.68,
+          "助贷/联合贷": 38.73,
+          "小贷": 6.85,
+          "京东消金": 0.0
+        }
+      },
+      "2025-06": {
+        "date": "2025-06-01",
+        "assets": {
+          "白条": {
+            "total": 1473.0,
+            "parts": {
+              "赊销": 831.0,
+              "信托": 291.0,
+              "京东消金": 0.0,
+              "小贷": 98.0,
+              "助贷/联合贷": 253.0
+            },
+            "shares": {
+              "赊销": 56.42,
+              "信托": 19.76,
+              "京东消金": 0.0,
+              "小贷": 6.65,
+              "助贷/联合贷": 17.18
+            }
+          },
+          "金条": {
+            "total": 3280.0,
+            "parts": {
+              "助贷/联合贷": 1718.0,
+              "京东消金": 0.0,
+              "信托": 1397.0,
+              "小贷": 167.0
+            },
+            "shares": {
+              "助贷/联合贷": 52.38,
+              "京东消金": 0.0,
+              "信托": 42.59,
+              "小贷": 5.09
+            }
+          },
+          "白条取现": {
+            "total": 536.0,
+            "parts": {
+              "助贷/联合贷": 107.0,
+              "京东消金": 0.0,
+              "信托": 375.0,
+              "小贷": 52.0
+            },
+            "shares": {
+              "助贷/联合贷": 19.96,
+              "京东消金": 0.0,
+              "信托": 69.96,
+              "小贷": 9.7
+            }
+          }
+        },
+        "channels": {
+          "赊销": 831.0,
+          "信托": 2063.0,
+          "助贷/联合贷": 2078.0,
+          "小贷": 317.0,
+          "京东消金": 0.0
+        },
+        "total": 5289.0,
+        "channel_shares": {
+          "赊销": 15.71,
+          "信托": 39.01,
+          "助贷/联合贷": 39.29,
+          "小贷": 5.99,
+          "京东消金": 0.0
+        }
+      },
+      "2025-12": {
+        "date": "2025-12-01",
+        "assets": {
+          "白条": {
+            "total": 1426.0,
+            "parts": {
+              "赊销": 753.0,
+              "信托": 258.0,
+              "京东消金": 35.0,
+              "小贷": 81.0,
+              "助贷/联合贷": 299.0
+            },
+            "shares": {
+              "赊销": 52.81,
+              "信托": 18.09,
+              "京东消金": 2.45,
+              "小贷": 5.68,
+              "助贷/联合贷": 20.97
+            }
+          },
+          "金条": {
+            "total": 3417.0,
+            "parts": {
+              "助贷/联合贷": 1695.0,
+              "京东消金": 48.0,
+              "信托": 1531.0,
+              "小贷": 143.0
+            },
+            "shares": {
+              "助贷/联合贷": 49.6,
+              "京东消金": 1.4,
+              "信托": 44.81,
+              "小贷": 4.18
+            }
+          },
+          "白条取现": {
+            "total": 527.0,
+            "parts": {
+              "助贷/联合贷": 133.0,
+              "京东消金": 18.0,
+              "信托": 326.0,
+              "小贷": 50.0
+            },
+            "shares": {
+              "助贷/联合贷": 25.24,
+              "京东消金": 3.42,
+              "信托": 61.86,
+              "小贷": 9.49
+            }
+          }
+        },
+        "channels": {
+          "赊销": 753.0,
+          "信托": 2115.0,
+          "助贷/联合贷": 2127.0,
+          "小贷": 274.0,
+          "京东消金": 101.0
+        },
+        "total": 5370.0,
+        "channel_shares": {
+          "赊销": 14.02,
+          "信托": 39.39,
+          "助贷/联合贷": 39.61,
+          "小贷": 5.1,
+          "京东消金": 1.88
+        }
+      },
+      "2026-06": {
+        "date": "2026-06-01",
+        "assets": {
+          "白条": {
+            "total": 1470.0,
+            "parts": {
+              "赊销": 746.0,
+              "信托": 268.0,
+              "京东消金": 64.0,
+              "小贷": 52.0,
+              "助贷/联合贷": 340.0
+            },
+            "shares": {
+              "赊销": 50.75,
+              "信托": 18.23,
+              "京东消金": 4.35,
+              "小贷": 3.54,
+              "助贷/联合贷": 23.13
+            }
+          },
+          "金条": {
+            "total": 3700.0,
+            "parts": {
+              "助贷/联合贷": 1910.0,
+              "京东消金": 100.0,
+              "信托": 1540.0,
+              "小贷": 150.0
+            },
+            "shares": {
+              "助贷/联合贷": 51.62,
+              "京东消金": 2.7,
+              "信托": 41.62,
+              "小贷": 4.05
+            }
+          },
+          "白条取现": {
+            "total": 515.0,
+            "parts": {
+              "助贷/联合贷": 121.0,
+              "京东消金": 47.0,
+              "信托": 307.0,
+              "小贷": 40.0
+            },
+            "shares": {
+              "助贷/联合贷": 23.5,
+              "京东消金": 9.13,
+              "信托": 59.61,
+              "小贷": 7.77
+            }
+          }
+        },
+        "channels": {
+          "赊销": 746.0,
+          "信托": 2115.0,
+          "助贷/联合贷": 2371.0,
+          "小贷": 242.0,
+          "京东消金": 211.0
+        },
+        "total": 5685.0,
+        "channel_shares": {
+          "赊销": 13.12,
+          "信托": 37.2,
+          "助贷/联合贷": 41.71,
+          "小贷": 4.26,
+          "京东消金": 3.71
+        }
+      }
+    },
+    "records": [
+      {
+        "date": "2023-06-01",
+        "asset": "白条",
+        "channel": "赊销",
+        "amount": 160.0,
+        "asset_total": 1100.0,
+        "share": 14.55
+      },
+      {
+        "date": "2023-06-01",
+        "asset": "白条",
+        "channel": "信托",
+        "amount": 210.0,
+        "asset_total": 1100.0,
+        "share": 19.09
+      },
+      {
+        "date": "2023-06-01",
+        "asset": "白条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1100.0,
+        "share": 0.0
+      },
+      {
+        "date": "2023-06-01",
+        "asset": "白条",
+        "channel": "小贷",
+        "amount": 80.0,
+        "asset_total": 1100.0,
+        "share": 7.27
+      },
+      {
+        "date": "2023-06-01",
+        "asset": "白条",
+        "channel": "助贷/联合贷",
+        "amount": 650.0,
+        "asset_total": 1100.0,
+        "share": 59.09
+      },
+      {
+        "date": "2023-06-01",
+        "asset": "金条",
+        "channel": "助贷/联合贷",
+        "amount": 1100.0,
+        "asset_total": 1820.0,
+        "share": 60.44
+      },
+      {
+        "date": "2023-06-01",
+        "asset": "金条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1820.0,
+        "share": 0.0
+      },
+      {
+        "date": "2023-06-01",
+        "asset": "金条",
+        "channel": "信托",
+        "amount": 560.0,
+        "asset_total": 1820.0,
+        "share": 30.77
+      },
+      {
+        "date": "2023-06-01",
+        "asset": "金条",
+        "channel": "小贷",
+        "amount": 160.0,
+        "asset_total": 1820.0,
+        "share": 8.79
+      },
+      {
+        "date": "2023-06-01",
+        "asset": "白条取现",
+        "channel": "助贷/联合贷",
+        "amount": 14.0,
+        "asset_total": 200.0,
+        "share": 7.0
+      },
+      {
+        "date": "2023-06-01",
+        "asset": "白条取现",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 200.0,
+        "share": 0.0
+      },
+      {
+        "date": "2023-06-01",
+        "asset": "白条取现",
+        "channel": "信托",
+        "amount": 180.0,
+        "asset_total": 200.0,
+        "share": 90.0
+      },
+      {
+        "date": "2023-06-01",
+        "asset": "白条取现",
+        "channel": "小贷",
+        "amount": 6.0,
+        "asset_total": 200.0,
+        "share": 3.0
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "白条",
+        "channel": "赊销",
+        "amount": 660.0,
+        "asset_total": 1060.0,
+        "share": 62.26
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "白条",
+        "channel": "信托",
+        "amount": 160.0,
+        "asset_total": 1060.0,
+        "share": 15.09
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "白条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1060.0,
+        "share": 0.0
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "白条",
+        "channel": "小贷",
+        "amount": 80.0,
+        "asset_total": 1060.0,
+        "share": 7.55
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "白条",
+        "channel": "助贷/联合贷",
+        "amount": 160.0,
+        "asset_total": 1060.0,
+        "share": 15.09
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "金条",
+        "channel": "助贷/联合贷",
+        "amount": 1150.0,
+        "asset_total": 1960.0,
+        "share": 58.67
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "金条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1960.0,
+        "share": 0.0
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "金条",
+        "channel": "信托",
+        "amount": 660.0,
+        "asset_total": 1960.0,
+        "share": 33.67
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "金条",
+        "channel": "小贷",
+        "amount": 150.0,
+        "asset_total": 1960.0,
+        "share": 7.65
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "白条取现",
+        "channel": "助贷/联合贷",
+        "amount": 28.0,
+        "asset_total": 220.0,
+        "share": 12.73
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "白条取现",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 220.0,
+        "share": 0.0
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "白条取现",
+        "channel": "信托",
+        "amount": 180.0,
+        "asset_total": 220.0,
+        "share": 81.82
+      },
+      {
+        "date": "2023-09-01",
+        "asset": "白条取现",
+        "channel": "小贷",
+        "amount": 12.0,
+        "asset_total": 220.0,
+        "share": 5.45
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "白条",
+        "channel": "赊销",
+        "amount": 700.0,
+        "asset_total": 1070.0,
+        "share": 65.42
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "白条",
+        "channel": "信托",
+        "amount": 160.0,
+        "asset_total": 1070.0,
+        "share": 14.95
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "白条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1070.0,
+        "share": 0.0
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "白条",
+        "channel": "小贷",
+        "amount": 70.0,
+        "asset_total": 1070.0,
+        "share": 6.54
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "白条",
+        "channel": "助贷/联合贷",
+        "amount": 140.0,
+        "asset_total": 1070.0,
+        "share": 13.08
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "金条",
+        "channel": "助贷/联合贷",
+        "amount": 1200.0,
+        "asset_total": 2050.0,
+        "share": 58.54
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "金条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 2050.0,
+        "share": 0.0
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "金条",
+        "channel": "信托",
+        "amount": 720.0,
+        "asset_total": 2050.0,
+        "share": 35.12
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "金条",
+        "channel": "小贷",
+        "amount": 130.0,
+        "asset_total": 2050.0,
+        "share": 6.34
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "白条取现",
+        "channel": "助贷/联合贷",
+        "amount": 40.0,
+        "asset_total": 230.0,
+        "share": 17.39
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "白条取现",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 230.0,
+        "share": 0.0
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "白条取现",
+        "channel": "信托",
+        "amount": 170.0,
+        "asset_total": 230.0,
+        "share": 73.91
+      },
+      {
+        "date": "2023-12-01",
+        "asset": "白条取现",
+        "channel": "小贷",
+        "amount": 20.0,
+        "asset_total": 230.0,
+        "share": 8.7
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "白条",
+        "channel": "赊销",
+        "amount": 682.0,
+        "asset_total": 1021.0,
+        "share": 66.8
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "白条",
+        "channel": "信托",
+        "amount": 146.0,
+        "asset_total": 1021.0,
+        "share": 14.3
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "白条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1021.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "白条",
+        "channel": "小贷",
+        "amount": 72.0,
+        "asset_total": 1021.0,
+        "share": 7.05
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "白条",
+        "channel": "助贷/联合贷",
+        "amount": 121.0,
+        "asset_total": 1021.0,
+        "share": 11.85
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "金条",
+        "channel": "助贷/联合贷",
+        "amount": 1100.0,
+        "asset_total": 1931.0,
+        "share": 56.97
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "金条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1931.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "金条",
+        "channel": "信托",
+        "amount": 708.0,
+        "asset_total": 1931.0,
+        "share": 36.66
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "金条",
+        "channel": "小贷",
+        "amount": 123.0,
+        "asset_total": 1931.0,
+        "share": 6.37
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "白条取现",
+        "channel": "助贷/联合贷",
+        "amount": 40.0,
+        "asset_total": 236.0,
+        "share": 16.95
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "白条取现",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 236.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "白条取现",
+        "channel": "信托",
+        "amount": 178.0,
+        "asset_total": 236.0,
+        "share": 75.42
+      },
+      {
+        "date": "2024-03-01",
+        "asset": "白条取现",
+        "channel": "小贷",
+        "amount": 18.0,
+        "asset_total": 236.0,
+        "share": 7.63
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "白条",
+        "channel": "赊销",
+        "amount": 706.0,
+        "asset_total": 1099.0,
+        "share": 64.24
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "白条",
+        "channel": "信托",
+        "amount": 152.0,
+        "asset_total": 1099.0,
+        "share": 13.83
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "白条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1099.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "白条",
+        "channel": "小贷",
+        "amount": 88.0,
+        "asset_total": 1099.0,
+        "share": 8.01
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "白条",
+        "channel": "助贷/联合贷",
+        "amount": 153.0,
+        "asset_total": 1099.0,
+        "share": 13.92
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "金条",
+        "channel": "助贷/联合贷",
+        "amount": 1118.0,
+        "asset_total": 2003.0,
+        "share": 55.82
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "金条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 2003.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "金条",
+        "channel": "信托",
+        "amount": 754.0,
+        "asset_total": 2003.0,
+        "share": 37.64
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "金条",
+        "channel": "小贷",
+        "amount": 131.0,
+        "asset_total": 2003.0,
+        "share": 6.54
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "白条取现",
+        "channel": "助贷/联合贷",
+        "amount": 46.0,
+        "asset_total": 262.0,
+        "share": 17.56
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "白条取现",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 262.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "白条取现",
+        "channel": "信托",
+        "amount": 194.0,
+        "asset_total": 262.0,
+        "share": 74.05
+      },
+      {
+        "date": "2024-05-01",
+        "asset": "白条取现",
+        "channel": "小贷",
+        "amount": 22.0,
+        "asset_total": 262.0,
+        "share": 8.4
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "白条",
+        "channel": "赊销",
+        "amount": 760.0,
+        "asset_total": 1184.0,
+        "share": 64.19
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "白条",
+        "channel": "信托",
+        "amount": 175.0,
+        "asset_total": 1184.0,
+        "share": 14.78
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "白条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1184.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "白条",
+        "channel": "小贷",
+        "amount": 87.0,
+        "asset_total": 1184.0,
+        "share": 7.35
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "白条",
+        "channel": "助贷/联合贷",
+        "amount": 162.0,
+        "asset_total": 1184.0,
+        "share": 13.68
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "金条",
+        "channel": "助贷/联合贷",
+        "amount": 1192.0,
+        "asset_total": 2164.0,
+        "share": 55.08
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "金条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 2164.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "金条",
+        "channel": "信托",
+        "amount": 826.0,
+        "asset_total": 2164.0,
+        "share": 38.17
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "金条",
+        "channel": "小贷",
+        "amount": 146.0,
+        "asset_total": 2164.0,
+        "share": 6.75
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "白条取现",
+        "channel": "助贷/联合贷",
+        "amount": 55.0,
+        "asset_total": 275.0,
+        "share": 20.0
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "白条取现",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 275.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "白条取现",
+        "channel": "信托",
+        "amount": 194.0,
+        "asset_total": 275.0,
+        "share": 70.55
+      },
+      {
+        "date": "2024-06-01",
+        "asset": "白条取现",
+        "channel": "小贷",
+        "amount": 26.0,
+        "asset_total": 275.0,
+        "share": 9.45
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "白条",
+        "channel": "赊销",
+        "amount": 750.0,
+        "asset_total": 1180.0,
+        "share": 63.56
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "白条",
+        "channel": "信托",
+        "amount": 180.0,
+        "asset_total": 1180.0,
+        "share": 15.25
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "白条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1180.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "白条",
+        "channel": "小贷",
+        "amount": 85.0,
+        "asset_total": 1180.0,
+        "share": 7.2
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "白条",
+        "channel": "助贷/联合贷",
+        "amount": 165.0,
+        "asset_total": 1180.0,
+        "share": 13.98
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "金条",
+        "channel": "助贷/联合贷",
+        "amount": 1370.0,
+        "asset_total": 2500.0,
+        "share": 54.8
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "金条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 2500.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "金条",
+        "channel": "信托",
+        "amount": 980.0,
+        "asset_total": 2500.0,
+        "share": 39.2
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "金条",
+        "channel": "小贷",
+        "amount": 150.0,
+        "asset_total": 2500.0,
+        "share": 6.0
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "白条取现",
+        "channel": "助贷/联合贷",
+        "amount": 70.0,
+        "asset_total": 330.0,
+        "share": 21.21
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "白条取现",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 330.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "白条取现",
+        "channel": "信托",
+        "amount": 230.0,
+        "asset_total": 330.0,
+        "share": 69.7
+      },
+      {
+        "date": "2024-08-01",
+        "asset": "白条取现",
+        "channel": "小贷",
+        "amount": 30.0,
+        "asset_total": 330.0,
+        "share": 9.09
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "白条",
+        "channel": "赊销",
+        "amount": 741.0,
+        "asset_total": 1180.0,
+        "share": 62.8
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "白条",
+        "channel": "信托",
+        "amount": 187.0,
+        "asset_total": 1180.0,
+        "share": 15.85
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "白条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1180.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "白条",
+        "channel": "小贷",
+        "amount": 85.0,
+        "asset_total": 1180.0,
+        "share": 7.2
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "白条",
+        "channel": "助贷/联合贷",
+        "amount": 166.0,
+        "asset_total": 1180.0,
+        "share": 14.07
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "金条",
+        "channel": "助贷/联合贷",
+        "amount": 1385.0,
+        "asset_total": 2593.0,
+        "share": 53.41
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "金条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 2593.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "金条",
+        "channel": "信托",
+        "amount": 1062.0,
+        "asset_total": 2593.0,
+        "share": 40.96
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "金条",
+        "channel": "小贷",
+        "amount": 146.0,
+        "asset_total": 2593.0,
+        "share": 5.63
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "白条取现",
+        "channel": "助贷/联合贷",
+        "amount": 71.0,
+        "asset_total": 339.0,
+        "share": 20.94
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "白条取现",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 339.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "白条取现",
+        "channel": "信托",
+        "amount": 234.0,
+        "asset_total": 339.0,
+        "share": 69.03
+      },
+      {
+        "date": "2024-09-01",
+        "asset": "白条取现",
+        "channel": "小贷",
+        "amount": 33.0,
+        "asset_total": 339.0,
+        "share": 9.73
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "白条",
+        "channel": "赊销",
+        "amount": 784.0,
+        "asset_total": 1270.0,
+        "share": 61.73
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "白条",
+        "channel": "信托",
+        "amount": 243.0,
+        "asset_total": 1270.0,
+        "share": 19.13
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "白条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1270.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "白条",
+        "channel": "小贷",
+        "amount": 83.6,
+        "asset_total": 1270.0,
+        "share": 6.58
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "白条",
+        "channel": "助贷/联合贷",
+        "amount": 158.7,
+        "asset_total": 1270.0,
+        "share": 12.5
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "金条",
+        "channel": "助贷/联合贷",
+        "amount": 1478.0,
+        "asset_total": 2761.0,
+        "share": 53.53
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "金条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 2761.0,
+        "share": 0.0
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "金条",
+        "channel": "信托",
+        "amount": 1107.0,
+        "asset_total": 2761.0,
+        "share": 40.09
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "金条",
+        "channel": "小贷",
+        "amount": 175.6,
+        "asset_total": 2761.0,
+        "share": 6.36
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "白条取现",
+        "channel": "助贷/联合贷",
+        "amount": 78.0,
+        "asset_total": 396.6,
+        "share": 19.67
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "白条取现",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 396.6,
+        "share": 0.0
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "白条取现",
+        "channel": "信托",
+        "amount": 274.0,
+        "asset_total": 396.6,
+        "share": 69.09
+      },
+      {
+        "date": "2024-12-01",
+        "asset": "白条取现",
+        "channel": "小贷",
+        "amount": 44.0,
+        "asset_total": 396.6,
+        "share": 11.09
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "白条",
+        "channel": "赊销",
+        "amount": 831.0,
+        "asset_total": 1473.0,
+        "share": 56.42
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "白条",
+        "channel": "信托",
+        "amount": 291.0,
+        "asset_total": 1473.0,
+        "share": 19.76
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "白条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 1473.0,
+        "share": 0.0
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "白条",
+        "channel": "小贷",
+        "amount": 98.0,
+        "asset_total": 1473.0,
+        "share": 6.65
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "白条",
+        "channel": "助贷/联合贷",
+        "amount": 253.0,
+        "asset_total": 1473.0,
+        "share": 17.18
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "金条",
+        "channel": "助贷/联合贷",
+        "amount": 1718.0,
+        "asset_total": 3280.0,
+        "share": 52.38
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "金条",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 3280.0,
+        "share": 0.0
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "金条",
+        "channel": "信托",
+        "amount": 1397.0,
+        "asset_total": 3280.0,
+        "share": 42.59
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "金条",
+        "channel": "小贷",
+        "amount": 167.0,
+        "asset_total": 3280.0,
+        "share": 5.09
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "白条取现",
+        "channel": "助贷/联合贷",
+        "amount": 107.0,
+        "asset_total": 536.0,
+        "share": 19.96
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "白条取现",
+        "channel": "京东消金",
+        "amount": 0.0,
+        "asset_total": 536.0,
+        "share": 0.0
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "白条取现",
+        "channel": "信托",
+        "amount": 375.0,
+        "asset_total": 536.0,
+        "share": 69.96
+      },
+      {
+        "date": "2025-06-01",
+        "asset": "白条取现",
+        "channel": "小贷",
+        "amount": 52.0,
+        "asset_total": 536.0,
+        "share": 9.7
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "白条",
+        "channel": "赊销",
+        "amount": 753.0,
+        "asset_total": 1426.0,
+        "share": 52.81
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "白条",
+        "channel": "信托",
+        "amount": 258.0,
+        "asset_total": 1426.0,
+        "share": 18.09
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "白条",
+        "channel": "京东消金",
+        "amount": 35.0,
+        "asset_total": 1426.0,
+        "share": 2.45
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "白条",
+        "channel": "小贷",
+        "amount": 81.0,
+        "asset_total": 1426.0,
+        "share": 5.68
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "白条",
+        "channel": "助贷/联合贷",
+        "amount": 299.0,
+        "asset_total": 1426.0,
+        "share": 20.97
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "金条",
+        "channel": "助贷/联合贷",
+        "amount": 1695.0,
+        "asset_total": 3417.0,
+        "share": 49.6
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "金条",
+        "channel": "京东消金",
+        "amount": 48.0,
+        "asset_total": 3417.0,
+        "share": 1.4
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "金条",
+        "channel": "信托",
+        "amount": 1531.0,
+        "asset_total": 3417.0,
+        "share": 44.81
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "金条",
+        "channel": "小贷",
+        "amount": 143.0,
+        "asset_total": 3417.0,
+        "share": 4.18
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "白条取现",
+        "channel": "助贷/联合贷",
+        "amount": 133.0,
+        "asset_total": 527.0,
+        "share": 25.24
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "白条取现",
+        "channel": "京东消金",
+        "amount": 18.0,
+        "asset_total": 527.0,
+        "share": 3.42
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "白条取现",
+        "channel": "信托",
+        "amount": 326.0,
+        "asset_total": 527.0,
+        "share": 61.86
+      },
+      {
+        "date": "2025-12-01",
+        "asset": "白条取现",
+        "channel": "小贷",
+        "amount": 50.0,
+        "asset_total": 527.0,
+        "share": 9.49
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "白条",
+        "channel": "赊销",
+        "amount": 746.0,
+        "asset_total": 1470.0,
+        "share": 50.75
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "白条",
+        "channel": "信托",
+        "amount": 268.0,
+        "asset_total": 1470.0,
+        "share": 18.23
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "白条",
+        "channel": "京东消金",
+        "amount": 64.0,
+        "asset_total": 1470.0,
+        "share": 4.35
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "白条",
+        "channel": "小贷",
+        "amount": 52.0,
+        "asset_total": 1470.0,
+        "share": 3.54
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "白条",
+        "channel": "助贷/联合贷",
+        "amount": 340.0,
+        "asset_total": 1470.0,
+        "share": 23.13
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "金条",
+        "channel": "助贷/联合贷",
+        "amount": 1910.0,
+        "asset_total": 3700.0,
+        "share": 51.62
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "金条",
+        "channel": "京东消金",
+        "amount": 100.0,
+        "asset_total": 3700.0,
+        "share": 2.7
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "金条",
+        "channel": "信托",
+        "amount": 1540.0,
+        "asset_total": 3700.0,
+        "share": 41.62
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "金条",
+        "channel": "小贷",
+        "amount": 150.0,
+        "asset_total": 3700.0,
+        "share": 4.05
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "白条取现",
+        "channel": "助贷/联合贷",
+        "amount": 121.0,
+        "asset_total": 515.0,
+        "share": 23.5
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "白条取现",
+        "channel": "京东消金",
+        "amount": 47.0,
+        "asset_total": 515.0,
+        "share": 9.13
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "白条取现",
+        "channel": "信托",
+        "amount": 307.0,
+        "asset_total": 515.0,
+        "share": 59.61
+      },
+      {
+        "date": "2026-06-01",
+        "asset": "白条取现",
+        "channel": "小贷",
+        "amount": 40.0,
+        "asset_total": 515.0,
+        "share": 7.77
+      }
+    ]
+  },
+  "abs_balance": {
+    "periods": [
+      {
+        "date": "2023-12-31",
+        "total": 1532.9,
+        "channels": {
+          "上交所": 615.0,
+          "深交所": 442.9,
+          "银行间": 20.0,
+          "中保登": 120.0,
+          "非标": 335.0
+        },
+        "standard": 1077.9,
+        "nonstandard": 455.0,
+        "standard_share": 70.32,
+        "groups": {
+          "白条": 692.9,
+          "金条": 677.0,
+          "白条取现": 163.0
+        },
+        "records": [
+          {
+            "name": "赊销白条",
+            "channels": {
+              "上交所": 190.0,
+              "深交所": 304.0,
+              "银行间": 20.0,
+              "中保登": 0.0,
+              "非标": 38.0
+            },
+            "total": 552.0,
+            "sourceRow": 29,
+            "sourceColumns": {
+              "上交所": [
+                29,
+                5
+              ],
+              "深交所": [
+                29,
+                6
+              ],
+              "银行间": [
+                29,
+                7
+              ],
+              "中保登": [
+                29,
+                8
+              ],
+              "非标": [
+                29,
+                9
+              ]
+            }
+          },
+          {
+            "name": "小贷白条",
+            "channels": {
+              "上交所": 20.0,
+              "深交所": 13.9,
+              "银行间": 0.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 33.9,
+            "sourceRow": 30,
+            "sourceColumns": {
+              "上交所": [
+                30,
+                5
+              ],
+              "深交所": [
+                30,
+                6
+              ],
+              "银行间": [
+                30,
+                7
+              ],
+              "中保登": [
+                30,
+                8
+              ],
+              "非标": [
+                30,
+                9
+              ]
+            }
+          },
+          {
+            "name": "信托白条",
+            "channels": {
+              "上交所": 0.0,
+              "深交所": 0.0,
+              "银行间": 0.0,
+              "中保登": 10.0,
+              "非标": 97.0
+            },
+            "total": 107.0,
+            "sourceRow": 31,
+            "sourceColumns": {
+              "上交所": [
+                31,
+                5
+              ],
+              "深交所": [
+                31,
+                6
+              ],
+              "银行间": [
+                31,
+                7
+              ],
+              "中保登": [
+                31,
+                8
+              ],
+              "非标": [
+                31,
+                9
+              ]
+            }
+          },
+          {
+            "name": "信托金条",
+            "channels": {
+              "上交所": 275.0,
+              "深交所": 100.0,
+              "银行间": 0.0,
+              "中保登": 70.0,
+              "非标": 157.0
+            },
+            "total": 602.0,
+            "sourceRow": 32,
+            "sourceColumns": {
+              "上交所": [
+                32,
+                5
+              ],
+              "深交所": [
+                32,
+                6
+              ],
+              "银行间": [
+                32,
+                7
+              ],
+              "中保登": [
+                32,
+                8
+              ],
+              "非标": [
+                32,
+                9
+              ]
+            }
+          },
+          {
+            "name": "小贷金条",
+            "channels": {
+              "上交所": 50.0,
+              "深交所": 25.0,
+              "银行间": 0.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 75.0,
+            "sourceRow": 33,
+            "sourceColumns": {
+              "上交所": [
+                33,
+                5
+              ],
+              "深交所": [
+                33,
+                6
+              ],
+              "银行间": [
+                33,
+                7
+              ],
+              "中保登": [
+                33,
+                8
+              ],
+              "非标": [
+                33,
+                9
+              ]
+            }
+          },
+          {
+            "name": "信托白取",
+            "channels": {
+              "上交所": 80.0,
+              "深交所": 0.0,
+              "银行间": 0.0,
+              "中保登": 40.0,
+              "非标": 43.0
+            },
+            "total": 163.0,
+            "sourceRow": 34,
+            "sourceColumns": {
+              "上交所": [
+                34,
+                5
+              ],
+              "深交所": [
+                34,
+                6
+              ],
+              "银行间": [
+                34,
+                7
+              ],
+              "中保登": [
+                34,
+                8
+              ],
+              "非标": [
+                34,
+                9
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2024-06-30",
+        "total": 1694.3,
+        "channels": {
+          "上交所": 532.9,
+          "深交所": 608.4,
+          "银行间": 180.0,
+          "中保登": 86.0,
+          "非标": 287.0
+        },
+        "standard": 1321.3,
+        "nonstandard": 373.0,
+        "standard_share": 77.99,
+        "groups": {
+          "白条": 747.1999999999999,
+          "金条": 772.6,
+          "白条取现": 174.5
+        },
+        "records": [
+          {
+            "name": "赊销白条",
+            "channels": {
+              "上交所": 162.9,
+              "深交所": 244.5,
+              "银行间": 180.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 587.4,
+            "sourceRow": 29,
+            "sourceColumns": {
+              "上交所": [
+                29,
+                14
+              ],
+              "深交所": [
+                29,
+                15
+              ],
+              "银行间": [
+                29,
+                16
+              ],
+              "中保登": [
+                29,
+                17
+              ],
+              "非标": [
+                29,
+                18
+              ]
+            }
+          },
+          {
+            "name": "小贷白条",
+            "channels": {
+              "上交所": 30.0,
+              "深交所": 13.9,
+              "银行间": 0.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 43.9,
+            "sourceRow": 30,
+            "sourceColumns": {
+              "上交所": [
+                30,
+                14
+              ],
+              "深交所": [
+                30,
+                15
+              ],
+              "银行间": [
+                30,
+                16
+              ],
+              "中保登": [
+                30,
+                17
+              ],
+              "非标": [
+                30,
+                18
+              ]
+            }
+          },
+          {
+            "name": "信托白条",
+            "channels": {
+              "上交所": 0.0,
+              "深交所": 0.0,
+              "银行间": 0.0,
+              "中保登": 10.0,
+              "非标": 105.9
+            },
+            "total": 115.9,
+            "sourceRow": 31,
+            "sourceColumns": {
+              "上交所": [
+                31,
+                14
+              ],
+              "深交所": [
+                31,
+                15
+              ],
+              "银行间": [
+                31,
+                16
+              ],
+              "中保登": [
+                31,
+                17
+              ],
+              "非标": [
+                31,
+                18
+              ]
+            }
+          },
+          {
+            "name": "信托金条",
+            "channels": {
+              "上交所": 210.0,
+              "深交所": 270.0,
+              "银行间": 0.0,
+              "中保登": 56.0,
+              "非标": 156.6
+            },
+            "total": 692.6,
+            "sourceRow": 32,
+            "sourceColumns": {
+              "上交所": [
+                32,
+                14
+              ],
+              "深交所": [
+                32,
+                15
+              ],
+              "银行间": [
+                32,
+                16
+              ],
+              "中保登": [
+                32,
+                17
+              ],
+              "非标": [
+                32,
+                18
+              ]
+            }
+          },
+          {
+            "name": "小贷金条",
+            "channels": {
+              "上交所": 60.0,
+              "深交所": 20.0,
+              "银行间": 0.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 80.0,
+            "sourceRow": 33,
+            "sourceColumns": {
+              "上交所": [
+                33,
+                14
+              ],
+              "深交所": [
+                33,
+                15
+              ],
+              "银行间": [
+                33,
+                16
+              ],
+              "中保登": [
+                33,
+                17
+              ],
+              "非标": [
+                33,
+                18
+              ]
+            }
+          },
+          {
+            "name": "信托白取",
+            "channels": {
+              "上交所": 70.0,
+              "深交所": 60.0,
+              "银行间": 0.0,
+              "中保登": 20.0,
+              "非标": 24.5
+            },
+            "total": 174.5,
+            "sourceRow": 34,
+            "sourceColumns": {
+              "上交所": [
+                34,
+                14
+              ],
+              "深交所": [
+                34,
+                15
+              ],
+              "银行间": [
+                34,
+                16
+              ],
+              "中保登": [
+                34,
+                17
+              ],
+              "非标": [
+                34,
+                18
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2024-09-30",
+        "total": 1965.72,
+        "channels": {
+          "上交所": 594.65,
+          "深交所": 600.0,
+          "银行间": 330.0,
+          "中保登": 70.0,
+          "非标": 371.07
+        },
+        "standard": 1524.65,
+        "nonstandard": 441.06999999999994,
+        "standard_share": 77.56,
+        "groups": {
+          "白条": 790.65,
+          "金条": 985.57,
+          "白条取现": 189.5
+        },
+        "records": [
+          {
+            "name": "赊销白条",
+            "channels": {
+              "上交所": 135.0,
+              "深交所": 180.0,
+              "银行间": 290.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 605.0,
+            "sourceRow": 29,
+            "sourceColumns": {
+              "上交所": [
+                29,
+                31
+              ],
+              "深交所": [
+                29,
+                32
+              ],
+              "银行间": [
+                29,
+                33
+              ],
+              "中保登": [
+                29,
+                34
+              ],
+              "非标": [
+                29,
+                35
+              ]
+            }
+          },
+          {
+            "name": "小贷白条",
+            "channels": {
+              "上交所": 29.65,
+              "深交所": 10.0,
+              "银行间": 10.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 49.65,
+            "sourceRow": 30,
+            "sourceColumns": {
+              "上交所": [
+                30,
+                31
+              ],
+              "深交所": [
+                30,
+                32
+              ],
+              "银行间": [
+                30,
+                33
+              ],
+              "中保登": [
+                30,
+                34
+              ],
+              "非标": [
+                30,
+                35
+              ]
+            }
+          },
+          {
+            "name": "信托白条",
+            "channels": {
+              "上交所": 0.0,
+              "深交所": 0.0,
+              "银行间": 0.0,
+              "中保登": 10.0,
+              "非标": 126.0
+            },
+            "total": 136.0,
+            "sourceRow": 31,
+            "sourceColumns": {
+              "上交所": [
+                31,
+                31
+              ],
+              "深交所": [
+                31,
+                32
+              ],
+              "银行间": [
+                31,
+                33
+              ],
+              "中保登": [
+                31,
+                34
+              ],
+              "非标": [
+                31,
+                35
+              ]
+            }
+          },
+          {
+            "name": "信托金条",
+            "channels": {
+              "上交所": 340.0,
+              "深交所": 280.0,
+              "银行间": 30.0,
+              "中保登": 60.0,
+              "非标": 185.57
+            },
+            "total": 895.57,
+            "sourceRow": 32,
+            "sourceColumns": {
+              "上交所": [
+                32,
+                31
+              ],
+              "深交所": [
+                32,
+                32
+              ],
+              "银行间": [
+                32,
+                33
+              ],
+              "中保登": [
+                32,
+                34
+              ],
+              "非标": [
+                32,
+                35
+              ]
+            }
+          },
+          {
+            "name": "小贷金条",
+            "channels": {
+              "上交所": 50.0,
+              "深交所": 40.0,
+              "银行间": 0.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 90.0,
+            "sourceRow": 33,
+            "sourceColumns": {
+              "上交所": [
+                33,
+                31
+              ],
+              "深交所": [
+                33,
+                32
+              ],
+              "银行间": [
+                33,
+                33
+              ],
+              "中保登": [
+                33,
+                34
+              ],
+              "非标": [
+                33,
+                35
+              ]
+            }
+          },
+          {
+            "name": "信托白取",
+            "channels": {
+              "上交所": 40.0,
+              "深交所": 90.0,
+              "银行间": 0.0,
+              "中保登": 0.0,
+              "非标": 59.5
+            },
+            "total": 189.5,
+            "sourceRow": 34,
+            "sourceColumns": {
+              "上交所": [
+                34,
+                31
+              ],
+              "深交所": [
+                34,
+                32
+              ],
+              "银行间": [
+                34,
+                33
+              ],
+              "中保登": [
+                34,
+                34
+              ],
+              "非标": [
+                34,
+                35
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2024-12-31",
+        "total": 2087.42,
+        "channels": {
+          "上交所": 525.72,
+          "深交所": 570.0,
+          "银行间": 450.0,
+          "中保登": 130.0,
+          "非标": 411.7
+        },
+        "standard": 1545.72,
+        "nonstandard": 541.7,
+        "standard_share": 74.05,
+        "groups": {
+          "白条": 812.2,
+          "金条": 1045.72,
+          "白条取现": 229.5
+        },
+        "records": [
+          {
+            "name": "赊销白条",
+            "channels": {
+              "上交所": 70.0,
+              "深交所": 170.0,
+              "银行间": 360.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 600.0,
+            "sourceRow": 29,
+            "sourceColumns": {
+              "上交所": [
+                29,
+                40
+              ],
+              "深交所": [
+                29,
+                41
+              ],
+              "银行间": [
+                29,
+                42
+              ],
+              "中保登": [
+                29,
+                43
+              ],
+              "非标": [
+                29,
+                44
+              ]
+            }
+          },
+          {
+            "name": "小贷白条",
+            "channels": {
+              "上交所": 10.0,
+              "深交所": 10.0,
+              "银行间": 40.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 60.0,
+            "sourceRow": 30,
+            "sourceColumns": {
+              "上交所": [
+                30,
+                40
+              ],
+              "深交所": [
+                30,
+                41
+              ],
+              "银行间": [
+                30,
+                42
+              ],
+              "中保登": [
+                30,
+                43
+              ],
+              "非标": [
+                30,
+                44
+              ]
+            }
+          },
+          {
+            "name": "信托白条",
+            "channels": {
+              "上交所": 0.0,
+              "深交所": 0.0,
+              "银行间": 0.0,
+              "中保登": 10.0,
+              "非标": 142.2
+            },
+            "total": 152.2,
+            "sourceRow": 31,
+            "sourceColumns": {
+              "上交所": [
+                31,
+                40
+              ],
+              "深交所": [
+                31,
+                41
+              ],
+              "银行间": [
+                31,
+                42
+              ],
+              "中保登": [
+                31,
+                43
+              ],
+              "非标": [
+                31,
+                44
+              ]
+            }
+          },
+          {
+            "name": "信托金条",
+            "channels": {
+              "上交所": 355.72,
+              "深交所": 250.0,
+              "银行间": 50.0,
+              "中保登": 120.0,
+              "非标": 180.0
+            },
+            "total": 955.72,
+            "sourceRow": 32,
+            "sourceColumns": {
+              "上交所": [
+                32,
+                40
+              ],
+              "深交所": [
+                32,
+                41
+              ],
+              "银行间": [
+                32,
+                42
+              ],
+              "中保登": [
+                32,
+                43
+              ],
+              "非标": [
+                32,
+                44
+              ]
+            }
+          },
+          {
+            "name": "小贷金条",
+            "channels": {
+              "上交所": 50.0,
+              "深交所": 40.0,
+              "银行间": 0.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 90.0,
+            "sourceRow": 33,
+            "sourceColumns": {
+              "上交所": [
+                33,
+                40
+              ],
+              "深交所": [
+                33,
+                41
+              ],
+              "银行间": [
+                33,
+                42
+              ],
+              "中保登": [
+                33,
+                43
+              ],
+              "非标": [
+                33,
+                44
+              ]
+            }
+          },
+          {
+            "name": "信托白取",
+            "channels": {
+              "上交所": 40.0,
+              "深交所": 100.0,
+              "银行间": 0.0,
+              "中保登": 0.0,
+              "非标": 89.5
+            },
+            "total": 229.5,
+            "sourceRow": 34,
+            "sourceColumns": {
+              "上交所": [
+                34,
+                40
+              ],
+              "深交所": [
+                34,
+                41
+              ],
+              "银行间": [
+                34,
+                42
+              ],
+              "中保登": [
+                34,
+                43
+              ],
+              "非标": [
+                34,
+                44
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2025-03-31",
+        "total": 2360.7,
+        "channels": {
+          "上交所": 433.0,
+          "深交所": 664.0,
+          "银行间": 570.0,
+          "中保登": 190.0,
+          "非标": 503.7
+        },
+        "standard": 1667.0,
+        "nonstandard": 693.6999999999998,
+        "standard_share": 70.61,
+        "groups": {
+          "白条": 873.2,
+          "金条": 1208.0,
+          "白条取现": 279.5
+        },
+        "records": [
+          {
+            "name": "赊销白条",
+            "channels": {
+              "上交所": 63.0,
+              "深交所": 144.0,
+              "银行间": 420.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 627.0,
+            "sourceRow": 29,
+            "sourceColumns": {
+              "上交所": [
+                29,
+                49
+              ],
+              "深交所": [
+                29,
+                50
+              ],
+              "银行间": [
+                29,
+                51
+              ],
+              "中保登": [
+                29,
+                52
+              ],
+              "非标": [
+                29,
+                53
+              ]
+            }
+          },
+          {
+            "name": "小贷白条",
+            "channels": {
+              "上交所": 10.0,
+              "深交所": 10.0,
+              "银行间": 40.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 60.0,
+            "sourceRow": 30,
+            "sourceColumns": {
+              "上交所": [
+                30,
+                49
+              ],
+              "深交所": [
+                30,
+                50
+              ],
+              "银行间": [
+                30,
+                51
+              ],
+              "中保登": [
+                30,
+                52
+              ],
+              "非标": [
+                30,
+                53
+              ]
+            }
+          },
+          {
+            "name": "信托白条",
+            "channels": {
+              "上交所": 0.0,
+              "深交所": 0.0,
+              "银行间": 0.0,
+              "中保登": 10.0,
+              "非标": 176.2
+            },
+            "total": 186.2,
+            "sourceRow": 31,
+            "sourceColumns": {
+              "上交所": [
+                31,
+                49
+              ],
+              "深交所": [
+                31,
+                50
+              ],
+              "银行间": [
+                31,
+                51
+              ],
+              "中保登": [
+                31,
+                52
+              ],
+              "非标": [
+                31,
+                53
+              ]
+            }
+          },
+          {
+            "name": "信托金条",
+            "channels": {
+              "上交所": 260.0,
+              "深交所": 350.0,
+              "银行间": 110.0,
+              "中保登": 170.0,
+              "非标": 218.0
+            },
+            "total": 1108.0,
+            "sourceRow": 32,
+            "sourceColumns": {
+              "上交所": [
+                32,
+                49
+              ],
+              "深交所": [
+                32,
+                50
+              ],
+              "银行间": [
+                32,
+                51
+              ],
+              "中保登": [
+                32,
+                52
+              ],
+              "非标": [
+                32,
+                53
+              ]
+            }
+          },
+          {
+            "name": "小贷金条",
+            "channels": {
+              "上交所": 60.0,
+              "深交所": 40.0,
+              "银行间": 0.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 100.0,
+            "sourceRow": 33,
+            "sourceColumns": {
+              "上交所": [
+                33,
+                49
+              ],
+              "深交所": [
+                33,
+                50
+              ],
+              "银行间": [
+                33,
+                51
+              ],
+              "中保登": [
+                33,
+                52
+              ],
+              "非标": [
+                33,
+                53
+              ]
+            }
+          },
+          {
+            "name": "信托白取",
+            "channels": {
+              "上交所": 40.0,
+              "深交所": 120.0,
+              "银行间": 0.0,
+              "中保登": 10.0,
+              "非标": 109.5
+            },
+            "total": 279.5,
+            "sourceRow": 34,
+            "sourceColumns": {
+              "上交所": [
+                34,
+                49
+              ],
+              "深交所": [
+                34,
+                50
+              ],
+              "银行间": [
+                34,
+                51
+              ],
+              "中保登": [
+                34,
+                52
+              ],
+              "非标": [
+                34,
+                53
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2025-06-30",
+        "total": 2567.1874399999997,
+        "channels": {
+          "上交所": 392.76256,
+          "深交所": 686.6248800000001,
+          "银行间": 680.0,
+          "中保登": 230.0,
+          "非标": 577.8
+        },
+        "standard": 1759.38744,
+        "nonstandard": 807.7999999999997,
+        "standard_share": 68.53,
+        "groups": {
+          "白条": 945.58744,
+          "金条": 1278.1,
+          "白条取现": 343.5
+        },
+        "records": [
+          {
+            "name": "赊销白条",
+            "channels": {
+              "上交所": 52.76256,
+              "深交所": 126.62488,
+              "银行间": 480.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 659.38744,
+            "sourceRow": 29,
+            "sourceColumns": {
+              "上交所": [
+                29,
+                60
+              ],
+              "深交所": [
+                29,
+                61
+              ],
+              "银行间": [
+                29,
+                62
+              ],
+              "中保登": [
+                29,
+                63
+              ],
+              "非标": [
+                29,
+                64
+              ]
+            }
+          },
+          {
+            "name": "小贷白条",
+            "channels": {
+              "上交所": 10.0,
+              "深交所": 10.0,
+              "银行间": 40.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 60.0,
+            "sourceRow": 30,
+            "sourceColumns": {
+              "上交所": [
+                30,
+                60
+              ],
+              "深交所": [
+                30,
+                61
+              ],
+              "银行间": [
+                30,
+                62
+              ],
+              "中保登": [
+                30,
+                63
+              ],
+              "非标": [
+                30,
+                64
+              ]
+            }
+          },
+          {
+            "name": "信托白条",
+            "channels": {
+              "上交所": 0.0,
+              "深交所": 0.0,
+              "银行间": 0.0,
+              "中保登": 16.0,
+              "非标": 210.2
+            },
+            "total": 226.2,
+            "sourceRow": 31,
+            "sourceColumns": {
+              "上交所": [
+                31,
+                60
+              ],
+              "深交所": [
+                31,
+                61
+              ],
+              "银行间": [
+                31,
+                62
+              ],
+              "中保登": [
+                31,
+                63
+              ],
+              "非标": [
+                31,
+                64
+              ]
+            }
+          },
+          {
+            "name": "信托金条",
+            "channels": {
+              "上交所": 200.0,
+              "深交所": 360.0,
+              "银行间": 160.0,
+              "中保登": 204.0,
+              "非标": 234.1
+            },
+            "total": 1158.1,
+            "sourceRow": 32,
+            "sourceColumns": {
+              "上交所": [
+                32,
+                60
+              ],
+              "深交所": [
+                32,
+                61
+              ],
+              "银行间": [
+                32,
+                62
+              ],
+              "中保登": [
+                32,
+                63
+              ],
+              "非标": [
+                32,
+                64
+              ]
+            }
+          },
+          {
+            "name": "小贷金条",
+            "channels": {
+              "上交所": 80.0,
+              "深交所": 40.0,
+              "银行间": 0.0,
+              "中保登": 0.0,
+              "非标": 0.0
+            },
+            "total": 120.0,
+            "sourceRow": 33,
+            "sourceColumns": {
+              "上交所": [
+                33,
+                60
+              ],
+              "深交所": [
+                33,
+                61
+              ],
+              "银行间": [
+                33,
+                62
+              ],
+              "中保登": [
+                33,
+                63
+              ],
+              "非标": [
+                33,
+                64
+              ]
+            }
+          },
+          {
+            "name": "信托白取",
+            "channels": {
+              "上交所": 50.0,
+              "深交所": 150.0,
+              "银行间": 0.0,
+              "中保登": 10.0,
+              "非标": 133.5
+            },
+            "total": 343.5,
+            "sourceRow": 34,
+            "sourceColumns": {
+              "上交所": [
+                34,
+                60
+              ],
+              "深交所": [
+                34,
+                61
+              ],
+              "银行间": [
+                34,
+                62
+              ],
+              "中保登": [
+                34,
+                63
+              ],
+              "非标": [
+                34,
+                64
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2025-09-30",
+        "total": 2639.57,
+        "channels": {
+          "上交所": 490.0,
+          "深交所": 655.0699999999999,
+          "银行间": 710.0,
+          "中保登": 266.0,
+          "非标": 518.5
+        },
+        "standard": 1855.07,
+        "nonstandard": 784.5000000000002,
+        "standard_share": 70.28,
+        "groups": {
+          "白条": 881.07,
+          "金条": 1426.0,
+          "白条取现": 332.5
+        },
+        "records": [
+          {
+            "name": "赊销白条",
+            "channels": {
+              "上交所": 60.0,
+              "深交所": 65.07,
+              "银行间": 480.0,
+              "中保登": null,
+              "非标": null
+            },
+            "total": 605.07,
+            "sourceRow": 29,
+            "sourceColumns": {
+              "上交所": [
+                29,
+                70
+              ],
+              "深交所": [
+                29,
+                71
+              ],
+              "银行间": [
+                29,
+                72
+              ]
+            }
+          },
+          {
+            "name": "小贷白条",
+            "channels": {
+              "上交所": 10.0,
+              "深交所": 10.0,
+              "银行间": 40.0,
+              "中保登": null,
+              "非标": null
+            },
+            "total": 60.0,
+            "sourceRow": 30,
+            "sourceColumns": {
+              "上交所": [
+                30,
+                70
+              ],
+              "深交所": [
+                30,
+                71
+              ],
+              "银行间": [
+                30,
+                72
+              ]
+            }
+          },
+          {
+            "name": "信托白条",
+            "channels": {
+              "上交所": null,
+              "深交所": null,
+              "银行间": null,
+              "中保登": 36.0,
+              "非标": 180.0
+            },
+            "total": 216.0,
+            "sourceRow": 31,
+            "sourceColumns": {
+              "中保登": [
+                31,
+                73
+              ],
+              "非标": [
+                31,
+                74
+              ]
+            }
+          },
+          {
+            "name": "金条",
+            "channels": {
+              "上交所": 280.0,
+              "深交所": 390.0,
+              "银行间": 190.0,
+              "中保登": 210.0,
+              "非标": 226.0
+            },
+            "total": 1296.0,
+            "sourceRow": 32,
+            "sourceColumns": {
+              "上交所": [
+                32,
+                70
+              ],
+              "深交所": [
+                32,
+                71
+              ],
+              "银行间": [
+                32,
+                72
+              ],
+              "中保登": [
+                32,
+                73
+              ],
+              "非标": [
+                32,
+                74
+              ]
+            }
+          },
+          {
+            "name": "小贷金条",
+            "channels": {
+              "上交所": 90.0,
+              "深交所": 40.0,
+              "银行间": null,
+              "中保登": null,
+              "非标": null
+            },
+            "total": 130.0,
+            "sourceRow": 33,
+            "sourceColumns": {
+              "上交所": [
+                33,
+                70
+              ],
+              "深交所": [
+                33,
+                71
+              ]
+            }
+          },
+          {
+            "name": "白条取现",
+            "channels": {
+              "上交所": 50.0,
+              "深交所": 150.0,
+              "银行间": null,
+              "中保登": 20.0,
+              "非标": 112.5
+            },
+            "total": 332.5,
+            "sourceRow": 34,
+            "sourceColumns": {
+              "上交所": [
+                34,
+                70
+              ],
+              "深交所": [
+                34,
+                71
+              ],
+              "中保登": [
+                34,
+                73
+              ],
+              "非标": [
+                34,
+                74
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2025-12-31",
+        "total": 2569.5,
+        "channels": {
+          "上交所": 510.0,
+          "深交所": 640.0,
+          "银行间": 680.0,
+          "中保登": 286.0,
+          "非标": 453.5
+        },
+        "standard": 1830.0,
+        "nonstandard": 739.5,
+        "standard_share": 71.22,
+        "groups": {
+          "白条": 844.0,
+          "金条": 1427.0,
+          "白条取现": 298.5
+        },
+        "records": [
+          {
+            "name": "赊销白条",
+            "channels": {
+              "上交所": 60.0,
+              "深交所": 70.0,
+              "银行间": 450.0,
+              "中保登": null,
+              "非标": null
+            },
+            "total": 580.0,
+            "sourceRow": 29,
+            "sourceColumns": {
+              "上交所": [
+                29,
+                80
+              ],
+              "深交所": [
+                29,
+                81
+              ],
+              "银行间": [
+                29,
+                82
+              ]
+            }
+          },
+          {
+            "name": "小贷白条",
+            "channels": {
+              "上交所": 10.0,
+              "深交所": 10.0,
+              "银行间": 40.0,
+              "中保登": null,
+              "非标": null
+            },
+            "total": 60.0,
+            "sourceRow": 30,
+            "sourceColumns": {
+              "上交所": [
+                30,
+                80
+              ],
+              "深交所": [
+                30,
+                81
+              ],
+              "银行间": [
+                30,
+                82
+              ]
+            }
+          },
+          {
+            "name": "信托白条",
+            "channels": {
+              "上交所": null,
+              "深交所": null,
+              "银行间": null,
+              "中保登": 36.0,
+              "非标": 168.0
+            },
+            "total": 204.0,
+            "sourceRow": 31,
+            "sourceColumns": {
+              "中保登": [
+                31,
+                83
+              ],
+              "非标": [
+                31,
+                84
+              ]
+            }
+          },
+          {
+            "name": "金条",
+            "channels": {
+              "上交所": 300.0,
+              "深交所": 370.0,
+              "银行间": 190.0,
+              "中保登": 230.0,
+              "非标": 207.0
+            },
+            "total": 1297.0,
+            "sourceRow": 32,
+            "sourceColumns": {
+              "上交所": [
+                32,
+                80
+              ],
+              "深交所": [
+                32,
+                81
+              ],
+              "银行间": [
+                32,
+                82
+              ],
+              "中保登": [
+                32,
+                83
+              ],
+              "非标": [
+                32,
+                84
+              ]
+            }
+          },
+          {
+            "name": "小贷金条",
+            "channels": {
+              "上交所": 90.0,
+              "深交所": 40.0,
+              "银行间": null,
+              "中保登": null,
+              "非标": null
+            },
+            "total": 130.0,
+            "sourceRow": 33,
+            "sourceColumns": {
+              "上交所": [
+                33,
+                80
+              ],
+              "深交所": [
+                33,
+                81
+              ]
+            }
+          },
+          {
+            "name": "白条取现",
+            "channels": {
+              "上交所": 50.0,
+              "深交所": 150.0,
+              "银行间": null,
+              "中保登": 20.0,
+              "非标": 78.5
+            },
+            "total": 298.5,
+            "sourceRow": 34,
+            "sourceColumns": {
+              "上交所": [
+                34,
+                80
+              ],
+              "深交所": [
+                34,
+                81
+              ],
+              "中保登": [
+                34,
+                83
+              ],
+              "非标": [
+                34,
+                84
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-03-31",
+        "total": 2475.38,
+        "channels": {
+          "上交所": 500.0,
+          "深交所": 570.0,
+          "银行间": 670.0,
+          "中保登": 321.0,
+          "非标": 414.38
+        },
+        "standard": 1740.0,
+        "nonstandard": 735.3800000000001,
+        "standard_share": 70.29,
+        "groups": {
+          "白条": 906.38,
+          "混发": 20.0,
+          "金条": 1310.5,
+          "白条取现": 238.5
+        },
+        "records": [
+          {
+            "name": "赊销白条",
+            "channels": {
+              "上交所": 70.0,
+              "深交所": 120.0,
+              "银行间": 460.0,
+              "中保登": null,
+              "非标": null
+            },
+            "total": 650.0,
+            "sourceRow": 29,
+            "sourceColumns": {
+              "上交所": [
+                29,
+                90
+              ],
+              "深交所": [
+                29,
+                91
+              ],
+              "银行间": [
+                29,
+                92
+              ]
+            }
+          },
+          {
+            "name": "小贷白条",
+            "channels": {
+              "上交所": null,
+              "深交所": 10.0,
+              "银行间": 40.0,
+              "中保登": null,
+              "非标": null
+            },
+            "total": 50.0,
+            "sourceRow": 30,
+            "sourceColumns": {
+              "深交所": [
+                30,
+                91
+              ],
+              "银行间": [
+                30,
+                92
+              ]
+            }
+          },
+          {
+            "name": "信托白条",
+            "channels": {
+              "上交所": null,
+              "深交所": null,
+              "银行间": null,
+              "中保登": 51.0,
+              "非标": 155.38
+            },
+            "total": 206.38,
+            "sourceRow": 31,
+            "sourceColumns": {
+              "中保登": [
+                31,
+                93
+              ],
+              "非标": [
+                31,
+                94
+              ]
+            }
+          },
+          {
+            "name": "混发-信托白条",
+            "channels": {
+              "上交所": null,
+              "深交所": null,
+              "银行间": null,
+              "中保登": null,
+              "非标": 11.0
+            },
+            "total": 11.0,
+            "sourceRow": 32,
+            "sourceColumns": {
+              "非标": [
+                32,
+                94
+              ]
+            }
+          },
+          {
+            "name": "金条",
+            "channels": {
+              "上交所": 300.0,
+              "深交所": 290.0,
+              "银行间": 170.0,
+              "中保登": 240.0,
+              "非标": 190.5
+            },
+            "total": 1190.5,
+            "sourceRow": 33,
+            "sourceColumns": {
+              "上交所": [
+                33,
+                90
+              ],
+              "深交所": [
+                33,
+                91
+              ],
+              "银行间": [
+                33,
+                92
+              ],
+              "中保登": [
+                33,
+                93
+              ],
+              "非标": [
+                33,
+                94
+              ]
+            }
+          },
+          {
+            "name": "混发-金条&白条取现",
+            "channels": {
+              "上交所": null,
+              "深交所": null,
+              "银行间": null,
+              "中保登": null,
+              "非标": 9.0
+            },
+            "total": 9.0,
+            "sourceRow": 34,
+            "sourceColumns": {
+              "非标": [
+                34,
+                94
+              ]
+            }
+          },
+          {
+            "name": "小贷金条",
+            "channels": {
+              "上交所": 90.0,
+              "深交所": 30.0,
+              "银行间": null,
+              "中保登": null,
+              "非标": null
+            },
+            "total": 120.0,
+            "sourceRow": 35,
+            "sourceColumns": {
+              "上交所": [
+                35,
+                90
+              ],
+              "深交所": [
+                35,
+                91
+              ]
+            }
+          },
+          {
+            "name": "白条取现",
+            "channels": {
+              "上交所": 40.0,
+              "深交所": 120.0,
+              "银行间": null,
+              "中保登": 30.0,
+              "非标": 48.5
+            },
+            "total": 238.5,
+            "sourceRow": 36,
+            "sourceColumns": {
+              "上交所": [
+                36,
+                90
+              ],
+              "深交所": [
+                36,
+                91
+              ],
+              "中保登": [
+                36,
+                93
+              ],
+              "非标": [
+                36,
+                94
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-06-30",
+        "total": 2240.6,
+        "channels": {
+          "上交所": 528.0,
+          "深交所": 400.0,
+          "银行间": 579.6,
+          "中保登": 291.0,
+          "非标": 442.0
+        },
+        "standard": 1507.6,
+        "nonstandard": 733.0,
+        "standard_share": 67.29,
+        "groups": {
+          "白条": 810.6,
+          "混发": 132.0,
+          "金条": 1108.0,
+          "白条取现": 190.0
+        },
+        "records": [
+          {
+            "name": "赊销白条",
+            "channels": {
+              "上交所": 80.0,
+              "深交所": 120.0,
+              "银行间": 374.6,
+              "中保登": null,
+              "非标": null
+            },
+            "total": 574.6,
+            "sourceRow": 29,
+            "sourceColumns": {
+              "上交所": [
+                29,
+                99
+              ],
+              "深交所": [
+                29,
+                100
+              ],
+              "银行间": [
+                29,
+                101
+              ]
+            }
+          },
+          {
+            "name": "小贷白条",
+            "channels": {
+              "上交所": null,
+              "深交所": null,
+              "银行间": 40.0,
+              "中保登": null,
+              "非标": null
+            },
+            "total": 40.0,
+            "sourceRow": 30,
+            "sourceColumns": {
+              "银行间": [
+                30,
+                101
+              ]
+            }
+          },
+          {
+            "name": "信托白条",
+            "channels": {
+              "上交所": null,
+              "深交所": null,
+              "银行间": null,
+              "中保登": 41.0,
+              "非标": 155.0
+            },
+            "total": 196.0,
+            "sourceRow": 31,
+            "sourceColumns": {
+              "中保登": [
+                31,
+                102
+              ],
+              "非标": [
+                31,
+                103
+              ]
+            }
+          },
+          {
+            "name": "混发-信托白条",
+            "channels": {
+              "上交所": null,
+              "深交所": null,
+              "银行间": null,
+              "中保登": null,
+              "非标": 11.0
+            },
+            "total": 11.0,
+            "sourceRow": 32,
+            "sourceColumns": {
+              "非标": [
+                32,
+                103
+              ]
+            }
+          },
+          {
+            "name": "金条",
+            "channels": {
+              "上交所": 338.0,
+              "深交所": 180.0,
+              "银行间": 150.0,
+              "中保登": 220.0,
+              "非标": 150.0
+            },
+            "total": 1038.0,
+            "sourceRow": 33,
+            "sourceColumns": {
+              "上交所": [
+                33,
+                99
+              ],
+              "深交所": [
+                33,
+                100
+              ],
+              "银行间": [
+                33,
+                101
+              ],
+              "中保登": [
+                33,
+                102
+              ],
+              "非标": [
+                33,
+                103
+              ]
+            }
+          },
+          {
+            "name": "混发-金条&白条取现",
+            "channels": {
+              "上交所": 10.0,
+              "深交所": null,
+              "银行间": 15.0,
+              "中保登": null,
+              "非标": 96.0
+            },
+            "total": 121.0,
+            "sourceRow": 34,
+            "sourceColumns": {
+              "上交所": [
+                34,
+                99
+              ],
+              "银行间": [
+                34,
+                101
+              ],
+              "非标": [
+                34,
+                103
+              ]
+            }
+          },
+          {
+            "name": "小贷金条",
+            "channels": {
+              "上交所": 50.0,
+              "深交所": 20.0,
+              "银行间": null,
+              "中保登": null,
+              "非标": null
+            },
+            "total": 70.0,
+            "sourceRow": 35,
+            "sourceColumns": {
+              "上交所": [
+                35,
+                99
+              ],
+              "深交所": [
+                35,
+                100
+              ]
+            }
+          },
+          {
+            "name": "白条取现",
+            "channels": {
+              "上交所": 50.0,
+              "深交所": 80.0,
+              "银行间": null,
+              "中保登": 30.0,
+              "非标": 30.0
+            },
+            "total": 190.0,
+            "sourceRow": 36,
+            "sourceColumns": {
+              "上交所": [
+                36,
+                99
+              ],
+              "深交所": [
+                36,
+                100
+              ],
+              "中保登": [
+                36,
+                102
+              ],
+              "非标": [
+                36,
+                103
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "latest": {
+      "date": "2026-06-30",
+      "total": 2240.6,
+      "channels": {
+        "上交所": 528.0,
+        "深交所": 400.0,
+        "银行间": 579.6,
+        "中保登": 291.0,
+        "非标": 442.0
+      },
+      "standard": 1507.6,
+      "nonstandard": 733.0,
+      "standard_share": 67.29,
+      "groups": {
+        "白条": 810.6,
+        "混发": 132.0,
+        "金条": 1108.0,
+        "白条取现": 190.0
+      },
+      "records": [
+        {
+          "name": "赊销白条",
+          "channels": {
+            "上交所": 80.0,
+            "深交所": 120.0,
+            "银行间": 374.6,
+            "中保登": null,
+            "非标": null
+          },
+          "total": 574.6,
+          "sourceRow": 29,
+          "sourceColumns": {
+            "上交所": [
+              29,
+              99
+            ],
+            "深交所": [
+              29,
+              100
+            ],
+            "银行间": [
+              29,
+              101
+            ]
+          }
+        },
+        {
+          "name": "小贷白条",
+          "channels": {
+            "上交所": null,
+            "深交所": null,
+            "银行间": 40.0,
+            "中保登": null,
+            "非标": null
+          },
+          "total": 40.0,
+          "sourceRow": 30,
+          "sourceColumns": {
+            "银行间": [
+              30,
+              101
+            ]
+          }
+        },
+        {
+          "name": "信托白条",
+          "channels": {
+            "上交所": null,
+            "深交所": null,
+            "银行间": null,
+            "中保登": 41.0,
+            "非标": 155.0
+          },
+          "total": 196.0,
+          "sourceRow": 31,
+          "sourceColumns": {
+            "中保登": [
+              31,
+              102
+            ],
+            "非标": [
+              31,
+              103
+            ]
+          }
+        },
+        {
+          "name": "混发-信托白条",
+          "channels": {
+            "上交所": null,
+            "深交所": null,
+            "银行间": null,
+            "中保登": null,
+            "非标": 11.0
+          },
+          "total": 11.0,
+          "sourceRow": 32,
+          "sourceColumns": {
+            "非标": [
+              32,
+              103
+            ]
+          }
+        },
+        {
+          "name": "金条",
+          "channels": {
+            "上交所": 338.0,
+            "深交所": 180.0,
+            "银行间": 150.0,
+            "中保登": 220.0,
+            "非标": 150.0
+          },
+          "total": 1038.0,
+          "sourceRow": 33,
+          "sourceColumns": {
+            "上交所": [
+              33,
+              99
+            ],
+            "深交所": [
+              33,
+              100
+            ],
+            "银行间": [
+              33,
+              101
+            ],
+            "中保登": [
+              33,
+              102
+            ],
+            "非标": [
+              33,
+              103
+            ]
+          }
+        },
+        {
+          "name": "混发-金条&白条取现",
+          "channels": {
+            "上交所": 10.0,
+            "深交所": null,
+            "银行间": 15.0,
+            "中保登": null,
+            "非标": 96.0
+          },
+          "total": 121.0,
+          "sourceRow": 34,
+          "sourceColumns": {
+            "上交所": [
+              34,
+              99
+            ],
+            "银行间": [
+              34,
+              101
+            ],
+            "非标": [
+              34,
+              103
+            ]
+          }
+        },
+        {
+          "name": "小贷金条",
+          "channels": {
+            "上交所": 50.0,
+            "深交所": 20.0,
+            "银行间": null,
+            "中保登": null,
+            "非标": null
+          },
+          "total": 70.0,
+          "sourceRow": 35,
+          "sourceColumns": {
+            "上交所": [
+              35,
+              99
+            ],
+            "深交所": [
+              35,
+              100
+            ]
+          }
+        },
+        {
+          "name": "白条取现",
+          "channels": {
+            "上交所": 50.0,
+            "深交所": 80.0,
+            "银行间": null,
+            "中保登": 30.0,
+            "非标": 30.0
+          },
+          "total": 190.0,
+          "sourceRow": 36,
+          "sourceColumns": {
+            "上交所": [
+              36,
+              99
+            ],
+            "深交所": [
+              36,
+              100
+            ],
+            "中保登": [
+              36,
+              102
+            ],
+            "非标": [
+              36,
+              103
+            ]
+          }
+        }
+      ]
+    },
+    "by_asset_venue": [
+      {
+        "asset": "赊销白条",
+        "group": "白条",
+        "channels": {
+          "上交所": 80.0,
+          "深交所": 120.0,
+          "银行间": 374.6,
+          "中保登": null,
+          "非标": null
+        },
+        "total": 574.6
+      },
+      {
+        "asset": "小贷白条",
+        "group": "白条",
+        "channels": {
+          "上交所": null,
+          "深交所": null,
+          "银行间": 40.0,
+          "中保登": null,
+          "非标": null
+        },
+        "total": 40.0
+      },
+      {
+        "asset": "信托白条",
+        "group": "白条",
+        "channels": {
+          "上交所": null,
+          "深交所": null,
+          "银行间": null,
+          "中保登": 41.0,
+          "非标": 155.0
+        },
+        "total": 196.0
+      },
+      {
+        "asset": "混发-信托白条",
+        "group": "混发",
+        "channels": {
+          "上交所": null,
+          "深交所": null,
+          "银行间": null,
+          "中保登": null,
+          "非标": 11.0
+        },
+        "total": 11.0
+      },
+      {
+        "asset": "金条",
+        "group": "金条",
+        "channels": {
+          "上交所": 338.0,
+          "深交所": 180.0,
+          "银行间": 150.0,
+          "中保登": 220.0,
+          "非标": 150.0
+        },
+        "total": 1038.0
+      },
+      {
+        "asset": "混发-金条&白条取现",
+        "group": "混发",
+        "channels": {
+          "上交所": 10.0,
+          "深交所": null,
+          "银行间": 15.0,
+          "中保登": null,
+          "非标": 96.0
+        },
+        "total": 121.0
+      },
+      {
+        "asset": "小贷金条",
+        "group": "金条",
+        "channels": {
+          "上交所": 50.0,
+          "深交所": 20.0,
+          "银行间": null,
+          "中保登": null,
+          "非标": null
+        },
+        "total": 70.0
+      },
+      {
+        "asset": "白条取现",
+        "group": "白条取现",
+        "channels": {
+          "上交所": 50.0,
+          "深交所": 80.0,
+          "银行间": null,
+          "中保登": 30.0,
+          "非标": 30.0
+        },
+        "total": 190.0
+      }
+    ]
+  },
+  "securitization": {
+    "2025-12": {
+      "underlying_total": 5370.0,
+      "abs_total": 2569.5,
+      "rate": 47.85,
+      "standard_abs": 1830.0,
+      "nonstandard_abs": 739.5,
+      "standard_abs_share": 71.22,
+      "by_asset": {
+        "白条": {
+          "underlying": 1426.0,
+          "abs_balance": 844.0,
+          "rate": 59.19
+        },
+        "金条": {
+          "underlying": 3417.0,
+          "abs_balance": 1427.0,
+          "rate": 41.76
+        },
+        "白条取现": {
+          "underlying": 527.0,
+          "abs_balance": 298.5,
+          "rate": 56.64
+        },
+        "混发": {
+          "underlying": null,
+          "abs_balance": 0.0,
+          "rate": null
+        }
+      }
+    },
+    "2026-06": {
+      "underlying_total": 5685.0,
+      "abs_total": 2240.6,
+      "rate": 39.41,
+      "standard_abs": 1507.6,
+      "nonstandard_abs": 733.0,
+      "standard_abs_share": 67.29,
+      "by_asset": {
+        "白条": {
+          "underlying": 1470.0,
+          "abs_balance": 810.6,
+          "rate": 55.14
+        },
+        "金条": {
+          "underlying": 3700.0,
+          "abs_balance": 1108.0,
+          "rate": 29.95
+        },
+        "白条取现": {
+          "underlying": 515.0,
+          "abs_balance": 190.0,
+          "rate": 36.89
+        },
+        "混发": {
+          "underlying": null,
+          "abs_balance": 132.0,
+          "rate": null
+        }
+      }
+    }
+  },
+  "risk": {
+    "source": {
+      "dynamic": {
+        "sheet": "动态池数据（可对外披露）",
+        "retrievedAt": "2026-11-05"
+      },
+      "static": {
+        "sheet": "静态池逾期率&不良率",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    "dynamic": {
+      "periods": [
+        "2023-06-01",
+        "2023-09-01",
+        "2023-12-01",
+        "2024-06-01",
+        "2024-09-01",
+        "2024-12-01",
+        "2025-06-01",
+        "2025-12-01",
+        "2026-06-01"
+      ],
+      "latest": {
+        "date": "2026-06-01",
+        "assets": {
+          "白条": {
+            "balance": 1470.0,
+            "overdue": 0.0104,
+            "bad": 0.0051
+          },
+          "金条": {
+            "balance": 3700.0,
+            "overdue": 0.0129,
+            "bad": 0.006
+          },
+          "白取": {
+            "balance": 515.0,
+            "overdue": 0.0197,
+            "bad": 0.006999999999999999
+          },
+          "现金贷": {
+            "balance": 4215.0,
+            "overdue": 0.0137,
+            "bad": 0.0060999999999999995
+          }
+        }
+      },
+      "2025-12": {
+        "assets": {
+          "白条": {
+            "balance": 1135.02,
+            "overdue": 0.0147,
+            "bad": 0.0068000000000000005
+          },
+          "金条": {
+            "balance": 3290.89,
+            "overdue": 0.0165,
+            "bad": 0.0060999999999999995
+          },
+          "白取": {
+            "balance": 525.71,
+            "overdue": 0.0187,
+            "bad": 0.0064
+          },
+          "现金贷": {
+            "balance": 3816.6,
+            "overdue": 0.0168,
+            "bad": 0.0060999999999999995
+          }
+        }
+      },
+      "2023-06": {
+        "assets": {
+          "白条": {
+            "balance": 996.59,
+            "overdue": 0.009300000000000001,
+            "bad": 0.0038
+          },
+          "金条": {
+            "balance": 1818.3,
+            "overdue": 0.0116,
+            "bad": 0.0053
+          },
+          "白取": {
+            "balance": 204.93,
+            "overdue": 0.0095,
+            "bad": 0.0034999999999999996
+          },
+          "现金贷": {
+            "balance": 2023.23,
+            "overdue": 0.011399999999999999,
+            "bad": 0.0051
+          }
+        }
+      },
+      "notes": [
+        "动态池逾期率：时点0-90资产余额/时点核销后全量资产余额",
+        "动态池不良率：时点90+资产余额/时点核销后全量资产余额；",
+        "动态池余额：京东商城体系内余额；如白条均为场内交易，不包含分分卡、超白等资产；金条不包含拍拍等扩容及场外资产"
+      ]
+    },
+    "static": {
+      "periods": [
+        "2023-12-31",
+        "2024-06-30",
+        "2024-12-31",
+        "2025-06-30",
+        "2025-12-31"
+      ],
+      "by_date": {
+        "2023-12-31": [
+          {
+            "name": "赊销白条",
+            "overdue": 0.0119,
+            "bad": 0.0091,
+            "annualBad": 0.03185,
+            "overdueRule": "逾期率：MOB25近18个月均值",
+            "badRule": "不良率：MOB27近18个月均值",
+            "disclosureRange": "3-4%",
+            "sourceRows": [
+              4,
+              5
+            ]
+          },
+          {
+            "name": "信托白条",
+            "overdue": 0.0162,
+            "bad": 0.0164,
+            "annualBad": 0.0574,
+            "overdueRule": "逾期率：MOB13近12个月均值",
+            "badRule": "不良率：MOB15近12个月均值",
+            "disclosureRange": "5-6%",
+            "sourceRows": [
+              6,
+              7
+            ]
+          },
+          {
+            "name": "金条",
+            "overdue": 0.0136,
+            "bad": 0.012,
+            "annualBad": 0.072,
+            "overdueRule": "逾期率：MOB13近36个月均值",
+            "badRule": "不良率：MOB15近36个月均值",
+            "disclosureRange": "7-8%",
+            "sourceRows": [
+              8,
+              9
+            ]
+          },
+          {
+            "name": "取现",
+            "overdue": 0.0142,
+            "bad": 0.0116,
+            "annualBad": 0.0696,
+            "overdueRule": "逾期率：MOB13近12个月均值",
+            "badRule": "不良率：MOB15近12个月均值",
+            "disclosureRange": "7-8%",
+            "sourceRows": [
+              10,
+              11
+            ]
+          }
+        ],
+        "2024-06-30": [
+          {
+            "name": "赊销白条",
+            "overdue": 0.0114,
+            "bad": 0.0091,
+            "annualBad": 0.03185,
+            "overdueRule": "逾期率：MOB25近18个月均值",
+            "badRule": "不良率：MOB27近18个月均值",
+            "disclosureRange": "3-4%",
+            "sourceRows": [
+              18,
+              19
+            ]
+          },
+          {
+            "name": "信托白条",
+            "overdue": 0.0135,
+            "bad": 0.0124,
+            "annualBad": 0.0434,
+            "overdueRule": "逾期率：MOB13近12个月均值",
+            "badRule": "不良率：MOB15近12个月均值",
+            "disclosureRange": "4-5%",
+            "sourceRows": [
+              20,
+              21
+            ]
+          },
+          {
+            "name": "金条",
+            "overdue": 0.0146,
+            "bad": 0.0126,
+            "annualBad": 0.063,
+            "overdueRule": "逾期率：MOB13近36个月均值",
+            "badRule": "不良率：MOB15近36个月均值",
+            "disclosureRange": "7-8%",
+            "sourceRows": [
+              22,
+              23
+            ]
+          },
+          {
+            "name": "取现",
+            "overdue": 0.0182,
+            "bad": 0.0152,
+            "annualBad": 0.0912,
+            "overdueRule": "逾期率：MOB13近12个月均值",
+            "badRule": "不良率：MOB15近12个月均值",
+            "disclosureRange": "8-9%",
+            "sourceRows": [
+              24,
+              25
+            ]
+          }
+        ],
+        "2024-12-31": [
+          {
+            "name": "赊销白条",
+            "overdue": 0.0112,
+            "bad": 0.0088,
+            "annualBad": 0.0308,
+            "overdueRule": "逾期率：MOB25近18个月均值",
+            "badRule": "不良率：MOB27近18个月均值",
+            "disclosureRange": "3-4%",
+            "sourceRows": [
+              34,
+              35
+            ]
+          },
+          {
+            "name": "信托白条",
+            "overdue": 0.013,
+            "bad": 0.012,
+            "annualBad": 0.042,
+            "overdueRule": "逾期率：MOB13近12个月均值",
+            "badRule": "不良率：MOB15近12个月均值",
+            "disclosureRange": "4-5%",
+            "sourceRows": [
+              36,
+              37
+            ]
+          },
+          {
+            "name": "金条",
+            "overdue": 0.0165,
+            "bad": 0.0145,
+            "annualBad": 0.06525,
+            "overdueRule": "逾期率：MOB13近36个月均值",
+            "badRule": "不良率：MOB15近36个月均值",
+            "disclosureRange": "7%",
+            "sourceRows": [
+              38,
+              39
+            ]
+          },
+          {
+            "name": "取现",
+            "overdue": 0.0187,
+            "bad": 0.0157,
+            "annualBad": 0.0785,
+            "overdueRule": "逾期率：MOB13近24个月均值",
+            "badRule": "不良率：MOB15近24个月均值",
+            "disclosureRange": "7-8%",
+            "sourceRows": [
+              40,
+              41
+            ]
+          }
+        ],
+        "2025-06-30": [
+          {
+            "name": "赊销白条",
+            "overdue": 0.0105,
+            "bad": 0.0085,
+            "annualBad": 0.034,
+            "overdueRule": "逾期率：MOB25近18个月均值",
+            "badRule": "不良率：MOB27近18个月均值",
+            "disclosureRange": "3-4%",
+            "sourceRows": [
+              50,
+              51
+            ]
+          },
+          {
+            "name": "信托白条",
+            "overdue": 0.0153,
+            "bad": 0.0123,
+            "annualBad": 0.0492,
+            "overdueRule": "逾期率：MOB25近12个月均值",
+            "badRule": "不良率：MOB27近12个月均值",
+            "disclosureRange": "4-5%",
+            "sourceRows": [
+              52,
+              53
+            ]
+          },
+          {
+            "name": "金条",
+            "overdue": 0.0162,
+            "bad": 0.0143,
+            "annualBad": 0.0572,
+            "overdueRule": "逾期率：MOB25近24个月均值",
+            "badRule": "不良率：MOB27近24个月均值",
+            "disclosureRange": "6-7%",
+            "sourceRows": [
+              54,
+              55
+            ]
+          },
+          {
+            "name": "取现",
+            "overdue": 0.0213,
+            "bad": 0.0187,
+            "annualBad": 0.0748,
+            "overdueRule": "逾期率：MOB13近24个月均值",
+            "badRule": "不良率：MOB15近24个月均值",
+            "disclosureRange": "7-8%",
+            "sourceRows": [
+              56,
+              57
+            ]
+          }
+        ],
+        "2025-12-31": [
+          {
+            "name": "赊销白条",
+            "overdue": 0.0113,
+            "bad": 0.0095,
+            "annualBad": 0.038,
+            "overdueRule": "逾期率：MOB25近18个月均值",
+            "badRule": "不良率：MOB27近18个月均值",
+            "disclosureRange": "3-4%",
+            "sourceRows": [
+              68,
+              69
+            ]
+          },
+          {
+            "name": "信托白条",
+            "overdue": 0.0148,
+            "bad": 0.0132,
+            "annualBad": 0.0528,
+            "overdueRule": "逾期率：MOB25近12个月均值",
+            "badRule": "不良率：MOB27近12个月均值",
+            "disclosureRange": "5-6%",
+            "sourceRows": [
+              70,
+              71
+            ]
+          },
+          {
+            "name": "金条",
+            "overdue": 0.0175,
+            "bad": 0.0156,
+            "annualBad": 0.0624,
+            "overdueRule": "逾期率：MOB25近24个月均值",
+            "badRule": "不良率：MOB27近24个月均值",
+            "disclosureRange": "6%左右",
+            "sourceRows": [
+              72,
+              73
+            ]
+          },
+          {
+            "name": "现金贷整体",
+            "overdue": 0.0181,
+            "bad": 0.0164,
+            "annualBad": 0.0656,
+            "overdueRule": "逾期率：MOB25近22个月均值",
+            "badRule": "不良率：MOB27近20个月均值",
+            "disclosureRange": "6-7%",
+            "sourceRows": [
+              74,
+              75
+            ]
+          }
+        ]
+      }
+    },
+    "static_latest": {
+      "赊销白条": {
+        "name": "赊销白条",
+        "overdue": 0.0113,
+        "bad": 0.0095,
+        "annualBad": 0.038,
+        "overdueRule": "逾期率：MOB25近18个月均值",
+        "badRule": "不良率：MOB27近18个月均值",
+        "disclosureRange": "3-4%",
+        "sourceRows": [
+          68,
+          69
+        ]
+      },
+      "信托白条": {
+        "name": "信托白条",
+        "overdue": 0.0148,
+        "bad": 0.0132,
+        "annualBad": 0.0528,
+        "overdueRule": "逾期率：MOB25近12个月均值",
+        "badRule": "不良率：MOB27近12个月均值",
+        "disclosureRange": "5-6%",
+        "sourceRows": [
+          70,
+          71
+        ]
+      },
+      "金条": {
+        "name": "金条",
+        "overdue": 0.0175,
+        "bad": 0.0156,
+        "annualBad": 0.0624,
+        "overdueRule": "逾期率：MOB25近24个月均值",
+        "badRule": "不良率：MOB27近24个月均值",
+        "disclosureRange": "6%左右",
+        "sourceRows": [
+          72,
+          73
+        ]
+      },
+      "现金贷整体": {
+        "name": "现金贷整体",
+        "overdue": 0.0181,
+        "bad": 0.0164,
+        "annualBad": 0.0656,
+        "overdueRule": "逾期率：MOB25近22个月均值",
+        "badRule": "不良率：MOB27近20个月均值",
+        "disclosureRange": "6-7%",
+        "sourceRows": [
+          74,
+          75
+        ]
+      }
+    },
+    "static_2024_12": {
+      "赊销白条": {
+        "name": "赊销白条",
+        "overdue": 0.0112,
+        "bad": 0.0088,
+        "annualBad": 0.0308,
+        "overdueRule": "逾期率：MOB25近18个月均值",
+        "badRule": "不良率：MOB27近18个月均值",
+        "disclosureRange": "3-4%",
+        "sourceRows": [
+          34,
+          35
+        ]
+      },
+      "信托白条": {
+        "name": "信托白条",
+        "overdue": 0.013,
+        "bad": 0.012,
+        "annualBad": 0.042,
+        "overdueRule": "逾期率：MOB13近12个月均值",
+        "badRule": "不良率：MOB15近12个月均值",
+        "disclosureRange": "4-5%",
+        "sourceRows": [
+          36,
+          37
+        ]
+      },
+      "金条": {
+        "name": "金条",
+        "overdue": 0.0165,
+        "bad": 0.0145,
+        "annualBad": 0.06525,
+        "overdueRule": "逾期率：MOB13近36个月均值",
+        "badRule": "不良率：MOB15近36个月均值",
+        "disclosureRange": "7%",
+        "sourceRows": [
+          38,
+          39
+        ]
+      },
+      "取现": {
+        "name": "取现",
+        "overdue": 0.0187,
+        "bad": 0.0157,
+        "annualBad": 0.0785,
+        "overdueRule": "逾期率：MOB13近24个月均值",
+        "badRule": "不良率：MOB15近24个月均值",
+        "disclosureRange": "7-8%",
+        "sourceRows": [
+          40,
+          41
+        ]
+      }
+    },
+    "static_2025_06": {
+      "赊销白条": {
+        "name": "赊销白条",
+        "overdue": 0.0105,
+        "bad": 0.0085,
+        "annualBad": 0.034,
+        "overdueRule": "逾期率：MOB25近18个月均值",
+        "badRule": "不良率：MOB27近18个月均值",
+        "disclosureRange": "3-4%",
+        "sourceRows": [
+          50,
+          51
+        ]
+      },
+      "信托白条": {
+        "name": "信托白条",
+        "overdue": 0.0153,
+        "bad": 0.0123,
+        "annualBad": 0.0492,
+        "overdueRule": "逾期率：MOB25近12个月均值",
+        "badRule": "不良率：MOB27近12个月均值",
+        "disclosureRange": "4-5%",
+        "sourceRows": [
+          52,
+          53
+        ]
+      },
+      "金条": {
+        "name": "金条",
+        "overdue": 0.0162,
+        "bad": 0.0143,
+        "annualBad": 0.0572,
+        "overdueRule": "逾期率：MOB25近24个月均值",
+        "badRule": "不良率：MOB27近24个月均值",
+        "disclosureRange": "6-7%",
+        "sourceRows": [
+          54,
+          55
+        ]
+      },
+      "取现": {
+        "name": "取现",
+        "overdue": 0.0213,
+        "bad": 0.0187,
+        "annualBad": 0.0748,
+        "overdueRule": "逾期率：MOB13近24个月均值",
+        "badRule": "不良率：MOB15近24个月均值",
+        "disclosureRange": "7-8%",
+        "sourceRows": [
+          56,
+          57
+        ]
+      }
+    },
+    "vintage": [
+      {
+        "asset": "京东金条",
+        "metric": "历史累计违约率 / 累计不良率",
+        "sample": "2021—2025年样本，观察至M54",
+        "takeaway": "累计违约率多数约1%—2%，累计不良率约0.5%—1.8%；跨批次曲线整体平稳。",
+        "files": "原始vintage图/金条_历史累计违约率.png；原始vintage图/金条_历史累计不良率.png"
+      },
+      {
+        "asset": "白条取现",
+        "metric": "累计逾期率 / 累计不良率",
+        "sample": "2022—2025年样本，观察至M40",
+        "takeaway": "累计逾期率多数约1.5%—2.5%，累计不良率约1%—2%；较早期批次略有抬升。",
+        "files": "原始vintage图/白条取现_累计逾期率.png；原始vintage图/白条取现_累计不良率.png"
+      },
+      {
+        "asset": "京东白条",
+        "metric": "静态池累计表现（图内未标指标名，纵轴0—5%）",
+        "sample": "2021—2025年样本，观察至M54",
+        "takeaway": "曲线成熟后多数约1%—2%，个别2021年批次最高约2.4%。",
+        "files": "原始vintage图/白条_静态池曲线.png"
+      },
+      {
+        "asset": "企业主贷",
+        "metric": "逾期90天以上历史累计表现",
+        "sample": "2023—2025年样本，观察至M30",
+        "takeaway": "成熟期约1.5%—3.6%；2025年新增批次偏高，约3%—3.6%，需重点跟踪。",
+        "files": "原始vintage图/企业主贷_90天以上逾期率.png"
+      },
+      {
+        "asset": "金采",
+        "metric": "逾期61—90天累计逾期率",
+        "sample": "2021—2025年样本，观察至M24",
+        "takeaway": "成熟期约0.3%—1.1%，多数批次约0.4%—0.9%。",
+        "files": "原始vintage图/金采_61至90天逾期率.png"
+      },
+      {
+        "asset": "京企贷",
+        "metric": "静态池90天以上逾期率",
+        "sample": "2021—2026年样本，观察至M15",
+        "takeaway": "M15约0.18%—0.62%，多数批次约0.25%—0.5%。",
+        "files": "原始vintage图/京企贷_90天以上逾期率.png"
+      },
+      {
+        "asset": "动产质押",
+        "metric": "动态池逾期率 / 违约率",
+        "sample": "2022、2023、2024、2025年1—4月",
+        "takeaway": "依次为0.03%、0.14%、0.00%、0.00%；2025年4月末违约率0.00%，资产质量优。",
+        "files": "Excel「静态vintage图」A111—A112"
+      }
+    ],
+    "excel_notes": {
+      "企业主贷_2025末存量": 371.49,
+      "企业主贷_2025末动态不良率": 1.51,
+      "动产质押_2025年4月末违约率": 0.0
+    }
+  },
+  "risk_dynamic_series": {
+    "白条": {
+      "balance": [
+        996.59,
+        919.19,
+        943.65,
+        1021.17,
+        978.48,
+        1027.74,
+        1161.8,
+        1135.02,
+        1470.0
+      ],
+      "overdue": [
+        0.009300000000000001,
+        0.013999999999999999,
+        0.0146,
+        0.011000000000000001,
+        0.0169,
+        0.0123,
+        0.0118,
+        0.0147,
+        0.0104
+      ],
+      "bad": [
+        0.0038,
+        0.005,
+        0.0077,
+        0.0051,
+        0.0049,
+        0.0055000000000000005,
+        0.0052,
+        0.0068000000000000005,
+        0.0051
+      ]
+    },
+    "金条": {
+      "balance": [
+        1818.3,
+        1933.84,
+        2002.97,
+        2119.1,
+        2510.88,
+        2658.87,
+        3150.89,
+        3290.89,
+        3700.0
+      ],
+      "overdue": [
+        0.0116,
+        0.012199999999999999,
+        0.014499999999999999,
+        0.013000000000000001,
+        0.0131,
+        0.0106,
+        0.011699999999999999,
+        0.0165,
+        0.0129
+      ],
+      "bad": [
+        0.0053,
+        0.004699999999999999,
+        0.005600000000000001,
+        0.0062,
+        0.0040999999999999995,
+        0.0036,
+        0.0044,
+        0.0060999999999999995,
+        0.006
+      ]
+    },
+    "白取": {
+      "balance": [
+        204.93,
+        225.35,
+        225.44,
+        274.55,
+        339.01,
+        396.66,
+        535.62,
+        525.71,
+        515.0
+      ],
+      "overdue": [
+        0.0095,
+        0.0129,
+        0.0182,
+        0.0152,
+        0.016399999999999998,
+        0.0152,
+        0.015,
+        0.0187,
+        0.0197
+      ],
+      "bad": [
+        0.0034999999999999996,
+        0.004699999999999999,
+        0.0067,
+        0.0066,
+        0.0049,
+        0.0040999999999999995,
+        0.0052,
+        0.0064,
+        0.006999999999999999
+      ]
+    },
+    "现金贷": {
+      "balance": [
+        2023.23,
+        2159.19,
+        2228.41,
+        2393.65,
+        2849.89,
+        3055.53,
+        3686.51,
+        3816.6,
+        4215.0
+      ],
+      "overdue": [
+        0.011399999999999999,
+        0.0123,
+        0.0149,
+        0.013300000000000001,
+        0.013500000000000002,
+        0.011200000000000002,
+        0.012199999999999999,
+        0.0168,
+        0.0137
+      ],
+      "bad": [
+        0.0051,
+        0.004699999999999999,
+        0.005699999999999999,
+        0.0059,
+        0.0044,
+        0.0037,
+        0.0045000000000000005,
+        0.0060999999999999995,
+        0.0060999999999999995
+      ]
+    }
+  },
+  "latest_daily": {
+    "white": {
+      "date": "2026-08-28",
+      "compare_date": "2026-08-18",
+      "unit": "亿元",
+      "overview": {
+        "白条消费": 1201.77224654,
+        "分分卡": 198.40168162,
+        "消费贷汇总": 1400.17392816,
+        "取现": 551.17022643,
+        "取现汇总": 551.17022643,
+        "汇总": 1951.34415459
+      },
+      "overview_first": {
+        "白条消费": 1210.17699261,
+        "分分卡": 201.9128501,
+        "消费贷汇总": 1412.08984271,
+        "取现": 546.51044817,
+        "取现汇总": 546.51044817,
+        "汇总": 1958.60029088
+      },
+      "by_biz_channels": {
+        "白条消费": {
+          "赊销": 730.59033906,
+          "信托": 115.43998407,
+          "小贷": 31.22051121,
+          "助贷100%": 255.02857745,
+          "助贷联合贷": 69.49283475,
+          "汇总": 1201.77224654
+        },
+        "取现": {
+          "赊销": 0.0,
+          "信托": 352.92882024,
+          "小贷": 29.56654677,
+          "助贷100%": 127.27732194,
+          "助贷联合贷": 41.39753747,
+          "汇总": 551.17022643
+        },
+        "分分卡": {
+          "赊销": 0.0,
+          "信托": 157.03825542,
+          "小贷": 8.44323137,
+          "助贷100%": 11.18491239,
+          "助贷联合贷": 21.73528246,
+          "汇总": 198.40168162
+        }
+      },
+      "aggregate_channels": {
+        "赊销": 730.59033906,
+        "信托": 625.40705973,
+        "小贷": 69.23028934999999,
+        "助贷100%": 393.49081178,
+        "助贷联合贷": 132.62565468
+      },
+      "sublines": {
+        "白条消费": [
+          {
+            "name": "其他",
+            "amount": 36.97404
+          },
+          {
+            "name": "商城白条",
+            "amount": 1111.56414
+          },
+          {
+            "name": "白条外场",
+            "amount": 43.08166
+          },
+          {
+            "name": "先享后付",
+            "amount": 10.1524
+          }
+        ],
+        "取现": [
+          {
+            "name": "取现",
+            "amount": 551.17023
+          }
+        ],
+        "分分卡": [
+          {
+            "name": "分分卡南京发卡行",
+            "amount": 107.51623000000001
+          },
+          {
+            "name": "分分卡百信发卡行",
+            "amount": 17.79746
+          },
+          {
+            "name": "分分卡上海发卡行",
+            "amount": 62.42415
+          },
+          {
+            "name": "其他",
+            "amount": 0.28586
+          },
+          {
+            "name": "分分卡富民发卡行",
+            "amount": 10.37798
+          }
+        ]
+      },
+      "top_funders": {
+        "信托": [
+          {
+            "name": "国民信托",
+            "amount": 226.57532996999998
+          },
+          {
+            "name": "西藏信托",
+            "amount": 105.930563
+          },
+          {
+            "name": "外贸信托",
+            "amount": 81.09469539
+          },
+          {
+            "name": "云南信托",
+            "amount": 55.56258941
+          },
+          {
+            "name": "厦门信托",
+            "amount": 48.600587950000005
+          }
+        ],
+        "助贷": [
+          {
+            "name": "京东消金",
+            "amount": 110.9636729
+          },
+          {
+            "name": "苏银凯基",
+            "amount": 107.64611554
+          },
+          {
+            "name": "招联消金",
+            "amount": 52.636229119999996
+          },
+          {
+            "name": "杭银消金",
+            "amount": 45.188172120000004
+          },
+          {
+            "name": "江苏银行",
+            "amount": 42.05375432
+          }
+        ],
+        "小贷": [
+          {
+            "name": "重庆小贷",
+            "amount": 67.19989936
+          },
+          {
+            "name": "北京小贷",
+            "amount": 2.0303899899999998
+          }
+        ]
+      }
+    },
+    "gold": {
+      "date": "2026-08-26",
+      "compare_date": "2026-08-13",
+      "unit": "亿元",
+      "overview": {
+        "date": "2026-08-26",
+        "信托": 1557.8752472,
+        "小贷": 120.10505927,
+        "助贷": 2048.81524945,
+        "汇总": 3726.79555592
+      },
+      "overview_first": {
+        "date": "2026-08-13",
+        "信托": 1566.44588453,
+        "小贷": 128.2778833,
+        "助贷": 2039.94688303,
+        "汇总": 3734.67065085
+      },
+      "breakdown_date": "2026-08-25",
+      "cooperation": {
+        "融担": 144.37982267,
+        "分润": 3580.09441741,
+        "保险": 5.39065222
+      },
+      "current_class": {
+        "助贷": 1998.94306875,
+        "代偿": 338.46677181,
+        "信托": 1362.8226827,
+        "小贷": 29.63236905
+      },
+      "purposes": {
+        "B经营": 53.98337348,
+        "C消费": 3264.06651773,
+        "B消费": 411.81500143
+      },
+      "table_inout": {
+        "表内": 615.875294,
+        "表外": 3113.989597
+      },
+      "platform": {
+        "金条扩容": 41.439068000000006,
+        "标金": 3502.787558,
+        "金企融合": 185.638265
+      },
+      "trust_top5": [
+        {
+          "category": "信托",
+          "name": "外贸信托",
+          "amount": 600.84476084
+        },
+        {
+          "category": "信托",
+          "name": "中信信托",
+          "amount": 310.09709213
+        },
+        {
+          "category": "信托",
+          "name": "华鑫信托",
+          "amount": 174.55370257
+        },
+        {
+          "category": "信托",
+          "name": "中粮信托",
+          "amount": 94.8682207
+        },
+        {
+          "category": "信托",
+          "name": "厦门信托",
+          "amount": 83.16492731
+        }
+      ],
+      "top10": [
+        {
+          "category": "信托",
+          "name": "外贸信托",
+          "amount": 600.84476084
+        },
+        {
+          "category": "信托",
+          "name": "中信信托",
+          "amount": 310.09709213
+        },
+        {
+          "category": "代偿",
+          "name": "宿迁云瀚",
+          "amount": 289.97431058
+        },
+        {
+          "category": "信托",
+          "name": "华鑫信托",
+          "amount": 174.55370257
+        },
+        {
+          "category": "助贷",
+          "name": "光大银行",
+          "amount": 169.53226041
+        },
+        {
+          "category": "助贷",
+          "name": "京东消金",
+          "amount": 128.21362795
+        },
+        {
+          "category": "助贷",
+          "name": "江苏银行",
+          "amount": 106.99270771
+        },
+        {
+          "category": "助贷",
+          "name": "北京银行",
+          "amount": 103.24281616
+        },
+        {
+          "category": "助贷",
+          "name": "杭银消金",
+          "amount": 97.12940455
+        },
+        {
+          "category": "信托",
+          "name": "中粮信托",
+          "amount": 94.8682207
+        }
+      ]
+    }
+  },
+  "excel_assets": {
+    "assets": [
+      {
+        "product": "赊销白条",
+        "category": "消费金融",
+        "intro": "京东商城场景消费信贷，先消费后付款，最长24期、最高8万元；客群偏30—40岁一二线城市，年损3%—4%。",
+        "balance_2026_06": 746.0,
+        "rate": "8%—10%",
+        "loss": "3%—4%",
+        "ticket": "300—400元",
+        "duration": "3—4个月",
+        "turnover": "3—4次/年",
+        "originator": "世纪贸易",
+        "series": "银行间—东裕；上交所—禾昱；深交所—东道"
+      },
+      {
+        "product": "信托白条（含小贷白条）",
+        "category": "消费金融",
+        "intro": "信托白条由信托资金发放，利率13%—14%、年损5%—6%；小贷白条同资产、由盛际小贷发放，利率8%—10%、年损3%—4%。",
+        "balance_2026_06": 320.0,
+        "rate": "信托13%—14%；小贷8%—10%",
+        "loss": "信托5%—6%；小贷3%—4%",
+        "ticket": "300—400元",
+        "duration": "3—4个月",
+        "turnover": "3—4次/年",
+        "originator": "外贸/华鑫/国民/中粮/云南/中诚信托等；盛际小贷",
+        "series": "银行间—东樾；保交所—京惠/享家/京诺；小贷—东澜/博远/荟臻"
+      },
+      {
+        "product": "信托金条（含小贷金条）",
+        "category": "消费金融",
+        "intro": "京东金条为现金借贷，最高20万元、最长24期，笔均约5000元、户均约2万元，利率约16%，年损约6%。",
+        "balance_2026_06": 3700.0,
+        "rate": "约16%",
+        "loss": "约6%",
+        "ticket": "4000—7000元",
+        "duration": "3—4个月",
+        "turnover": "3—4次/年",
+        "originator": "外贸/中信/华鑫/厦门/上海/交银/中诚信托等；盛际小贷",
+        "series": "银行间—东樾；上交所—耘睿；深交所—荟享；保交所—京惠/享家/京诺/京烁"
+      },
+      {
+        "product": "信托白条取现",
+        "category": "消费金融",
+        "intro": "面向优质白条用户的取现产品，最高20万元、最长24期，笔均约1500元、户均5000元，利率约18%，年损约7%，与金条共用储架。",
+        "balance_2026_06": 515.0,
+        "rate": "约18%",
+        "loss": "约7%",
+        "ticket": "1000—2000元",
+        "duration": "3—4个月",
+        "turnover": "3—4次/年",
+        "originator": "与信托金条共用信托名单",
+        "series": "同信托金条"
+      },
+      {
+        "product": "京保贝",
+        "category": "企业金融",
+        "intro": "上海邦汇保理为京东自营供应商提供池保理与订单保理，年放款约1754亿元，笔均80万元，利率6%—7%，年损低于1%。",
+        "balance_2026_06": 85.0,
+        "rate": "6%—7%（最高14.5%）",
+        "loss": "<1%",
+        "ticket": "80万元",
+        "duration": "单笔4个月",
+        "turnover": "3—4次/年",
+        "originator": "上海邦汇保理",
+        "series": "上交所—京诚；银行间—沣盈"
+      },
+      {
+        "product": "金采",
+        "category": "企业金融",
+        "intro": "邦汇保理为京东体系企业客户提供赊销融资，年放款约500亿元，笔均500—1000元、户均约200万元，年损低于1%。",
+        "balance_2026_06": 129.0,
+        "rate": "本金折价入池约2%",
+        "loss": "<1%",
+        "ticket": "500—1000元",
+        "duration": "0—6个月（久期约60天）",
+        "turnover": "6次/年",
+        "originator": "邦汇保理",
+        "series": "上交所—金采/京赢"
+      },
+      {
+        "product": "京企贷",
+        "category": "企业金融",
+        "intro": "面向京东POP商户及核心企业下游经销商的线上经营贷，年放款约480亿元，最高1000万元、笔均7—8万元，利率7%—9%，年损2%—3%。",
+        "balance_2026_06": 23.0,
+        "rate": "7%—9%",
+        "loss": "2%—3%",
+        "ticket": "7—8万元",
+        "duration": "最长24个月（久期约2个月）",
+        "turnover": "7次/年",
+        "originator": "盛际小贷",
+        "series": "深交所—盛澜；上交所—盛采/盛宏"
+      },
+      {
+        "product": "企业主贷",
+        "category": "企业金融",
+        "intro": "面向小微企业主和个体工商户的线上经营贷，最高100万元、笔均2万元，利率15%—16%，年损6%—7%，约九成客户来自金条转化。",
+        "balance_2026_06": 335.0,
+        "rate": "15%—16%",
+        "loss": "6%—7%",
+        "ticket": "2万元",
+        "duration": "3—4个月",
+        "turnover": "3次/年",
+        "originator": "外贸信托（195亿元）、盛际小贷（140亿元）",
+        "series": "上交所—尚赢/盛煜；深交所—荟煜/盛赢；银行间—启银"
+      },
+      {
+        "product": "动产质押",
+        "category": "企业金融",
+        "intro": "以京东仓库存货作质押的供应链融资，年放款约143亿元，笔均150万元，利率6%—12%，年损低于1%。",
+        "balance_2026_06": 21.0,
+        "rate": "6%—12%",
+        "loss": "<1%",
+        "ticket": "150万元",
+        "duration": "3—4个月",
+        "turnover": "3—4次/年",
+        "originator": "外贸信托",
+        "series": "上交所—尚亦"
+      }
+    ],
+    "enterprise_2026_06": {
+      "京保贝": 85.0,
+      "金采": 129.0,
+      "京企贷": 23.0,
+      "企业主贷_信托": 195.0,
+      "企业主贷_小贷": 140.0,
+      "动产质押": 21.0
+    },
+    "enterprise_total": 593.0
+  },
+  "total_asset_pool_2026_06": {
+    "total": 6278.0,
+    "consumer": 5685.0,
+    "enterprise": 593.0,
+    "consumer_share": 90.55,
+    "enterprise_share": 9.45
+  }
+}
