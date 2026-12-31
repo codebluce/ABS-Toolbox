@@ -1,0 +1,2011 @@
+{
+  "金条": {
+    "2025": {
+      "count": 132,
+      "scale": 1259.0,
+      "standard": 931.0,
+      "nonstandard": 328.0,
+      "venues": {
+        "深交所": {
+          "count": 38,
+          "scale": 395.2
+        },
+        "上交所": {
+          "count": 39,
+          "scale": 387.2
+        },
+        "平层非标": {
+          "count": 24,
+          "scale": 168.0
+        },
+        "中保登": {
+          "count": 16,
+          "scale": 160.0
+        },
+        "银行间": {
+          "count": 15,
+          "scale": 148.6
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "信银理财",
+          "金额（亿元）": 121.38
+        },
+        {
+          "机构": "浙商银行",
+          "金额（亿元）": 97.12
+        },
+        {
+          "机构": "交银理财",
+          "金额（亿元）": 77.13
+        },
+        {
+          "机构": "苏银理财",
+          "金额（亿元）": 69.52
+        },
+        {
+          "机构": "中银理财",
+          "金额（亿元）": 67.95
+        }
+      ],
+      "layer_labels": [
+        "优先A",
+        "优先B",
+        "中间级",
+        "受益权",
+        "次级",
+        "平层",
+        "优先A1",
+        "优先A2"
+      ]
+    },
+    "2026": {
+      "count": 28,
+      "scale": 268.8,
+      "standard": 153.8,
+      "nonstandard": 115.0,
+      "venues": {
+        "上交所": {
+          "count": 14,
+          "scale": 134.5
+        },
+        "平层非标": {
+          "count": 7,
+          "scale": 65.0
+        },
+        "中保登": {
+          "count": 4,
+          "scale": 45.0
+        },
+        "银行间": {
+          "count": 2,
+          "scale": 19.3
+        },
+        "非标": {
+          "count": 1,
+          "scale": 5.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "中邮理财",
+          "金额（亿元）": 39.79
+        },
+        {
+          "机构": "交银理财",
+          "金额（亿元）": 24.06
+        },
+        {
+          "机构": "南银理财",
+          "金额（亿元）": 20.8
+        },
+        {
+          "机构": "兴银理财",
+          "金额（亿元）": 20.2
+        },
+        {
+          "机构": "中银理财",
+          "金额（亿元）": 18.52
+        }
+      ],
+      "layer_labels": [
+        "优先A",
+        "优先B",
+        "中间级",
+        "受益权",
+        "次级",
+        "平层",
+        "优先A2",
+        "优先A1",
+        "优先级"
+      ]
+    }
+  },
+  "白条": {
+    "2025": {
+      "count": 70,
+      "scale": 621.95,
+      "standard": 457.95,
+      "nonstandard": 164.0,
+      "venues": {
+        "银行间": {
+          "count": 35,
+          "scale": 337.95
+        },
+        "平层非标": {
+          "count": 19,
+          "scale": 128.0
+        },
+        "深交所": {
+          "count": 7,
+          "scale": 70.0
+        },
+        "上交所": {
+          "count": 5,
+          "scale": 50.0
+        },
+        "中保登": {
+          "count": 4,
+          "scale": 36.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "中信银行",
+          "金额（亿元）": 71.94
+        },
+        {
+          "机构": "光大银行",
+          "金额（亿元）": 67.505
+        },
+        {
+          "机构": "中银理财",
+          "金额（亿元）": 65.1
+        },
+        {
+          "机构": "邮储银行",
+          "金额（亿元）": 51.43
+        },
+        {
+          "机构": "中邮理财",
+          "金额（亿元）": 31.65
+        }
+      ],
+      "layer_labels": [
+        "优先A",
+        "中间级",
+        "次级",
+        "优先级",
+        "优先B",
+        "受益权",
+        "平层",
+        "优先A1",
+        "优先A2"
+      ]
+    },
+    "2026": {
+      "count": 52,
+      "scale": 498.7,
+      "standard": 426.7,
+      "nonstandard": 72.0,
+      "venues": {
+        "银行间": {
+          "count": 35,
+          "scale": 356.7
+        },
+        "深交所": {
+          "count": 5,
+          "scale": 50.0
+        },
+        "平层非标": {
+          "count": 6,
+          "scale": 45.0
+        },
+        "非标": {
+          "count": 4,
+          "scale": 27.0
+        },
+        "上交所": {
+          "count": 2,
+          "scale": 20.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "中银理财",
+          "金额（亿元）": 53.09
+        },
+        {
+          "机构": "招银理财",
+          "金额（亿元）": 53.015
+        },
+        {
+          "机构": "中邮理财",
+          "金额（亿元）": 50.09
+        },
+        {
+          "机构": "易方达基金",
+          "金额（亿元）": 36.87
+        },
+        {
+          "机构": "信银理财",
+          "金额（亿元）": 33.51
+        }
+      ],
+      "layer_labels": [
+        "优先A",
+        "优先B",
+        "次级",
+        "中间级",
+        "优先级",
+        "平层"
+      ]
+    }
+  },
+  "白条取现": {
+    "2025": {
+      "count": 29,
+      "scale": 260.6,
+      "standard": 172.1,
+      "nonstandard": 88.5,
+      "venues": {
+        "深交所": {
+          "count": 15,
+          "scale": 143.5
+        },
+        "平层非标": {
+          "count": 9,
+          "scale": 68.5
+        },
+        "上交所": {
+          "count": 3,
+          "scale": 28.6
+        },
+        "中保登": {
+          "count": 2,
+          "scale": 20.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "南银理财",
+          "金额（亿元）": 46.87
+        },
+        {
+          "机构": "信银理财",
+          "金额（亿元）": 27.5
+        },
+        {
+          "机构": "浙商银行",
+          "金额（亿元）": 22.23
+        },
+        {
+          "机构": "易方达基金",
+          "金额（亿元）": 19.65
+        },
+        {
+          "机构": "交银理财",
+          "金额（亿元）": 17.4
+        }
+      ],
+      "layer_labels": [
+        "优先A",
+        "优先B",
+        "中间级",
+        "受益权",
+        "平层",
+        "次级",
+        "优先A2",
+        "优先A1"
+      ]
+    },
+    "2026": {
+      "count": 5,
+      "scale": 50.0,
+      "standard": 30.0,
+      "nonstandard": 20.0,
+      "venues": {
+        "上交所": {
+          "count": 3,
+          "scale": 30.0
+        },
+        "中保登": {
+          "count": 1,
+          "scale": 10.0
+        },
+        "平层非标": {
+          "count": 1,
+          "scale": 10.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "兴银理财",
+          "金额（亿元）": 12.7
+        },
+        {
+          "机构": "花旗银行",
+          "金额（亿元）": 8.3
+        },
+        {
+          "机构": "招银理财",
+          "金额（亿元）": 4.66
+        },
+        {
+          "机构": "重庆农商银行",
+          "金额（亿元）": 4.09
+        },
+        {
+          "机构": "交银理财",
+          "金额（亿元）": 4.05
+        }
+      ],
+      "layer_labels": [
+        "优先A",
+        "优先B",
+        "中间级",
+        "次级",
+        "受益权",
+        "优先A1",
+        "优先A2",
+        "平层"
+      ]
+    }
+  },
+  "混发": {
+    "2025": {
+      "count": 0,
+      "scale": 0.0,
+      "standard": 0.0,
+      "nonstandard": 0.0,
+      "venues": {},
+      "top_investors": [],
+      "layer_labels": []
+    },
+    "2026": {
+      "count": 39,
+      "scale": 425.0,
+      "standard": 313.0,
+      "nonstandard": 112.0,
+      "venues": {
+        "上交所": {
+          "count": 21,
+          "scale": 218.0
+        },
+        "银行间": {
+          "count": 10,
+          "scale": 95.0
+        },
+        "结构化非标": {
+          "count": 5,
+          "scale": 67.0
+        },
+        "平层非标": {
+          "count": 2,
+          "scale": 40.0
+        },
+        "非标": {
+          "count": 1,
+          "scale": 5.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "易方达基金",
+          "金额（亿元）": 63.0
+        },
+        {
+          "机构": "南银理财",
+          "金额（亿元）": 45.0
+        },
+        {
+          "机构": "摩根大通",
+          "金额（亿元）": 33.75
+        },
+        {
+          "机构": "中金公司（自营）",
+          "金额（亿元）": 26.88
+        },
+        {
+          "机构": "信银理财",
+          "金额（亿元）": 25.81
+        }
+      ],
+      "layer_labels": [
+        "优先A",
+        "优先B",
+        "受益权",
+        "中间级",
+        "结构化平层",
+        "平层"
+      ]
+    }
+  },
+  "企业主贷": {
+    "2025": {
+      "count": 21,
+      "scale": 185.0,
+      "standard": 185.0,
+      "nonstandard": 0.0,
+      "venues": {
+        "银行间": {
+          "count": 14,
+          "scale": 115.0
+        },
+        "上交所": {
+          "count": 7,
+          "scale": 70.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "交银理财",
+          "金额（亿元）": 25.095
+        },
+        {
+          "机构": "招银理财",
+          "金额（亿元）": 18.63
+        },
+        {
+          "机构": "光大银行",
+          "金额（亿元）": 11.75
+        },
+        {
+          "机构": "建信信托",
+          "金额（亿元）": 10.35
+        },
+        {
+          "机构": "苏银理财",
+          "金额（亿元）": 10.142
+        }
+      ],
+      "layer_labels": [
+        "优先A",
+        "中间级",
+        "优先B",
+        "受益权",
+        "次级"
+      ]
+    },
+    "2026": {
+      "count": 30,
+      "scale": 299.003,
+      "standard": 273.0,
+      "nonstandard": 26.003,
+      "venues": {
+        "上交所": {
+          "count": 16,
+          "scale": 158.0
+        },
+        "深交所": {
+          "count": 5,
+          "scale": 70.0
+        },
+        "银行间": {
+          "count": 5,
+          "scale": 45.0
+        },
+        "平层非标": {
+          "count": 2,
+          "scale": 17.0
+        },
+        "非标": {
+          "count": 2,
+          "scale": 9.003
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "交银理财",
+          "金额（亿元）": 43.401
+        },
+        {
+          "机构": "中邮理财",
+          "金额（亿元）": 36.732
+        },
+        {
+          "机构": "南银理财",
+          "金额（亿元）": 25.8
+        },
+        {
+          "机构": "易方达基金",
+          "金额（亿元）": 21.0
+        },
+        {
+          "机构": "工银理财",
+          "金额（亿元）": 18.65
+        }
+      ],
+      "layer_labels": [
+        "优先A",
+        "优先B",
+        "中间级",
+        "次级",
+        "受益权",
+        "平层"
+      ]
+    }
+  },
+  "京保贝保理": {
+    "2025": {
+      "count": 21,
+      "scale": 175.0,
+      "standard": 175.0,
+      "nonstandard": 0.0,
+      "venues": {
+        "上交所": {
+          "count": 20,
+          "scale": 170.0
+        },
+        "银行间": {
+          "count": 1,
+          "scale": 5.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "光大理财",
+          "金额（亿元）": 25.06
+        },
+        {
+          "机构": "工银理财",
+          "金额（亿元）": 24.5
+        },
+        {
+          "机构": "平安银行",
+          "金额（亿元）": 22.18
+        },
+        {
+          "机构": "平安资产",
+          "金额（亿元）": 18.76
+        },
+        {
+          "机构": "中银理财",
+          "金额（亿元）": 12.81
+        }
+      ],
+      "layer_labels": [
+        "优先级",
+        "次级"
+      ]
+    },
+    "2026": {
+      "count": 21,
+      "scale": 195.0,
+      "standard": 195.0,
+      "nonstandard": 0.0,
+      "venues": {
+        "上交所": {
+          "count": 20,
+          "scale": 185.0
+        },
+        "银行间": {
+          "count": 1,
+          "scale": 10.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "平安资产",
+          "金额（亿元）": 40.7
+        },
+        {
+          "机构": "平安理财",
+          "金额（亿元）": 27.83
+        },
+        {
+          "机构": "民生理财",
+          "金额（亿元）": 20.4
+        },
+        {
+          "机构": "光大理财",
+          "金额（亿元）": 19.94
+        },
+        {
+          "机构": "工银理财",
+          "金额（亿元）": 16.36
+        }
+      ],
+      "layer_labels": [
+        "优先级",
+        "次级"
+      ]
+    }
+  },
+  "金采": {
+    "2025": {
+      "count": 18,
+      "scale": 150.0,
+      "standard": 150.0,
+      "nonstandard": 0.0,
+      "venues": {
+        "上交所": {
+          "count": 18,
+          "scale": 150.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "招银理财",
+          "金额（亿元）": 25.865
+        },
+        {
+          "机构": "信银理财",
+          "金额（亿元）": 23.17
+        },
+        {
+          "机构": "交银理财",
+          "金额（亿元）": 19.14
+        },
+        {
+          "机构": "中银理财",
+          "金额（亿元）": 11.05
+        },
+        {
+          "机构": "宁波银行",
+          "金额（亿元）": 9.13
+        }
+      ],
+      "layer_labels": [
+        "优先级",
+        "次级",
+        "中间级",
+        "受益权"
+      ]
+    },
+    "2026": {
+      "count": 16,
+      "scale": 153.0,
+      "standard": 153.0,
+      "nonstandard": 0.0,
+      "venues": {
+        "上交所": {
+          "count": 16,
+          "scale": 153.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "建信理财",
+          "金额（亿元）": 21.16
+        },
+        {
+          "机构": "招银理财",
+          "金额（亿元）": 21.07
+        },
+        {
+          "机构": "民生理财",
+          "金额（亿元）": 20.52
+        },
+        {
+          "机构": "中邮理财",
+          "金额（亿元）": 19.22
+        },
+        {
+          "机构": "交银理财",
+          "金额（亿元）": 11.66
+        }
+      ],
+      "layer_labels": [
+        "优先级",
+        "中间级",
+        "次级"
+      ]
+    }
+  },
+  "京企贷": {
+    "2025": {
+      "count": 4,
+      "scale": 30.0,
+      "standard": 27.0,
+      "nonstandard": 3.0,
+      "venues": {
+        "深交所": {
+          "count": 2,
+          "scale": 15.0
+        },
+        "上交所": {
+          "count": 1,
+          "scale": 12.0
+        },
+        "平层非标": {
+          "count": 1,
+          "scale": 3.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "招银理财",
+          "金额（亿元）": 4.8
+        },
+        {
+          "机构": "浙商银行",
+          "金额（亿元）": 4.7
+        },
+        {
+          "机构": "建信信托",
+          "金额（亿元）": 3.29
+        },
+        {
+          "机构": "民生理财",
+          "金额（亿元）": 3.0
+        },
+        {
+          "机构": "青岛银行",
+          "金额（亿元）": 2.0
+        }
+      ],
+      "layer_labels": [
+        "优先级",
+        "次级（员工理财待出）",
+        "次级",
+        "中间级",
+        "平层"
+      ]
+    },
+    "2026": {
+      "count": 2,
+      "scale": 18.0,
+      "standard": 18.0,
+      "nonstandard": 0.0,
+      "venues": {
+        "深交所": {
+          "count": 2,
+          "scale": 18.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "建信信托",
+          "金额（亿元）": 2.625
+        },
+        {
+          "机构": "中邮理财",
+          "金额（亿元）": 2.16
+        },
+        {
+          "机构": "招银理财",
+          "金额（亿元）": 1.8
+        },
+        {
+          "机构": "广银理财",
+          "金额（亿元）": 1.73
+        },
+        {
+          "机构": "中信证券",
+          "金额（亿元）": 1.3
+        }
+      ],
+      "layer_labels": [
+        "优先级",
+        "中间级",
+        "次级"
+      ]
+    }
+  },
+  "动产质押": {
+    "2025": {
+      "count": 7,
+      "scale": 32.0,
+      "standard": 32.0,
+      "nonstandard": 0.0,
+      "venues": {
+        "上交所": {
+          "count": 7,
+          "scale": 32.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "易方达基金",
+          "金额（亿元）": 3.74
+        },
+        {
+          "机构": "民生理财",
+          "金额（亿元）": 3.3
+        },
+        {
+          "机构": "建信理财",
+          "金额（亿元）": 2.76
+        },
+        {
+          "机构": "华夏理财",
+          "金额（亿元）": 2.73
+        },
+        {
+          "机构": "招银理财",
+          "金额（亿元）": 2.57
+        }
+      ],
+      "layer_labels": [
+        "优先A",
+        "优先B",
+        "中间级",
+        "受益权",
+        "次级"
+      ]
+    },
+    "2026": {
+      "count": 4,
+      "scale": 20.0,
+      "standard": 20.0,
+      "nonstandard": 0.0,
+      "venues": {
+        "上交所": {
+          "count": 4,
+          "scale": 20.0
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "招银理财",
+          "金额（亿元）": 5.28
+        },
+        {
+          "机构": "中邮理财",
+          "金额（亿元）": 3.08
+        },
+        {
+          "机构": "建信信托",
+          "金额（亿元）": 1.97
+        },
+        {
+          "机构": "建信理财",
+          "金额（亿元）": 1.66
+        },
+        {
+          "机构": "民生理财",
+          "金额（亿元）": 1.16
+        }
+      ],
+      "layer_labels": [
+        "优先A",
+        "优先B",
+        "中间级",
+        "受益权"
+      ]
+    }
+  },
+  "融资租赁": {
+    "2025": {
+      "count": 1,
+      "scale": 7.1,
+      "standard": 7.1,
+      "nonstandard": 0.0,
+      "venues": {
+        "深交所": {
+          "count": 1,
+          "scale": 7.1
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "汇正融担",
+          "金额（亿元）": 1.24
+        },
+        {
+          "机构": "北银理财",
+          "金额（亿元）": 1.2
+        },
+        {
+          "机构": "华兴银行",
+          "金额（亿元）": 1.11
+        },
+        {
+          "机构": "东家铂睿",
+          "金额（亿元）": 0.6
+        },
+        {
+          "机构": "中山农商行",
+          "金额（亿元）": 0.6
+        }
+      ],
+      "layer_labels": [
+        "优先级",
+        "次级"
+      ]
+    },
+    "2026": {
+      "count": 4,
+      "scale": 30.61,
+      "standard": 30.61,
+      "nonstandard": 0.0,
+      "venues": {
+        "上交所": {
+          "count": 4,
+          "scale": 30.61
+        }
+      },
+      "top_investors": [
+        {
+          "机构": "朗姿韩亚",
+          "金额（亿元）": 3.559
+        },
+        {
+          "机构": "申万宏源（投顾）",
+          "金额（亿元）": 2.9
+        },
+        {
+          "机构": "中金公司（投顾）",
+          "金额（亿元）": 2.38
+        },
+        {
+          "机构": "青岛银行",
+          "金额（亿元）": 2.25
+        },
+        {
+          "机构": "中金公司（资管）",
+          "金额（亿元）": 2.0
+        }
+      ],
+      "layer_labels": [
+        "优先A1",
+        "优先A2",
+        "优先B",
+        "次级"
+      ]
+    }
+  },
+  "_balances": {
+    "2025-12": {
+      "金条": 3417.0,
+      "白条": 1426.0,
+      "白条取现": 527.0
+    },
+    "2026-06": {
+      "金条": 3700.0,
+      "白条": 1470.0,
+      "白条取现": 515.0
+    },
+    "channels_2026": {
+      "金条": {
+        "助贷/联合贷": 1910.0,
+        "京东消金": 100.0,
+        "信托": 1540.0,
+        "小贷": 150.0
+      },
+      "白条": {
+        "赊销": 746.0,
+        "信托": 268.0,
+        "京东消金": 64.0,
+        "小贷": 52.0,
+        "助贷/联合贷": 340.0
+      },
+      "白条取现": {
+        "助贷/联合贷": 121.0,
+        "京东消金": 47.0,
+        "信托": 307.0,
+        "小贷": 40.0
+      }
+    },
+    "channels_2025": {
+      "金条": {
+        "助贷/联合贷": 1695.0,
+        "京东消金": 48.0,
+        "信托": 1531.0,
+        "小贷": 143.0
+      },
+      "白条": {
+        "赊销": 753.0,
+        "信托": 258.0,
+        "京东消金": 35.0,
+        "小贷": 81.0,
+        "助贷/联合贷": 299.0
+      },
+      "白条取现": {
+        "助贷/联合贷": 133.0,
+        "京东消金": 18.0,
+        "信托": 326.0,
+        "小贷": 50.0
+      }
+    },
+    "abs_2026": {
+      "白条": 810.6,
+      "混发": 132.0,
+      "金条": 1108.0,
+      "白条取现": 190.0
+    },
+    "abs_2025": {
+      "白条": 844.0,
+      "金条": 1427.0,
+      "白条取现": 298.5
+    },
+    "securitization": {
+      "2025-12": {
+        "underlying_total": 5370.0,
+        "abs_total": 2569.5,
+        "rate": 47.85,
+        "standard_abs": 1830.0,
+        "nonstandard_abs": 739.5,
+        "standard_abs_share": 71.22,
+        "by_asset": {
+          "白条": {
+            "underlying": 1426.0,
+            "abs_balance": 844.0,
+            "rate": 59.19
+          },
+          "金条": {
+            "underlying": 3417.0,
+            "abs_balance": 1427.0,
+            "rate": 41.76
+          },
+          "白条取现": {
+            "underlying": 527.0,
+            "abs_balance": 298.5,
+            "rate": 56.64
+          },
+          "混发": {
+            "underlying": null,
+            "abs_balance": 0.0,
+            "rate": null
+          }
+        }
+      },
+      "2026-06": {
+        "underlying_total": 5685.0,
+        "abs_total": 2240.6,
+        "rate": 39.41,
+        "standard_abs": 1507.6,
+        "nonstandard_abs": 733.0,
+        "standard_abs_share": 67.29,
+        "by_asset": {
+          "白条": {
+            "underlying": 1470.0,
+            "abs_balance": 810.6,
+            "rate": 55.14
+          },
+          "金条": {
+            "underlying": 3700.0,
+            "abs_balance": 1108.0,
+            "rate": 29.95
+          },
+          "白条取现": {
+            "underlying": 515.0,
+            "abs_balance": 190.0,
+            "rate": 36.89
+          },
+          "混发": {
+            "underlying": null,
+            "abs_balance": 132.0,
+            "rate": null
+          }
+        }
+      }
+    }
+  },
+  "_pricing": {
+    "2025_same": {
+      "standard": {
+        "project_count": 228,
+        "cost_project_count": 228,
+        "total_scale": 2131.7000000000003,
+        "cost_scale": 2131.7000000000003,
+        "coverage": 100.0,
+        "weighted_avg": 2.29
+      },
+      "nonstandard": {
+        "project_count": 79,
+        "cost_project_count": 79,
+        "total_scale": 599.692,
+        "cost_scale": 599.692,
+        "coverage": 100.0,
+        "weighted_avg": 2.751
+      },
+      "all": {
+        "project_count": 307,
+        "cost_project_count": 307,
+        "total_scale": 2731.3920000000007,
+        "cost_scale": 2731.3920000000007,
+        "coverage": 100.0,
+        "weighted_avg": 2.391
+      },
+      "standard_sub": {
+        "project_count": 225,
+        "scale": 2106.7,
+        "weighted_avg": 2.46
+      },
+      "by_group_standard": {
+        "金条": {
+          "project_count": 91,
+          "cost_project_count": 91,
+          "total_scale": 921.6999999999994,
+          "cost_scale": 921.6999999999994,
+          "coverage": 100.0,
+          "weighted_avg": 2.36
+        },
+        "白条": {
+          "project_count": 47,
+          "cost_project_count": 47,
+          "total_scale": 457.9499999999999,
+          "cost_scale": 457.9499999999999,
+          "coverage": 100.0,
+          "weighted_avg": 2.227
+        },
+        "企业主贷": {
+          "project_count": 21,
+          "cost_project_count": 21,
+          "total_scale": 185.0,
+          "cost_scale": 185.0,
+          "coverage": 100.0,
+          "weighted_avg": 2.298
+        },
+        "京保贝保理": {
+          "project_count": 21,
+          "cost_project_count": 21,
+          "total_scale": 175.0,
+          "cost_scale": 175.0,
+          "coverage": 100.0,
+          "weighted_avg": 1.943
+        },
+        "白条取现": {
+          "project_count": 18,
+          "cost_project_count": 18,
+          "total_scale": 172.10000000000002,
+          "cost_scale": 172.10000000000002,
+          "coverage": 100.0,
+          "weighted_avg": 2.413
+        },
+        "金采": {
+          "project_count": 18,
+          "cost_project_count": 18,
+          "total_scale": 150.0,
+          "cost_scale": 150.0,
+          "coverage": 100.0,
+          "weighted_avg": 2.207
+        },
+        "动产质押": {
+          "project_count": 7,
+          "cost_project_count": 7,
+          "total_scale": 32.0,
+          "cost_scale": 32.0,
+          "coverage": 100.0,
+          "weighted_avg": 2.407
+        },
+        "京企贷": {
+          "project_count": 3,
+          "cost_project_count": 3,
+          "total_scale": 27.0,
+          "cost_scale": 27.0,
+          "coverage": 100.0,
+          "weighted_avg": 2.41
+        },
+        "融资租赁": {
+          "project_count": 1,
+          "cost_project_count": 1,
+          "total_scale": 7.1,
+          "cost_scale": 7.1,
+          "coverage": 100.0,
+          "weighted_avg": 2.87
+        },
+        "外部保理": {
+          "project_count": 1,
+          "cost_project_count": 1,
+          "total_scale": 3.85,
+          "cost_scale": 3.85,
+          "coverage": 100.0,
+          "weighted_avg": 3.35
+        }
+      },
+      "by_group_standard_sub": {
+        "京企贷": {
+          "project_count": 3,
+          "scale": 27.0,
+          "weighted_avg": 2.38
+        },
+        "京保贝保理": {
+          "project_count": 20,
+          "scale": 170.0,
+          "weighted_avg": 2.75
+        },
+        "企业主贷": {
+          "project_count": 21,
+          "scale": 185.0,
+          "weighted_avg": 1.98
+        },
+        "动产质押": {
+          "project_count": 7,
+          "scale": 32.0,
+          "weighted_avg": 2.43
+        },
+        "外部保理": {
+          "project_count": 1,
+          "scale": 3.85,
+          "weighted_avg": 3.77
+        },
+        "白条": {
+          "project_count": 46,
+          "scale": 447.9499999999999,
+          "weighted_avg": 2.86
+        },
+        "白条取现": {
+          "project_count": 17,
+          "scale": 162.10000000000002,
+          "weighted_avg": 2.4
+        },
+        "融资租赁": {
+          "project_count": 1,
+          "scale": 7.1,
+          "weighted_avg": 1.56
+        },
+        "金条": {
+          "project_count": 91,
+          "scale": 921.6999999999994,
+          "weighted_avg": 2.39
+        },
+        "金采": {
+          "project_count": 18,
+          "scale": 150.0,
+          "weighted_avg": 2.14
+        }
+      }
+    },
+    "2026": {
+      "standard": {
+        "project_count": 165,
+        "cost_project_count": 160,
+        "total_scale": 1613.1100000000001,
+        "cost_scale": 1568.1100000000001,
+        "coverage": 97.21,
+        "weighted_avg": 2.094
+      },
+      "nonstandard": {
+        "project_count": 36,
+        "cost_project_count": 36,
+        "total_scale": 345.003,
+        "cost_scale": 345.003,
+        "coverage": 100.0,
+        "weighted_avg": 2.672
+      },
+      "all": {
+        "project_count": 201,
+        "cost_project_count": 196,
+        "total_scale": 1958.113,
+        "cost_scale": 1913.113,
+        "coverage": 97.7,
+        "weighted_avg": 2.198
+      },
+      "standard_sub": {
+        "project_count": 164,
+        "scale": 1603.1100000000001,
+        "weighted_avg": 2.14
+      },
+      "by_group_standard": {
+        "白条": {
+          "project_count": 42,
+          "cost_project_count": 42,
+          "total_scale": 426.69999999999993,
+          "cost_scale": 426.69999999999993,
+          "coverage": 100.0,
+          "weighted_avg": 1.945
+        },
+        "混发": {
+          "project_count": 31,
+          "cost_project_count": 31,
+          "total_scale": 313.0,
+          "cost_scale": 313.0,
+          "coverage": 100.0,
+          "weighted_avg": 2.672
+        },
+        "企业主贷": {
+          "project_count": 26,
+          "cost_project_count": 21,
+          "total_scale": 273.0,
+          "cost_scale": 228.0,
+          "coverage": 83.52,
+          "weighted_avg": 2.06
+        },
+        "京保贝保理": {
+          "project_count": 21,
+          "cost_project_count": 21,
+          "total_scale": 195.0,
+          "cost_scale": 195.0,
+          "coverage": 100.0,
+          "weighted_avg": 1.641
+        },
+        "金条": {
+          "project_count": 16,
+          "cost_project_count": 16,
+          "total_scale": 153.79999999999998,
+          "cost_scale": 153.79999999999998,
+          "coverage": 100.0,
+          "weighted_avg": 1.996
+        },
+        "金采": {
+          "project_count": 16,
+          "cost_project_count": 16,
+          "total_scale": 153.0,
+          "cost_scale": 153.0,
+          "coverage": 100.0,
+          "weighted_avg": 1.938
+        },
+        "融资租赁": {
+          "project_count": 4,
+          "cost_project_count": 4,
+          "total_scale": 30.61,
+          "cost_scale": 30.61,
+          "coverage": 100.0,
+          "weighted_avg": 2.837
+        },
+        "白条取现": {
+          "project_count": 3,
+          "cost_project_count": 3,
+          "total_scale": 30.0,
+          "cost_scale": 30.0,
+          "coverage": 100.0,
+          "weighted_avg": 1.953
+        },
+        "动产质押": {
+          "project_count": 4,
+          "cost_project_count": 4,
+          "total_scale": 20.0,
+          "cost_scale": 20.0,
+          "coverage": 100.0,
+          "weighted_avg": 1.961
+        },
+        "京企贷": {
+          "project_count": 2,
+          "cost_project_count": 2,
+          "total_scale": 18.0,
+          "cost_scale": 18.0,
+          "coverage": 100.0,
+          "weighted_avg": 2.172
+        }
+      },
+      "by_group_standard_sub": {
+        "京企贷": {
+          "project_count": 2,
+          "scale": 18.0,
+          "weighted_avg": 2.22
+        },
+        "京保贝保理": {
+          "project_count": 21,
+          "scale": 195.0,
+          "weighted_avg": 2.84
+        },
+        "企业主贷": {
+          "project_count": 26,
+          "scale": 273.0,
+          "weighted_avg": 2.2
+        },
+        "动产质押": {
+          "project_count": 4,
+          "scale": 20.0,
+          "weighted_avg": 2.66
+        },
+        "混发": {
+          "project_count": 31,
+          "scale": 313.0,
+          "weighted_avg": 1.66
+        },
+        "白条": {
+          "project_count": 42,
+          "scale": 426.69999999999993,
+          "weighted_avg": 2.14
+        },
+        "白条取现": {
+          "project_count": 2,
+          "scale": 20.0,
+          "weighted_avg": 2.21
+        },
+        "融资租赁": {
+          "project_count": 4,
+          "scale": 30.61,
+          "weighted_avg": 3.67
+        },
+        "金条": {
+          "project_count": 16,
+          "scale": 153.79999999999998,
+          "weighted_avg": 2.23
+        },
+        "金采": {
+          "project_count": 16,
+          "scale": 153.0,
+          "weighted_avg": 1.61
+        }
+      }
+    }
+  },
+  "_risk": {
+    "source": {
+      "dynamic": {
+        "sheet": "动态池数据（可对外披露）",
+        "retrievedAt": "2026-11-05"
+      },
+      "static": {
+        "sheet": "静态池逾期率&不良率",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    "dynamic": {
+      "periods": [
+        "2023-06-01",
+        "2023-09-01",
+        "2023-12-01",
+        "2024-06-01",
+        "2024-09-01",
+        "2024-12-01",
+        "2025-06-01",
+        "2025-12-01",
+        "2026-06-01"
+      ],
+      "latest": {
+        "date": "2026-06-01",
+        "assets": {
+          "白条": {
+            "balance": 1470.0,
+            "overdue": 0.0104,
+            "bad": 0.0051
+          },
+          "金条": {
+            "balance": 3700.0,
+            "overdue": 0.0129,
+            "bad": 0.006
+          },
+          "白取": {
+            "balance": 515.0,
+            "overdue": 0.0197,
+            "bad": 0.006999999999999999
+          },
+          "现金贷": {
+            "balance": 4215.0,
+            "overdue": 0.0137,
+            "bad": 0.0060999999999999995
+          }
+        }
+      },
+      "2025-12": {
+        "assets": {
+          "白条": {
+            "balance": 1135.02,
+            "overdue": 0.0147,
+            "bad": 0.0068000000000000005
+          },
+          "金条": {
+            "balance": 3290.89,
+            "overdue": 0.0165,
+            "bad": 0.0060999999999999995
+          },
+          "白取": {
+            "balance": 525.71,
+            "overdue": 0.0187,
+            "bad": 0.0064
+          },
+          "现金贷": {
+            "balance": 3816.6,
+            "overdue": 0.0168,
+            "bad": 0.0060999999999999995
+          }
+        }
+      },
+      "2023-06": {
+        "assets": {
+          "白条": {
+            "balance": 996.59,
+            "overdue": 0.009300000000000001,
+            "bad": 0.0038
+          },
+          "金条": {
+            "balance": 1818.3,
+            "overdue": 0.0116,
+            "bad": 0.0053
+          },
+          "白取": {
+            "balance": 204.93,
+            "overdue": 0.0095,
+            "bad": 0.0034999999999999996
+          },
+          "现金贷": {
+            "balance": 2023.23,
+            "overdue": 0.011399999999999999,
+            "bad": 0.0051
+          }
+        }
+      },
+      "notes": [
+        "动态池逾期率：时点0-90资产余额/时点核销后全量资产余额",
+        "动态池不良率：时点90+资产余额/时点核销后全量资产余额；",
+        "动态池余额：京东商城体系内余额；如白条均为场内交易，不包含分分卡、超白等资产；金条不包含拍拍等扩容及场外资产"
+      ]
+    },
+    "static": {
+      "periods": [
+        "2023-12-31",
+        "2024-06-30",
+        "2024-12-31",
+        "2025-06-30",
+        "2025-12-31"
+      ],
+      "by_date": {
+        "2023-12-31": [
+          {
+            "name": "赊销白条",
+            "overdue": 0.0119,
+            "bad": 0.0091,
+            "annualBad": 0.03185,
+            "overdueRule": "逾期率：MOB25近18个月均值",
+            "badRule": "不良率：MOB27近18个月均值",
+            "disclosureRange": "3-4%",
+            "sourceRows": [
+              4,
+              5
+            ]
+          },
+          {
+            "name": "信托白条",
+            "overdue": 0.0162,
+            "bad": 0.0164,
+            "annualBad": 0.0574,
+            "overdueRule": "逾期率：MOB13近12个月均值",
+            "badRule": "不良率：MOB15近12个月均值",
+            "disclosureRange": "5-6%",
+            "sourceRows": [
+              6,
+              7
+            ]
+          },
+          {
+            "name": "金条",
+            "overdue": 0.0136,
+            "bad": 0.012,
+            "annualBad": 0.072,
+            "overdueRule": "逾期率：MOB13近36个月均值",
+            "badRule": "不良率：MOB15近36个月均值",
+            "disclosureRange": "7-8%",
+            "sourceRows": [
+              8,
+              9
+            ]
+          },
+          {
+            "name": "取现",
+            "overdue": 0.0142,
+            "bad": 0.0116,
+            "annualBad": 0.0696,
+            "overdueRule": "逾期率：MOB13近12个月均值",
+            "badRule": "不良率：MOB15近12个月均值",
+            "disclosureRange": "7-8%",
+            "sourceRows": [
+              10,
+              11
+            ]
+          }
+        ],
+        "2024-06-30": [
+          {
+            "name": "赊销白条",
+            "overdue": 0.0114,
+            "bad": 0.0091,
+            "annualBad": 0.03185,
+            "overdueRule": "逾期率：MOB25近18个月均值",
+            "badRule": "不良率：MOB27近18个月均值",
+            "disclosureRange": "3-4%",
+            "sourceRows": [
+              18,
+              19
+            ]
+          },
+          {
+            "name": "信托白条",
+            "overdue": 0.0135,
+            "bad": 0.0124,
+            "annualBad": 0.0434,
+            "overdueRule": "逾期率：MOB13近12个月均值",
+            "badRule": "不良率：MOB15近12个月均值",
+            "disclosureRange": "4-5%",
+            "sourceRows": [
+              20,
+              21
+            ]
+          },
+          {
+            "name": "金条",
+            "overdue": 0.0146,
+            "bad": 0.0126,
+            "annualBad": 0.063,
+            "overdueRule": "逾期率：MOB13近36个月均值",
+            "badRule": "不良率：MOB15近36个月均值",
+            "disclosureRange": "7-8%",
+            "sourceRows": [
+              22,
+              23
+            ]
+          },
+          {
+            "name": "取现",
+            "overdue": 0.0182,
+            "bad": 0.0152,
+            "annualBad": 0.0912,
+            "overdueRule": "逾期率：MOB13近12个月均值",
+            "badRule": "不良率：MOB15近12个月均值",
+            "disclosureRange": "8-9%",
+            "sourceRows": [
+              24,
+              25
+            ]
+          }
+        ],
+        "2024-12-31": [
+          {
+            "name": "赊销白条",
+            "overdue": 0.0112,
+            "bad": 0.0088,
+            "annualBad": 0.0308,
+            "overdueRule": "逾期率：MOB25近18个月均值",
+            "badRule": "不良率：MOB27近18个月均值",
+            "disclosureRange": "3-4%",
+            "sourceRows": [
+              34,
+              35
+            ]
+          },
+          {
+            "name": "信托白条",
+            "overdue": 0.013,
+            "bad": 0.012,
+            "annualBad": 0.042,
+            "overdueRule": "逾期率：MOB13近12个月均值",
+            "badRule": "不良率：MOB15近12个月均值",
+            "disclosureRange": "4-5%",
+            "sourceRows": [
+              36,
+              37
+            ]
+          },
+          {
+            "name": "金条",
+            "overdue": 0.0165,
+            "bad": 0.0145,
+            "annualBad": 0.06525,
+            "overdueRule": "逾期率：MOB13近36个月均值",
+            "badRule": "不良率：MOB15近36个月均值",
+            "disclosureRange": "7%",
+            "sourceRows": [
+              38,
+              39
+            ]
+          },
+          {
+            "name": "取现",
+            "overdue": 0.0187,
+            "bad": 0.0157,
+            "annualBad": 0.0785,
+            "overdueRule": "逾期率：MOB13近24个月均值",
+            "badRule": "不良率：MOB15近24个月均值",
+            "disclosureRange": "7-8%",
+            "sourceRows": [
+              40,
+              41
+            ]
+          }
+        ],
+        "2025-06-30": [
+          {
+            "name": "赊销白条",
+            "overdue": 0.0105,
+            "bad": 0.0085,
+            "annualBad": 0.034,
+            "overdueRule": "逾期率：MOB25近18个月均值",
+            "badRule": "不良率：MOB27近18个月均值",
+            "disclosureRange": "3-4%",
+            "sourceRows": [
+              50,
+              51
+            ]
+          },
+          {
+            "name": "信托白条",
+            "overdue": 0.0153,
+            "bad": 0.0123,
+            "annualBad": 0.0492,
+            "overdueRule": "逾期率：MOB25近12个月均值",
+            "badRule": "不良率：MOB27近12个月均值",
+            "disclosureRange": "4-5%",
+            "sourceRows": [
+              52,
+              53
+            ]
+          },
+          {
+            "name": "金条",
+            "overdue": 0.0162,
+            "bad": 0.0143,
+            "annualBad": 0.0572,
+            "overdueRule": "逾期率：MOB25近24个月均值",
+            "badRule": "不良率：MOB27近24个月均值",
+            "disclosureRange": "6-7%",
+            "sourceRows": [
+              54,
+              55
+            ]
+          },
+          {
+            "name": "取现",
+            "overdue": 0.0213,
+            "bad": 0.0187,
+            "annualBad": 0.0748,
+            "overdueRule": "逾期率：MOB13近24个月均值",
+            "badRule": "不良率：MOB15近24个月均值",
+            "disclosureRange": "7-8%",
+            "sourceRows": [
+              56,
+              57
+            ]
+          }
+        ],
+        "2025-12-31": [
+          {
+            "name": "赊销白条",
+            "overdue": 0.0113,
+            "bad": 0.0095,
+            "annualBad": 0.038,
+            "overdueRule": "逾期率：MOB25近18个月均值",
+            "badRule": "不良率：MOB27近18个月均值",
+            "disclosureRange": "3-4%",
+            "sourceRows": [
+              68,
+              69
+            ]
+          },
+          {
+            "name": "信托白条",
+            "overdue": 0.0148,
+            "bad": 0.0132,
+            "annualBad": 0.0528,
+            "overdueRule": "逾期率：MOB25近12个月均值",
+            "badRule": "不良率：MOB27近12个月均值",
+            "disclosureRange": "5-6%",
+            "sourceRows": [
+              70,
+              71
+            ]
+          },
+          {
+            "name": "金条",
+            "overdue": 0.0175,
+            "bad": 0.0156,
+            "annualBad": 0.0624,
+            "overdueRule": "逾期率：MOB25近24个月均值",
+            "badRule": "不良率：MOB27近24个月均值",
+            "disclosureRange": "6%左右",
+            "sourceRows": [
+              72,
+              73
+            ]
+          },
+          {
+            "name": "现金贷整体",
+            "overdue": 0.0181,
+            "bad": 0.0164,
+            "annualBad": 0.0656,
+            "overdueRule": "逾期率：MOB25近22个月均值",
+            "badRule": "不良率：MOB27近20个月均值",
+            "disclosureRange": "6-7%",
+            "sourceRows": [
+              74,
+              75
+            ]
+          }
+        ]
+      }
+    },
+    "static_latest": {
+      "赊销白条": {
+        "name": "赊销白条",
+        "overdue": 0.0113,
+        "bad": 0.0095,
+        "annualBad": 0.038,
+        "overdueRule": "逾期率：MOB25近18个月均值",
+        "badRule": "不良率：MOB27近18个月均值",
+        "disclosureRange": "3-4%",
+        "sourceRows": [
+          68,
+          69
+        ]
+      },
+      "信托白条": {
+        "name": "信托白条",
+        "overdue": 0.0148,
+        "bad": 0.0132,
+        "annualBad": 0.0528,
+        "overdueRule": "逾期率：MOB25近12个月均值",
+        "badRule": "不良率：MOB27近12个月均值",
+        "disclosureRange": "5-6%",
+        "sourceRows": [
+          70,
+          71
+        ]
+      },
+      "金条": {
+        "name": "金条",
+        "overdue": 0.0175,
+        "bad": 0.0156,
+        "annualBad": 0.0624,
+        "overdueRule": "逾期率：MOB25近24个月均值",
+        "badRule": "不良率：MOB27近24个月均值",
+        "disclosureRange": "6%左右",
+        "sourceRows": [
+          72,
+          73
+        ]
+      },
+      "现金贷整体": {
+        "name": "现金贷整体",
+        "overdue": 0.0181,
+        "bad": 0.0164,
+        "annualBad": 0.0656,
+        "overdueRule": "逾期率：MOB25近22个月均值",
+        "badRule": "不良率：MOB27近20个月均值",
+        "disclosureRange": "6-7%",
+        "sourceRows": [
+          74,
+          75
+        ]
+      }
+    },
+    "static_2024_12": {
+      "赊销白条": {
+        "name": "赊销白条",
+        "overdue": 0.0112,
+        "bad": 0.0088,
+        "annualBad": 0.0308,
+        "overdueRule": "逾期率：MOB25近18个月均值",
+        "badRule": "不良率：MOB27近18个月均值",
+        "disclosureRange": "3-4%",
+        "sourceRows": [
+          34,
+          35
+        ]
+      },
+      "信托白条": {
+        "name": "信托白条",
+        "overdue": 0.013,
+        "bad": 0.012,
+        "annualBad": 0.042,
+        "overdueRule": "逾期率：MOB13近12个月均值",
+        "badRule": "不良率：MOB15近12个月均值",
+        "disclosureRange": "4-5%",
+        "sourceRows": [
+          36,
+          37
+        ]
+      },
+      "金条": {
+        "name": "金条",
+        "overdue": 0.0165,
+        "bad": 0.0145,
+        "annualBad": 0.06525,
+        "overdueRule": "逾期率：MOB13近36个月均值",
+        "badRule": "不良率：MOB15近36个月均值",
+        "disclosureRange": "7%",
+        "sourceRows": [
+          38,
+          39
+        ]
+      },
+      "取现": {
+        "name": "取现",
+        "overdue": 0.0187,
+        "bad": 0.0157,
+        "annualBad": 0.0785,
+        "overdueRule": "逾期率：MOB13近24个月均值",
+        "badRule": "不良率：MOB15近24个月均值",
+        "disclosureRange": "7-8%",
+        "sourceRows": [
+          40,
+          41
+        ]
+      }
+    },
+    "static_2025_06": {
+      "赊销白条": {
+        "name": "赊销白条",
+        "overdue": 0.0105,
+        "bad": 0.0085,
+        "annualBad": 0.034,
+        "overdueRule": "逾期率：MOB25近18个月均值",
+        "badRule": "不良率：MOB27近18个月均值",
+        "disclosureRange": "3-4%",
+        "sourceRows": [
+          50,
+          51
+        ]
+      },
+      "信托白条": {
+        "name": "信托白条",
+        "overdue": 0.0153,
+        "bad": 0.0123,
+        "annualBad": 0.0492,
+        "overdueRule": "逾期率：MOB25近12个月均值",
+        "badRule": "不良率：MOB27近12个月均值",
+        "disclosureRange": "4-5%",
+        "sourceRows": [
+          52,
+          53
+        ]
+      },
+      "金条": {
+        "name": "金条",
+        "overdue": 0.0162,
+        "bad": 0.0143,
+        "annualBad": 0.0572,
+        "overdueRule": "逾期率：MOB25近24个月均值",
+        "badRule": "不良率：MOB27近24个月均值",
+        "disclosureRange": "6-7%",
+        "sourceRows": [
+          54,
+          55
+        ]
+      },
+      "取现": {
+        "name": "取现",
+        "overdue": 0.0213,
+        "bad": 0.0187,
+        "annualBad": 0.0748,
+        "overdueRule": "逾期率：MOB13近24个月均值",
+        "badRule": "不良率：MOB15近24个月均值",
+        "disclosureRange": "7-8%",
+        "sourceRows": [
+          56,
+          57
+        ]
+      }
+    },
+    "vintage": [
+      {
+        "asset": "京东金条",
+        "metric": "历史累计违约率 / 累计不良率",
+        "sample": "2021—2025年样本，观察至M54",
+        "takeaway": "累计违约率多数约1%—2%，累计不良率约0.5%—1.8%；跨批次曲线整体平稳。",
+        "files": "原始vintage图/金条_历史累计违约率.png；原始vintage图/金条_历史累计不良率.png"
+      },
+      {
+        "asset": "白条取现",
+        "metric": "累计逾期率 / 累计不良率",
+        "sample": "2022—2025年样本，观察至M40",
+        "takeaway": "累计逾期率多数约1.5%—2.5%，累计不良率约1%—2%；较早期批次略有抬升。",
+        "files": "原始vintage图/白条取现_累计逾期率.png；原始vintage图/白条取现_累计不良率.png"
+      },
+      {
+        "asset": "京东白条",
+        "metric": "静态池累计表现（图内未标指标名，纵轴0—5%）",
+        "sample": "2021—2025年样本，观察至M54",
+        "takeaway": "曲线成熟后多数约1%—2%，个别2021年批次最高约2.4%。",
+        "files": "原始vintage图/白条_静态池曲线.png"
+      },
+      {
+        "asset": "企业主贷",
+        "metric": "逾期90天以上历史累计表现",
+        "sample": "2023—2025年样本，观察至M30",
+        "takeaway": "成熟期约1.5%—3.6%；2025年新增批次偏高，约3%—3.6%，需重点跟踪。",
+        "files": "原始vintage图/企业主贷_90天以上逾期率.png"
+      },
+      {
+        "asset": "金采",
+        "metric": "逾期61—90天累计逾期率",
+        "sample": "2021—2025年样本，观察至M24",
+        "takeaway": "成熟期约0.3%—1.1%，多数批次约0.4%—0.9%。",
+        "files": "原始vintage图/金采_61至90天逾期率.png"
+      },
+      {
+        "asset": "京企贷",
+        "metric": "静态池90天以上逾期率",
+        "sample": "2021—2026年样本，观察至M15",
+        "takeaway": "M15约0.18%—0.62%，多数批次约0.25%—0.5%。",
+        "files": "原始vintage图/京企贷_90天以上逾期率.png"
+      },
+      {
+        "asset": "动产质押",
+        "metric": "动态池逾期率 / 违约率",
+        "sample": "2022、2023、2024、2025年1—4月",
+        "takeaway": "依次为0.03%、0.14%、0.00%、0.00%；2025年4月末违约率0.00%，资产质量优。",
+        "files": "Excel「静态vintage图」A111—A112"
+      }
+    ],
+    "excel_notes": {
+      "企业主贷_2025末存量": 371.49,
+      "企业主贷_2025末动态不良率": 1.51,
+      "动产质押_2025年4月末违约率": 0.0
+    }
+  }
+}
